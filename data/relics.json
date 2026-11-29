@@ -57752,7 +57752,7 @@
         "urlName": "lohk",
         "rarity": "Rare",
         "chances": {
-          "Relic": 9.5
+          "Intact": 9.5
         }
       },
       {
@@ -57760,7 +57760,7 @@
         "urlName": "xata",
         "rarity": "Rare",
         "chances": {
-          "Relic": 9.5
+          "Intact": 9.5
         }
       },
       {
@@ -57768,7 +57768,7 @@
         "urlName": "jahu",
         "rarity": "Rare",
         "chances": {
-          "Relic": 9.5
+          "Intact": 9.5
         }
       },
       {
@@ -57776,7 +57776,7 @@
         "urlName": "vome",
         "rarity": "Rare",
         "chances": {
-          "Relic": 9.5
+          "Intact": 9.5
         }
       },
       {
@@ -57784,7 +57784,7 @@
         "urlName": "ris",
         "rarity": "Rare",
         "chances": {
-          "Relic": 9.5
+          "Intact": 9.5
         }
       },
       {
@@ -57792,7 +57792,7 @@
         "urlName": "fass",
         "rarity": "Rare",
         "chances": {
-          "Relic": 9.5
+          "Intact": 9.5
         }
       },
       {
@@ -57800,7 +57800,7 @@
         "urlName": "netra",
         "rarity": "Rare",
         "chances": {
-          "Relic": 9.5
+          "Intact": 9.5
         }
       },
       {
@@ -57808,7 +57808,7 @@
         "urlName": "khra",
         "rarity": "Rare",
         "chances": {
-          "Relic": 9.5
+          "Intact": 9.5
         }
       }
     ]
@@ -57819,13 +57819,35 @@
     "vaulted": true,
     "rewards": [
       {
+        "name": "Riven Sliver",
+        "urlName": "",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
         "name": "Exilus Weapon Adapter Blueprint",
         "urlName": "",
         "rarity": "Rare",
         "chances": {
-          "Exceptional": 23.33,
-          "Flawless": 20,
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Ayatan Amber Star",
+        "urlName": "ayatan_amber_star",
+        "rarity": "Common",
+        "chances": {
           "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
           "Radiant": 16.67
         }
       },
@@ -57834,10 +57856,10 @@
         "urlName": "lohk",
         "rarity": "Uncommon",
         "chances": {
-          "Exceptional": 13,
-          "Flawless": 17,
-          "Intact": 11,
-          "Radiant": 20
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
         }
       },
       {
@@ -57845,20 +57867,20 @@
         "urlName": "xata",
         "rarity": "Uncommon",
         "chances": {
-          "Exceptional": 13,
-          "Flawless": 17,
-          "Intact": 11,
-          "Radiant": 20
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
         }
       },
       {
-        "name": "Ayatan Amber Star",
-        "urlName": "ayatan_amber_star",
-        "rarity": "Uncommon",
+        "name": "1200X Kuva",
+        "urlName": "",
+        "rarity": "Common",
         "chances": {
-          "Exceptional": 23.33,
-          "Flawless": 20,
           "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
           "Radiant": 16.67
         }
       }
@@ -57870,13 +57892,35 @@
     "vaulted": true,
     "rewards": [
       {
+        "name": "Riven Sliver",
+        "urlName": "",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
         "name": "Exilus Weapon Adapter Blueprint",
         "urlName": "",
         "rarity": "Rare",
         "chances": {
-          "Exceptional": 23.33,
-          "Flawless": 20,
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Ayatan Amber Star",
+        "urlName": "ayatan_amber_star",
+        "rarity": "Common",
+        "chances": {
           "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
           "Radiant": 16.67
         }
       },
@@ -57885,10 +57929,10 @@
         "urlName": "jahu",
         "rarity": "Uncommon",
         "chances": {
-          "Exceptional": 13,
-          "Flawless": 17,
-          "Intact": 11,
-          "Radiant": 20
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
         }
       },
       {
@@ -57896,20 +57940,20 @@
         "urlName": "vome",
         "rarity": "Uncommon",
         "chances": {
-          "Exceptional": 13,
-          "Flawless": 17,
-          "Intact": 11,
-          "Radiant": 20
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
         }
       },
       {
-        "name": "Ayatan Amber Star",
-        "urlName": "ayatan_amber_star",
-        "rarity": "Uncommon",
+        "name": "1200X Kuva",
+        "urlName": "",
+        "rarity": "Common",
         "chances": {
-          "Exceptional": 23.33,
-          "Flawless": 20,
           "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
           "Radiant": 16.67
         }
       }
@@ -57921,13 +57965,35 @@
     "vaulted": true,
     "rewards": [
       {
+        "name": "Riven Sliver",
+        "urlName": "",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
         "name": "Exilus Weapon Adapter Blueprint",
         "urlName": "",
         "rarity": "Rare",
         "chances": {
-          "Exceptional": 23.33,
-          "Flawless": 20,
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Ayatan Amber Star",
+        "urlName": "ayatan_amber_star",
+        "rarity": "Common",
+        "chances": {
           "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
           "Radiant": 16.67
         }
       },
@@ -57936,10 +58002,10 @@
         "urlName": "ris",
         "rarity": "Uncommon",
         "chances": {
-          "Exceptional": 13,
-          "Flawless": 17,
-          "Intact": 11,
-          "Radiant": 20
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
         }
       },
       {
@@ -57947,20 +58013,20 @@
         "urlName": "fass",
         "rarity": "Uncommon",
         "chances": {
-          "Exceptional": 13,
-          "Flawless": 17,
-          "Intact": 11,
-          "Radiant": 20
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
         }
       },
       {
-        "name": "Ayatan Amber Star",
-        "urlName": "ayatan_amber_star",
-        "rarity": "Uncommon",
+        "name": "1200X Kuva",
+        "urlName": "",
+        "rarity": "Common",
         "chances": {
-          "Exceptional": 23.33,
-          "Flawless": 20,
           "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
           "Radiant": 16.67
         }
       }
@@ -57972,13 +58038,35 @@
     "vaulted": true,
     "rewards": [
       {
+        "name": "Riven Sliver",
+        "urlName": "",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
         "name": "Exilus Weapon Adapter Blueprint",
         "urlName": "",
         "rarity": "Rare",
         "chances": {
-          "Exceptional": 23.33,
-          "Flawless": 20,
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Ayatan Amber Star",
+        "urlName": "ayatan_amber_star",
+        "rarity": "Common",
+        "chances": {
           "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
           "Radiant": 16.67
         }
       },
@@ -57987,10 +58075,10 @@
         "urlName": "netra",
         "rarity": "Uncommon",
         "chances": {
-          "Exceptional": 13,
-          "Flawless": 17,
-          "Intact": 11,
-          "Radiant": 20
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
         }
       },
       {
@@ -57998,20 +58086,20 @@
         "urlName": "khra",
         "rarity": "Uncommon",
         "chances": {
-          "Exceptional": 13,
-          "Flawless": 17,
-          "Intact": 11,
-          "Radiant": 20
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
         }
       },
       {
-        "name": "Ayatan Amber Star",
-        "urlName": "ayatan_amber_star",
-        "rarity": "Uncommon",
+        "name": "1200X Kuva",
+        "urlName": "",
+        "rarity": "Common",
         "chances": {
-          "Exceptional": 23.33,
-          "Flawless": 20,
           "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
           "Radiant": 16.67
         }
       }

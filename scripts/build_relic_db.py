@@ -125,7 +125,7 @@ def fetch_asset(urls, item_type, minimum):
 
 
 def merge_official_relics(relics, drops, market_items):
-    """Use official reward tables for every normal relic, including WFCD gaps."""
+    """Apply DE reward tables to normal and identified Requiem relics."""
     market_slugs = {
         item["en"].casefold(): item["slug"]
         for item in market_items if item.get("en") and item.get("slug")
@@ -133,7 +133,7 @@ def merge_official_relics(relics, drops, market_items):
     known_names = {relic["name"]: slug for slug, relic in relics.items()}
     official = {}
     source_pattern = re.compile(
-        r"^((?:Lith|Meso|Neo|Axi|Vanguard) [A-Za-z0-9]+) Relic "
+        r"^((?:Lith|Meso|Neo|Axi|Vanguard) [A-Za-z0-9]+|Requiem (?:(?i:I|II|III|IV)|Eterna)) Relic "
         r"\((Intact|Exceptional|Flawless|Radiant)\)$"
     )
     chance_rarity = {
@@ -150,14 +150,18 @@ def merge_official_relics(relics, drops, market_items):
             if not match:
                 continue
             base, refinement = match.groups()
+            if base.startswith("Requiem ") and base != "Requiem Eterna":
+                base = "Requiem " + base.split()[1].upper()
             chance = source.get("chance")
-            rarity = chance_rarity[refinement].get(chance)
+            eterna = base == "Requiem Eterna"
+            rarity = "Rare" if eterna and refinement == "Intact" and chance == 9.5 else chance_rarity[refinement].get(chance)
+            if eterna:
+                base = "Requiem Eterna Relic"
             if not rarity:
                 raise RuntimeError(f"Unknown official chance for {base}: {refinement} {chance}")
-            slug = market_slugs.get((base + " Relic").casefold())
+            slug = REQUIEM_SOURCE_KEYS.get(base) or known_names.get(base) or market_slugs.get((base + " Relic").casefold())
             if not slug:
                 slug = base.lower().replace(" ", "_") + "_relic"
-            slug = known_names.get(base, slug)
             info = official.setdefault(slug, {"name": base, "rewards": {}})
             reward = info["rewards"].setdefault((item_name, rarity), {
                 "name": item_name,
@@ -171,6 +175,9 @@ def merge_official_relics(relics, drops, market_items):
             reward["chances"][refinement] = chance
 
     added = 0
+    missing_requiem = set(REQUIEM_SOURCE_KEYS.values()).intersection(relics).difference(official)
+    if missing_requiem:
+        raise RuntimeError(f"Official Requiem reward tables missing: {sorted(missing_requiem)}")
     for slug, info in official.items():
         rewards = list(info.pop("rewards").values())
         unmapped = [reward["name"] for reward in rewards
@@ -178,13 +185,18 @@ def merge_official_relics(relics, drops, market_items):
         if unmapped:
             raise RuntimeError(f"Official rewards missing market mappings for {info['name']}: {unmapped}")
         rarities = sorted(reward["rarity"] for reward in rewards)
-        if (len(rewards) != 6 or rarities != sorted(["Common"] * 3 + ["Uncommon"] * 2 + ["Rare"])
-                or any(len(reward["chances"]) != 4 for reward in rewards)):
-            raise RuntimeError(f"Incomplete official reward table for {info['name']}: {len(rewards)} rewards")
-        for refinement in chance_rarity:
-            total = sum(reward["chances"][refinement] for reward in rewards)
-            if abs(total - 100) > 0.05:
-                raise RuntimeError(f"Invalid official chance total for {info['name']} {refinement}: {total}")
+        if slug == "requiem_eterna_relic":
+            # DE publishes eight 9.5% Intact records without a full 100% table.
+            if len(rewards) != 8 or any(r["chances"] != {"Intact": 9.5} or r["rarity"] != "Rare" for r in rewards):
+                raise RuntimeError("Unexpected official Requiem Eterna reward table")
+        else:
+            if (len(rewards) != 6 or rarities != sorted(["Common"] * 3 + ["Uncommon"] * 2 + ["Rare"])
+                    or any(len(reward["chances"]) != 4 for reward in rewards)):
+                raise RuntimeError(f"Incomplete official reward table for {info['name']}: {len(rewards)} rewards")
+            for refinement in chance_rarity:
+                total = sum(reward["chances"][refinement] for reward in rewards)
+                if abs(total - 100) > 0.05:
+                    raise RuntimeError(f"Invalid official chance total for {info['name']} {refinement}: {total}")
         info["rewards"] = rewards
         if slug in relics and relics[slug]["name"] != info["name"]:
             raise RuntimeError(f"Relic slug collision: {slug}")
@@ -250,7 +262,7 @@ def build():
 
             # Check if reward already in this relic
             existing = next(
-                (r for r in relics[url_name]["rewards"] if r.get("urlName") == item_url),
+                (r for r in relics[url_name]["rewards"] if r.get("name") == item_name and r.get("rarity") == rarity and r.get("urlName") == item_url),
                 None,
             )
             if existing:

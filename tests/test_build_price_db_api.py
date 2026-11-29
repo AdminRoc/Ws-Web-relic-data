@@ -21,7 +21,7 @@ class BuildPriceDbApiTests(unittest.TestCase):
         def fake_fetch_json(url):
             starts.append(time.monotonic())
             if url == build_price_db.WM_ITEMS_URL:
-                return {"data": []}
+                return {"data": [{"slug": "sample_item", "tags": ["primary"]}]}
             return {"data": {"sell": []}}
 
         with tempfile.TemporaryDirectory() as temp_dir:

@@ -157,26 +157,31 @@ def build_wm_classifier():
     """
     data = fetch_json(WM_ITEMS_URL)
     items = data.get("data", [])
+    if not items or not all(isinstance(it, dict) and it.get("slug") for it in items):
+        raise RuntimeError("Invalid WM item manifest")
     by_slug = {}
     for it in items:
         by_slug[it.get("slug")] = it
 
     def classify(url_name):
         it = by_slug.get(url_name)
-        if it:
-            c = _cat_from_tags(it.get("tags"))
-            if c:
-                return c
-            if "weapon" in (it.get("tags") or []):
-                en_name = (it.get("i18n") or {}).get("en", {}).get("name") or ""
-                base = _base_name(en_name)
-                if base:
-                    root_slug = _slugify(base)
-                    root = by_slug.get(root_slug + "_blueprint") or by_slug.get(root_slug + "_set")
-                    if root:
-                        c = _cat_from_tags(root.get("tags"))
-                        if c:
-                            return c
+        if not it:
+            raise RuntimeError(f"Reward missing from WM item manifest: {url_name}")
+        c = _cat_from_tags(it.get("tags"))
+        if c:
+            return c
+        if {"archwing", "sentinel", "skin"}.intersection(it.get("tags") or []):
+            return "other"
+        if "weapon" in (it.get("tags") or []):
+            en_name = (it.get("i18n") or {}).get("en", {}).get("name") or ""
+            base = _base_name(en_name)
+            if base:
+                root_slug = _slugify(base)
+                root = by_slug.get(root_slug + "_blueprint") or by_slug.get(root_slug + "_set")
+                if root:
+                    c = _cat_from_tags(root.get("tags"))
+                    if c:
+                        return c
         return classify_item(url_name) if url_name else "other"
 
     return classify
@@ -314,8 +319,7 @@ def build():
         classify = build_wm_classifier()
         print("  Classifier ready (WM tags + set inheritance)")
     except Exception as e:
-        print(f"  WARN: classifier fetch failed ({e}); falling back to keyword heuristic")
-        classify = classify_item
+        raise RuntimeError("Market classification unavailable; retaining the published categories") from e
 
     # Keep the manifest request and the first order request inside the same
     # serialized <=3 requests/second budget as the per-item loop.
