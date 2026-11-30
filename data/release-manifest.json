@@ -9,12 +9,12 @@
       "sha256": "510a95b1d09e3aeabb4665f705c69c810a7c42e776a2b43722ef1952bf9f27ff"
     },
     "prices-summary.json": {
-      "bytes": 81552,
-      "sha256": "31de08cb1f143d951cf59adb91e84ee20c866b0f962421ce67b945a0dcbe77e4"
+      "bytes": 81568,
+      "sha256": "6a19c3622da30a782a96ab705a366086311b32360ee322fb0122cbf7a6a6b5d0"
     },
     "prices.json": {
-      "bytes": 997236,
-      "sha256": "8df9bfd6d482b0c3f3bbe12a309b79ec5470f0ace635e9c7245b4c3dc8c96cd5"
+      "bytes": 996933,
+      "sha256": "d5d2804477a71e9e7a565ad51ab48b80b61cd3757bb118d59f1a529a1effea38"
     },
     "relic-deep-date-summary.json": {
       "bytes": 185403,
@@ -41,7 +41,7 @@
       "sha256": "3099bd35461a08078044d9218e910503d35d1e20e2bff3cd6c6515acadcd64ca"
     }
   },
-  "release_id": "7af2eb38ce6f1feea1ae75850dd75f5516b383ff8bcd255415d7769892f82031",
+  "release_id": "aba1d1db3bfa0b207c779935967f0723c135634015389aea77ab556b651718d0",
   "repository": "AdminRoc/Ws-Web-relic-data",
   "schema_version": 1
 }
