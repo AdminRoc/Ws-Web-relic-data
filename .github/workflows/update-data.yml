@@ -1,4 +1,5 @@
 name: Update Relic & Price Data
+run-name: Update Relic & Price Data${{ inputs.publish_only && ' [publish-only]' || '' }}
 
 on:
   workflow_dispatch:
@@ -16,6 +17,7 @@ on:
 concurrency:
   group: relic-data-publish
   cancel-in-progress: false
+  queue: max
 
 permissions:
   actions: read

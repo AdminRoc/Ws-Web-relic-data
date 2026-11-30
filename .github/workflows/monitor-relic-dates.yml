@@ -4,11 +4,13 @@ on:
   workflow_dispatch:
   workflow_run:
     workflows: ["Update Relic & Price Data"]
+    branches: [main]
     types: [completed]
 
 concurrency:
   group: relic-data-publish
   cancel-in-progress: false
+  queue: max
 
 permissions:
   actions: read
@@ -40,6 +42,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GITHUB_EVENT_NAME: ${{ github.event_name }}
           PARENT_RUN_ID: ${{ github.event.workflow_run.id }}
+          PARENT_RUN_ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
         run: python scripts/relic_monitor_guard.py
 
   monitor:

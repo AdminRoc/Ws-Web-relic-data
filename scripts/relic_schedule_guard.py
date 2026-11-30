@@ -39,9 +39,9 @@ def should_skip_fallback(runs: list[dict], now: datetime) -> bool:
         if status == "in_progress":
             return True
 
-        # Any dispatch created this UTC hour counts, including failed/cancelled
+        # Any collection dispatch created this UTC hour counts, including failed/cancelled
         # attempts: avoid a second price sample in the same hour.
-        if created_at >= hour_start:
+        if status == "completed" and created_at >= hour_start and not is_publish_only(run):
             return True
 
     return False
@@ -56,8 +56,6 @@ def should_skip_dispatch(
 
     now_utc = now.astimezone(timezone.utc)
     hour_start = now_utc.replace(minute=0, second=0, microsecond=0)
-    active_statuses = {"in_progress", "queued", "waiting", "requested"}
-
     for run in runs:
         if str(run.get("id", "")) == current_run_id:
             continue
@@ -66,22 +64,31 @@ def should_skip_dispatch(
             continue
 
         status = run.get("status")
-        if status in active_statuses:
+        if status == "in_progress":
             return True
+        # The workflow-level lock already serializes pending peers. Counting
+        # them here can make the current run skip and suppress the peer in turn.
+        if status != "completed":
+            continue
 
         created_at = _parse_utc(run["created_at"])
         if created_at < hour_start:
             continue
 
-        if event == "workflow_dispatch":
+        if event == "workflow_dispatch" and not is_publish_only(run):
             # Even a failed dispatch may have committed generated data before
             # publication failed; avoid another price sample in the same hour.
             return True
-        if run.get("conclusion") == "success":
+        if event == "schedule" and run.get("conclusion") == "success":
             # A successful same-hour schedule already produced and published data.
             return True
 
     return False
+
+
+def is_publish_only(run: dict) -> bool:
+    title = run.get("display_title")
+    return isinstance(title, str) and "[publish-only]" in title.lower()
 
 
 def _write_output(value: bool) -> None:
@@ -201,7 +208,7 @@ def main() -> int:
             run
             for run in peer_runs
             if run.get("event") == "workflow_dispatch"
-            and run.get("status") in {"in_progress", "queued", "waiting", "requested"}
+            and run.get("status") == "in_progress"
         ]
         newest_dispatch = max(
             (run for run in peer_runs if run.get("event") == "workflow_dispatch"),

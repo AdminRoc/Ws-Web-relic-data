@@ -135,6 +135,17 @@ class RelicScheduleGuardTests(unittest.TestCase):
         )
         self.assertIn("should_run=true", output)
 
+    def test_completed_publish_only_dispatch_does_not_claim_same_hour_collection(self):
+        published = run("2026-09-29T21:01:01Z")
+        published["display_title"] = "Update Relic & Price Data [publish-only]"
+        self.assertFalse(should_skip_fallback([published], NOW))
+        self.assertIn("should_run=true", self._invoke_guard(event="workflow_dispatch", runs=[published]))
+
+    def test_pending_same_hour_peer_does_not_suppress_the_holder_of_the_workflow_lock(self):
+        queued = run("2026-09-29T21:01:01Z", status="pending")
+        self.assertFalse(should_skip_fallback([queued], NOW))
+        self.assertIn("should_run=true", self._invoke_guard(event="workflow_dispatch", runs=[queued]))
+
 
 if __name__ == "__main__":
     unittest.main()

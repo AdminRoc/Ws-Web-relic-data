@@ -11,8 +11,11 @@ from urllib.parse import quote
 from urllib.request import Request, urlopen
 
 
+RELIC_BUILD_STEP = "Build Relic Database (A)"
+
+
 def should_run(event_name: str, jobs: object = None) -> bool:
-    """Non-workflow_run triggers run; chained runs require one successful producer job."""
+    """Chained runs require the parent to have actually built the relic catalog."""
     if event_name != "workflow_run":
         return True
     if not isinstance(jobs, list):
@@ -24,15 +27,25 @@ def should_run(event_name: str, jobs: object = None) -> bool:
     ]
     if len(producer_jobs) != 1:
         raise ValueError("parent workflow does not contain exactly one update-data job")
-    return producer_jobs[0].get("conclusion") == "success"
+    producer = producer_jobs[0]
+    if producer.get("conclusion") != "success":
+        return False
+
+    steps = producer.get("steps")
+    if not isinstance(steps, list):
+        raise ValueError("parent producer job has no step results")
+    builds = [step for step in steps if isinstance(step, dict) and step.get("name") == RELIC_BUILD_STEP]
+    if len(builds) != 1:
+        raise ValueError("parent producer job must have exactly one relic catalog build step")
+    return builds[0].get("conclusion") == "success"
 
 
-def _get_parent_jobs(repository: str, token: str, run_id: str) -> list[dict]:
-    if not re.fullmatch(r"[0-9]+", run_id):
-        raise ValueError("parent workflow run ID is invalid")
+def _get_parent_jobs(repository: str, token: str, run_id: str, attempt: str) -> list[dict]:
+    if not re.fullmatch(r"[1-9][0-9]*", run_id) or not re.fullmatch(r"[1-9][0-9]*", attempt):
+        raise ValueError("parent workflow run ID or attempt is invalid")
     url = (
         "https://api.github.com/repos/"
-        f"{quote(repository, safe='/')}/actions/runs/{quote(run_id, safe='')}/jobs?per_page=100"
+        f"{quote(repository, safe='/')}/actions/runs/{run_id}/attempts/{attempt}/jobs?per_page=100"
     )
     request = Request(
         url,
@@ -70,6 +83,7 @@ def main() -> int:
                 os.environ["GITHUB_REPOSITORY"],
                 os.environ["GH_TOKEN"],
                 os.environ["PARENT_RUN_ID"],
+                os.environ["PARENT_RUN_ATTEMPT"],
             )
             run_monitor = should_run(event_name, jobs)
         else:
@@ -77,9 +91,9 @@ def main() -> int:
 
         _write_output(run_monitor)
         if run_monitor:
-            print("Lifecycle monitor allowed: parent update-data job succeeded or this is a direct trigger.")
+            print("Lifecycle monitor allowed: parent built the relic catalog, or this is a direct trigger.")
         else:
-            print("Lifecycle monitor skipped: parent update-data job did not succeed.")
+            print("Lifecycle monitor skipped: parent did not build the relic catalog successfully.")
         return 0
     except Exception:
         # Fail closed: do not rebuild or publish lifecycle state if the parent
