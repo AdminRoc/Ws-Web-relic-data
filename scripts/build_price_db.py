@@ -2,7 +2,7 @@
 """Build Database B: rolling 72h price database for relic reward items.
 
 For each tradable reward item, fetches WM /top sell orders,
-computes a price snapshot (remove lowest, average next 3),
+computes a price snapshot (skip the lowest, average the next two),
 appends to rolling history, purges entries >72h old.
 
 Computes:

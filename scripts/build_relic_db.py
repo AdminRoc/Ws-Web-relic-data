@@ -326,17 +326,26 @@ def build():
 def build_names_zh(reward_set, market_items):
     """Fetch Ws-Web-assets's wm-items.json and extract zh/en names for reward slugs.
 
-    Writes data/item-names-zh.json: { urlName: { zh, en } }
+    Writes data/item-names-zh.json: { urlName: { id, zh, en } }
     """
     names = {}
     all_map = {}
+    reward_slugs = {reward["urlName"] for reward in reward_set.values() if reward.get("urlName")}
+    seen_ids = set()
     for it in market_items:
         slug = it.get("slug")
-        if slug and (it.get("zh") or it.get("en")):
+        if slug in reward_slugs:
+            market_id = it.get("id") or ""
+            if not re.fullmatch(r"[a-f0-9]{24}", market_id) or market_id in seen_ids or slug in all_map:
+                raise ValueError(f"Invalid or ambiguous market identity for reward {slug}")
+            seen_ids.add(market_id)
             all_map[slug] = {
+                "id": market_id,
                 "zh": it.get("zh") or "",
                 "en": it.get("en") or "",
             }
+    if reward_slugs.difference(all_map):
+        raise ValueError(f"Missing market identities: {sorted(reward_slugs.difference(all_map))}")
     for r in reward_set.values():
         u = r.get("urlName")
         if u and u in all_map:
