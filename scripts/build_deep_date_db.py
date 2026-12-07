@@ -37,8 +37,9 @@ import sys
 import time
 import urllib.request
 from datetime import datetime, timedelta, timezone
+from pathlib import Path
 
-from relic_release import resolve_local_relic_key
+from relic_release import resolve_local_relic_key, write_lifecycle_outputs
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT = os.path.dirname(SCRIPT_DIR)
@@ -57,8 +58,19 @@ COMBINED_HEADING_RE = re.compile(
     r"^(?:Update|Hotfix|U|H)[ .]?(\d+(?:\.\d+){1,3})\s*\+\s*(\d+(?:\.\d+){1,3})\s*$")
 MAJOR_HEADING_RE = re.compile(r"^(?:Update|Hotfix|U|H)[ .]?(\d{1,2})\s*(?:\([^)]*\))?$")
 DATE_RE = re.compile(
-    r"(January|February|March|April|May|June|July|August|September|October|November|December)"
+    r"(January|February|Feburary|March|April|May|June|July|August|September|October|November|December)"
     r"\s+(\d{1,2})(?:st|nd|rd|th)?,\s+(\d{4})")
+
+# DE international PC release calendar dates. Apply only to the exact update,
+# without inferring dates for other hotfixes or inventing a UTC timestamp.
+OFFICIAL_PC_DATES = {
+    # https://forums.warframe.com/topic/1250473-octavia-prime-update-2990/
+    "29.9.0": ("2021-02-23", "Octavia Prime"),
+    # https://www.warframe.com/en/patch-notes/pc/43-0-0
+    "43.0.0": ("2026-06-17", "Jade Shadows: Constellations"),
+    # https://www.warframe.com/en/patch-notes/pc/44-0-0
+    "44.0.0": ("2026-09-23", "Iceblade of Narin"),
+}
 
 MONTHS_FULL = [
     "January", "February", "March", "April", "May", "June", "July",
@@ -172,6 +184,8 @@ def parse_wiki_module(html):
 def month_index(name):
     """月份名 -> 1-12；容错 wiki 拼写错误（如 'Feburary'）。"""
     n = (name or "").strip()
+    if n == "Feburary":
+        n = "February"
     for length in (6, 5, 4, 3):
         pref = n[:length]
         for i, m in enumerate(MONTHS_FULL):
@@ -320,14 +334,14 @@ def version_dates(ver, version_map, patchlogs_map):
 
     gameDate: 显示日期；有 UTC 时间戳时 = 北京时间（UTC+8），否则 = 美国游戏日期（US-ET）。
     ts: 原始 UTC 时间戳（patchlogs 来源），用于验证/调试。
-    tz: "UTC+8"（精确）或 "US-ET"（不确定，仅 wiki 日期）。
+    tz: "UTC+8"（精确）或 "US-ET"（Wiki 或 DE 官方 PC 公告的美国游戏日期）。
     """
     us_date = ts = None
     source = "unresolved"
     for cand in version_candidates(ver):
         if us_date is None and cand in version_map:
             us_date = version_map[cand]["date"]
-            source = "wiki-index"
+            source = version_map[cand].get("source", "wiki-index")
         pl = patchlogs_map.get(cand)
         if pl and pl.get("ts") and ts is None:
             ts = pl["ts"]
@@ -483,14 +497,6 @@ def load_version_cache():
     return {}, []
 
 
-def save_version_cache(version_map, majors):
-    path = os.path.join(DATA_DIR, "update-versions.json")
-    cache = {"generated": now_iso(), "versions": version_map, "majors": sorted(majors)}
-    with open(path, "w", encoding="utf-8") as f:
-        json.dump(cache, f, ensure_ascii=False, indent=1)
-    return path
-
-
 def main():
     os.makedirs(DATA_DIR, exist_ok=True)
 
@@ -502,7 +508,6 @@ def main():
     cached_map, cached_majors = load_version_cache()
     if "--refresh" in sys.argv:
         version_map, majors = fetch_all_update_indexes(UPDATE_INDEX_MAJORS)
-        save_version_cache(version_map, majors)
     elif cached_map:
         version_map = cached_map
         numeric_versions = [int(m.group(1)) for info in wiki_relics.values()
@@ -516,7 +521,8 @@ def main():
         print("  refreshed recent version indexes; %d cached versions" % len(cached_map))
     else:
         version_map, majors = fetch_all_update_indexes(UPDATE_INDEX_MAJORS)
-        save_version_cache(version_map, majors)
+    for version, (date, name) in OFFICIAL_PC_DATES.items():
+        version_map.setdefault(version, {"date": date, "name": name, "source": "de-pc-patch-notes"})
     print("  %d versions from %d update-index pages" % (len(version_map), len(majors)))
 
     print("3/6 Loading @wfcd/patchlogs (exact timestamps) ...")
@@ -677,21 +683,16 @@ def main():
     n_utc = sum(1 for r in relics_db.values() for e in r["events"] if e.get("gameDateTZ") == "UTC+8")
     n_us = sum(1 for r in relics_db.values() for e in r["events"] if e.get("gameDateTZ") == "US-ET")
     n_none = sum(1 for r in relics_db.values() for e in r["events"] if e.get("gameDate") is None)
-    print("  date precision: %d UTC+8 (Beijing exact), %d US-ET (wiki date), %d null" % (n_utc, n_us, n_none))
+    print("  date precision: %d UTC+8 (Beijing exact), %d US-ET (calendar date), %d null" % (n_utc, n_us, n_none))
 
     full = {
         "generated": now_iso(),
         "note": ("gameDate = 显示日期：gameDateTZ=UTC+8 时为精确北京时间（来自 patchlogs UTC 时间戳），"
-                 "gameDateTZ=US-ET 时为美国游戏日期（wiki 来源，无法精确转换北京时间）。"
+                 "gameDateTZ=US-ET 时为美国游戏日期（Wiki 或 DE 官方 PC 公告，无法精确转换北京时间）。"
                  "安魂遗物已排除"),
         "relics": relics_db,
         "varziaRelics": list(varzia_relic_map.keys()),
     }
-    full_path = os.path.join(DATA_DIR, "relic-deep-date.json")
-    with open(full_path, "w", encoding="utf-8") as f:
-        json.dump(full, f, ensure_ascii=False, indent=1)
-    print("  Wrote %s (%d relics)" % (full_path, len(relics_db)))
-
     # 页面摘要（KV 友好）：每个遗物一行短数据
     summary_items = {}
     for key, r in relics_db.items():
@@ -712,18 +713,9 @@ def main():
             "varziaSet": r.get("varziaSet"),
         }
     summary = {"generated": full["generated"], "items": summary_items, "varziaRelics": list(varzia_relic_map.keys())}
-    summary_path = os.path.join(DATA_DIR, "relic-deep-date-summary.json")
-    with open(summary_path, "w", encoding="utf-8") as f:
-        json.dump(summary, f, ensure_ascii=False)
-    print("  Wrote %s (%d items, %.1f KB)"
-          % (summary_path, len(summary_items), os.path.getsize(summary_path) / 1024))
-
     cache = {"generated": full["generated"], "majors": sorted(majors),
              "versions": version_map}
-    cache_path = os.path.join(DATA_DIR, "update-versions.json")
-    with open(cache_path, "w", encoding="utf-8") as f:
-        json.dump(cache, f, ensure_ascii=False, indent=1)
-    print("  Wrote %s" % cache_path)
+    write_lifecycle_outputs(Path(DATA_DIR), local_relics, full, summary, cache)
     print("Done.")
 
 

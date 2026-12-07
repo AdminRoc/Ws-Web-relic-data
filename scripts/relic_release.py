@@ -13,6 +13,7 @@ import json
 import math
 import os
 import re
+from datetime import datetime
 from pathlib import Path
 from typing import Any, Callable
 
@@ -503,6 +504,53 @@ def _atomic_write_json(path: Path, value: dict, indent: int | None) -> None:
     with temporary.open("w", encoding="utf-8", newline="\n") as handle:
         json.dump(value, handle, ensure_ascii=False, indent=indent)
     os.replace(temporary, path)
+
+
+def _read_previous_output(path: Path):
+    try:
+        return json.loads(path.read_bytes())
+    except (FileNotFoundError, UnicodeError, ValueError):
+        return None
+
+
+def _same_generated_content(previous, current: dict) -> bool:
+    if not isinstance(previous, dict):
+        return False
+    generated = previous.get("generated")
+    if not isinstance(generated, str):
+        return False
+    try:
+        datetime.strptime(generated, "%Y-%m-%dT%H:%M:%SZ")
+    except ValueError:
+        return False
+
+    # Normalize object-key order, never list order or nested event timestamps.
+    def content(value):
+        return json.dumps({k: v for k, v in value.items() if k != "generated"}, sort_keys=True)
+
+    return content(previous) == content(current)
+
+
+def write_lifecycle_outputs(data_dir: Path, relics: dict, full: dict, summary: dict, cache: dict) -> None:
+    """Validate new data, retaining the exact old bytes for semantic no-ops."""
+    validate_lifecycle_release(relics, full, summary)
+    full_path = data_dir / "relic-deep-date.json"
+    summary_path = data_dir / "relic-deep-date-summary.json"
+    old_full = _read_previous_output(full_path)
+    old_summary = _read_previous_output(summary_path)
+    if not (_same_generated_content(old_full, full)
+            and _same_generated_content(old_summary, summary)
+            and old_full["generated"] == old_summary["generated"]):
+        _atomic_write_json(full_path, full, indent=1)
+        _atomic_write_json(summary_path, summary, indent=None)
+    else:
+        print("Lifecycle content unchanged; retained the existing full/summary pair.")
+
+    cache_path = data_dir / "update-versions.json"
+    if not _same_generated_content(_read_previous_output(cache_path), cache):
+        _atomic_write_json(cache_path, cache, indent=1)
+    else:
+        print("Version cache content unchanged; retained existing bytes.")
 
 
 def validate_data_dir(
