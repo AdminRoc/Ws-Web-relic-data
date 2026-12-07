@@ -18,11 +18,11 @@
     },
     "relic-deep-date-summary.json": {
       "bytes": 185403,
-      "sha256": "147cfa5b8b8b0f4d5dc699258942c62e19147d2b4414829daba03c638f2bfe39"
+      "sha256": "2245fd039080cb5e5a03e49e5e4e53b390c7cf344c92f96e79d1169c8584f302"
     },
     "relic-deep-date.json": {
       "bytes": 1071616,
-      "sha256": "1ff6dc58ed3a726801d7f4997e651d71bf3c1d59d833a016fd2a47425e91ffc5"
+      "sha256": "996daa0953cab6a49b7c1cab58fd79f19a28c92d0b0b6ac5cfcd532780da960e"
     },
     "relics.json": {
       "bytes": 1399845,
@@ -34,14 +34,14 @@
     },
     "update-versions.json": {
       "bytes": 265321,
-      "sha256": "c118383accb12b496d022bdf39d99dfb2ff21e64e053197ce8a99249f7d57908"
+      "sha256": "62b62e3daae5cfb055a3bfd49162c9cdd77a4c45b638a539da95c55068fe8ca2"
     },
     "varzia-pin.json": {
       "bytes": 784,
       "sha256": "3099bd35461a08078044d9218e910503d35d1e20e2bff3cd6c6515acadcd64ca"
     }
   },
-  "release_id": "56e2549d5afc75e147f836937b1d292732d501eb7725069f3e48379bec2e885a",
+  "release_id": "cc3097ba86a00a90b8635ea5d92c3328a023a533d998457d56334681316122d3",
   "repository": "AdminRoc/Ws-Web-relic-data",
   "schema_version": 1
 }
