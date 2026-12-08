@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-07T18:24:34Z",
- "note": "gameDate = 显示日期：gameDateTZ=UTC+8 时为精确北京时间（来自 patchlogs UTC 时间戳），gameDateTZ=US-ET 时为美国游戏日期（wiki 来源，无法精确转换北京时间）。安魂遗物已排除",
+ "generated": "2026-12-08T01:09:03Z",
+ "note": "gameDate = 显示日期：gameDateTZ=UTC+8 时为精确北京时间（来自 patchlogs UTC 时间戳），gameDateTZ=US-ET 时为美国游戏日期（Wiki 或 DE 官方 PC 公告，无法精确转换北京时间）。安魂遗物已排除",
  "relics": {
   "axi_a1_relic": {
    "name": "Axi A1",
@@ -579,10 +579,10 @@
     {
      "type": "vaulted",
      "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -761,20 +761,20 @@
    "status": "vaulted",
    "events": [
     {
+     "type": "released",
+     "version": "29.9",
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    },
+    {
      "type": "vaulted",
      "version": "31",
      "gameDate": "2021-12-15",
      "gameDateTZ": "US-ET",
      "ts": null,
      "source": "wiki-index"
-    },
-    {
-     "type": "released",
-     "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
-     "ts": null,
-     "source": "unresolved"
     }
    ],
    "rewards": [
@@ -1275,10 +1275,10 @@
     {
      "type": "released",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -1331,10 +1331,10 @@
     {
      "type": "released",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -1387,18 +1387,18 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     },
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -1587,10 +1587,10 @@
     {
      "type": "vaulted",
      "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -2027,18 +2027,18 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     },
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -2355,10 +2355,10 @@
     {
      "type": "vaulted",
      "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -2409,20 +2409,20 @@
    "status": "vaulted",
    "events": [
     {
+     "type": "released",
+     "version": "29.9",
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    },
+    {
      "type": "vaulted",
      "version": "31",
      "gameDate": "2021-12-15",
      "gameDateTZ": "US-ET",
      "ts": null,
      "source": "wiki-index"
-    },
-    {
-     "type": "released",
-     "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
-     "ts": null,
-     "source": "unresolved"
     }
    ],
    "rewards": [
@@ -2739,10 +2739,10 @@
     {
      "type": "vaulted",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -2795,10 +2795,10 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -7630,18 +7630,18 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     },
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -7948,20 +7948,20 @@
    "status": "vaulted",
    "events": [
     {
+     "type": "released",
+     "version": "29.9",
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    },
+    {
      "type": "vaulted",
      "version": "31.7",
      "gameDate": "2022-07-17",
      "gameDateTZ": "UTC+8",
      "ts": "2022-07-16T20:02:14Z",
      "source": "patchlogs"
-    },
-    {
-     "type": "released",
-     "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
-     "ts": null,
-     "source": "unresolved"
     }
    ],
    "rewards": [
@@ -8150,10 +8150,10 @@
     {
      "type": "vaulted",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -8782,10 +8782,10 @@
     {
      "type": "released",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -10311,10 +10311,10 @@
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -10367,10 +10367,10 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -10624,10 +10624,10 @@
     {
      "type": "vaulted",
      "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -10742,20 +10742,20 @@
    "status": "vaulted",
    "events": [
     {
+     "type": "released",
+     "version": "29.9",
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    },
+    {
      "type": "vaulted",
      "version": "30.3",
      "gameDate": "2021-05-26",
      "gameDateTZ": "UTC+8",
      "ts": "2021-05-25T17:56:49Z",
      "source": "patchlogs"
-    },
-    {
-     "type": "released",
-     "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
-     "ts": null,
-     "source": "unresolved"
     }
    ],
    "rewards": [
@@ -11200,10 +11200,10 @@
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -12138,10 +12138,10 @@
     {
      "type": "vaulted",
      "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -12192,20 +12192,20 @@
    "status": "vaulted",
    "events": [
     {
+     "type": "released",
+     "version": "29.9",
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    },
+    {
      "type": "vaulted",
      "version": "30.3",
      "gameDate": "2021-05-26",
      "gameDateTZ": "UTC+8",
      "ts": "2021-05-25T17:56:49Z",
      "source": "patchlogs"
-    },
-    {
-     "type": "released",
-     "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
-     "ts": null,
-     "source": "unresolved"
     }
    ],
    "rewards": [
@@ -12394,10 +12394,10 @@
     {
      "type": "vaulted",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -13282,18 +13282,18 @@
     {
      "type": "released",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     },
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -13346,10 +13346,10 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -13794,10 +13794,10 @@
     {
      "type": "vaulted",
      "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -13848,20 +13848,20 @@
    "status": "vaulted",
    "events": [
     {
+     "type": "released",
+     "version": "29.9",
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    },
+    {
      "type": "vaulted",
      "version": "30.7",
      "gameDate": "2021-09-09",
      "gameDateTZ": "UTC+8",
      "ts": "2021-09-08T16:58:55Z",
      "source": "patchlogs"
-    },
-    {
-     "type": "released",
-     "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
-     "ts": null,
-     "source": "unresolved"
     }
    ],
    "rewards": [
@@ -14106,18 +14106,18 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     },
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -15003,10 +15003,10 @@
     {
      "type": "vaulted",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -15059,10 +15059,10 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -15251,10 +15251,10 @@
     {
      "type": "vaulted",
      "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -15305,20 +15305,20 @@
    "status": "vaulted",
    "events": [
     {
+     "type": "released",
+     "version": "29.9",
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    },
+    {
      "type": "vaulted",
      "version": "30.3",
      "gameDate": "2021-05-26",
      "gameDateTZ": "UTC+8",
      "ts": "2021-05-25T17:56:49Z",
      "source": "patchlogs"
-    },
-    {
-     "type": "released",
-     "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
-     "ts": null,
-     "source": "unresolved"
     }
    ],
    "rewards": [
@@ -15635,10 +15635,10 @@
     {
      "type": "vaulted",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -16011,20 +16011,20 @@
    "status": "vaulted",
    "events": [
     {
+     "type": "released",
+     "version": "29.9",
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    },
+    {
      "type": "vaulted",
      "version": "30.3",
      "gameDate": "2021-05-26",
      "gameDateTZ": "UTC+8",
      "ts": "2021-05-25T17:56:49Z",
      "source": "patchlogs"
-    },
-    {
-     "type": "released",
-     "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
-     "ts": null,
-     "source": "unresolved"
     }
    ],
    "rewards": [
@@ -17411,20 +17411,20 @@
    "status": "vaulted",
    "events": [
     {
+     "type": "released",
+     "version": "29.9",
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    },
+    {
      "type": "vaulted",
      "version": "31",
      "gameDate": "2021-12-15",
      "gameDateTZ": "US-ET",
      "ts": null,
      "source": "wiki-index"
-    },
-    {
-     "type": "released",
-     "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
-     "ts": null,
-     "source": "unresolved"
     }
    ],
    "rewards": [
@@ -18190,10 +18190,10 @@
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -18694,10 +18694,10 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -19656,10 +19656,10 @@
     {
      "type": "vaulted",
      "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -20488,10 +20488,10 @@
     {
      "type": "vaulted",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -20552,10 +20552,10 @@
     {
      "type": "vaulted",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -21064,10 +21064,10 @@
     {
      "type": "vaulted",
      "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -21512,10 +21512,10 @@
     {
      "type": "vaulted",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -21568,18 +21568,18 @@
     {
      "type": "released",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     },
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -23043,10 +23043,10 @@
     {
      "type": "released",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -23099,10 +23099,10 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -23155,18 +23155,18 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     },
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -23473,20 +23473,20 @@
    "status": "vaulted",
    "events": [
     {
+     "type": "released",
+     "version": "29.9",
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    },
+    {
      "type": "vaulted",
      "version": "30.3",
      "gameDate": "2021-05-26",
      "gameDateTZ": "UTC+8",
      "ts": "2021-05-25T17:56:49Z",
      "source": "patchlogs"
-    },
-    {
-     "type": "released",
-     "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
-     "ts": null,
-     "source": "unresolved"
     }
    ],
    "rewards": [
@@ -24051,18 +24051,18 @@
     {
      "type": "released",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     },
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -24755,10 +24755,10 @@
     {
      "type": "released",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -25971,10 +25971,10 @@
     {
      "type": "vaulted",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -26035,10 +26035,10 @@
     {
      "type": "vaulted",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -26155,10 +26155,10 @@
     {
      "type": "released",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -27493,10 +27493,10 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -27867,20 +27867,20 @@
    "status": "vaulted",
    "events": [
     {
+     "type": "released",
+     "version": "29.9",
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    },
+    {
      "type": "vaulted",
      "version": "30.7",
      "gameDate": "2021-09-09",
      "gameDateTZ": "UTC+8",
      "ts": "2021-09-08T16:58:55Z",
      "source": "patchlogs"
-    },
-    {
-     "type": "released",
-     "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
-     "ts": null,
-     "source": "unresolved"
     }
    ],
    "rewards": [
@@ -28053,10 +28053,10 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -28309,10 +28309,10 @@
     {
      "type": "vaulted",
      "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -28501,10 +28501,10 @@
     {
      "type": "vaulted",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -28557,18 +28557,18 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     },
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -29014,10 +29014,10 @@
     {
      "type": "vaulted",
      "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -30222,18 +30222,18 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     },
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -30734,18 +30734,18 @@
     {
      "type": "released",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     },
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -30798,10 +30798,10 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -31054,10 +31054,10 @@
     {
      "type": "vaulted",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -31110,18 +31110,18 @@
     {
      "type": "released",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     },
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -33150,20 +33150,20 @@
    "status": "vaulted",
    "events": [
     {
+     "type": "released",
+     "version": "29.9",
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    },
+    {
      "type": "vaulted",
      "version": "31.3",
      "gameDate": "2022-03-29",
      "gameDateTZ": "UTC+8",
      "ts": "2022-03-28T17:58:24Z",
      "source": "patchlogs"
-    },
-    {
-     "type": "released",
-     "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
-     "ts": null,
-     "source": "unresolved"
     }
    ],
    "rewards": [
@@ -35584,20 +35584,20 @@
    "status": "vaulted",
    "events": [
     {
+     "type": "released",
+     "version": "29.9",
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    },
+    {
      "type": "vaulted",
      "version": "30.3",
      "gameDate": "2021-05-26",
      "gameDateTZ": "UTC+8",
      "ts": "2021-05-25T17:56:49Z",
      "source": "patchlogs"
-    },
-    {
-     "type": "released",
-     "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
-     "ts": null,
-     "source": "unresolved"
     }
    ],
    "rewards": [
@@ -36802,10 +36802,10 @@
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -36858,18 +36858,18 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     },
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -36922,10 +36922,10 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -37306,10 +37306,10 @@
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -37426,10 +37426,10 @@
     {
      "type": "released",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -38826,10 +38826,10 @@
     {
      "type": "released",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -39264,20 +39264,20 @@
    "status": "vaulted",
    "events": [
     {
+     "type": "released",
+     "version": "29.9",
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    },
+    {
      "type": "vaulted",
      "version": "30.7",
      "gameDate": "2021-09-09",
      "gameDateTZ": "UTC+8",
      "ts": "2021-09-08T16:58:55Z",
      "source": "patchlogs"
-    },
-    {
-     "type": "released",
-     "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
-     "ts": null,
-     "source": "unresolved"
     }
    ],
    "rewards": [
@@ -39898,18 +39898,18 @@
     {
      "type": "released",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     },
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -39962,18 +39962,18 @@
     {
      "type": "released",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     },
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -40026,10 +40026,10 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -40082,10 +40082,10 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -40211,10 +40211,10 @@
     {
      "type": "vaulted",
      "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -40851,10 +40851,10 @@
     {
      "type": "vaulted",
      "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -42123,18 +42123,18 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     },
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -42259,10 +42259,10 @@
     {
      "type": "vaulted",
      "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -42899,10 +42899,10 @@
     {
      "type": "vaulted",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -42955,10 +42955,10 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -44483,20 +44483,20 @@
    "status": "vaulted",
    "events": [
     {
+     "type": "released",
+     "version": "29.9",
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    },
+    {
      "type": "vaulted",
      "version": "30.3",
      "gameDate": "2021-05-26",
      "gameDateTZ": "UTC+8",
      "ts": "2021-05-25T17:56:49Z",
      "source": "patchlogs"
-    },
-    {
-     "type": "released",
-     "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
-     "ts": null,
-     "source": "unresolved"
     }
    ],
    "rewards": [
@@ -44547,20 +44547,20 @@
    "status": "vaulted",
    "events": [
     {
+     "type": "released",
+     "version": "29.9",
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    },
+    {
      "type": "vaulted",
      "version": "30.7",
      "gameDate": "2021-09-09",
      "gameDateTZ": "UTC+8",
      "ts": "2021-09-08T16:58:55Z",
      "source": "patchlogs"
-    },
-    {
-     "type": "released",
-     "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
-     "ts": null,
-     "source": "unresolved"
     }
    ],
    "rewards": [
@@ -45133,10 +45133,10 @@
     {
      "type": "vaulted",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -45189,18 +45189,18 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     },
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -45437,18 +45437,18 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     },
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -45563,20 +45563,20 @@
    "status": "vaulted",
    "events": [
     {
+     "type": "released",
+     "version": "29.9",
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    },
+    {
      "type": "vaulted",
      "version": "31",
      "gameDate": "2021-12-15",
      "gameDateTZ": "US-ET",
      "ts": null,
      "source": "wiki-index"
-    },
-    {
-     "type": "released",
-     "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
-     "ts": null,
-     "source": "unresolved"
     }
    ],
    "rewards": [
@@ -46085,10 +46085,10 @@
     {
      "type": "vaulted",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -46141,18 +46141,18 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     },
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -47366,10 +47366,10 @@
     {
      "type": "vaulted",
      "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -47750,10 +47750,10 @@
     {
      "type": "vaulted",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -48390,10 +48390,10 @@
     {
      "type": "vaulted",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -48446,18 +48446,18 @@
     {
      "type": "released",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     },
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -49153,10 +49153,10 @@
     {
      "type": "vaulted",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -49209,18 +49209,18 @@
     {
      "type": "released",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     },
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -49273,10 +49273,10 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -49521,18 +49521,18 @@
     {
      "type": "released",
      "version": "43.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-06-17",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     },
     {
      "type": "vaulted",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -49585,10 +49585,10 @@
     {
      "type": "released",
      "version": "44.0",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2026-09-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -49969,10 +49969,10 @@
     {
      "type": "vaulted",
      "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
      "ts": null,
-     "source": "unresolved"
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -50023,20 +50023,20 @@
    "status": "vaulted",
    "events": [
     {
+     "type": "released",
+     "version": "29.9",
+     "gameDate": "2021-02-23",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    },
+    {
      "type": "vaulted",
      "version": "30.3",
      "gameDate": "2021-05-26",
      "gameDateTZ": "UTC+8",
      "ts": "2021-05-25T17:56:49Z",
      "source": "patchlogs"
-    },
-    {
-     "type": "released",
-     "version": "29.9",
-     "gameDate": null,
-     "gameDateTZ": null,
-     "ts": null,
-     "source": "unresolved"
     }
    ],
    "rewards": [

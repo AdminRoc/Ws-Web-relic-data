@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T18:24:34Z",
+ "generated": "2026-12-08T01:09:03Z",
  "majors": [
   43,
   44
@@ -6458,6 +6458,21 @@
    "date": "2026-10-27",
    "name": "Update 4",
    "note": "major-version approx (earliest section date)"
+  },
+  "29.9.0": {
+   "date": "2021-02-23",
+   "name": "Octavia Prime",
+   "source": "de-pc-patch-notes"
+  },
+  "43.0.0": {
+   "date": "2026-06-17",
+   "name": "Jade Shadows: Constellations",
+   "source": "de-pc-patch-notes"
+  },
+  "44.0.0": {
+   "date": "2026-09-23",
+   "name": "Iceblade of Narin",
+   "source": "de-pc-patch-notes"
   }
  }
 }
