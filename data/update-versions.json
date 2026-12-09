@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T01:09:03Z",
+ "generated": "2026-12-09T20:23:11Z",
  "majors": [
   43,
   44
@@ -6472,6 +6472,11 @@
   "44.0.0": {
    "date": "2026-09-23",
    "name": "Iceblade of Narin",
+   "source": "de-pc-patch-notes"
+  },
+  "45.0.0": {
+   "date": "2026-12-09",
+   "name": "Tau",
    "source": "de-pc-patch-notes"
   }
  }

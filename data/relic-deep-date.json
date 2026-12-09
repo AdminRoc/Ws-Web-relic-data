@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T20:15:35Z",
+ "generated": "2026-12-09T20:23:11Z",
  "note": "gameDate = 显示日期：gameDateTZ=UTC+8 时为精确北京时间（来自 patchlogs UTC 时间戳），gameDateTZ=US-ET 时为美国游戏日期（Wiki 或 DE 官方 PC 公告，无法精确转换北京时间）。安魂遗物已排除",
  "relics": {
   "axi_a1_relic": {
@@ -2125,6 +2125,12 @@
      "zh": null
     },
     {
+     "name": "Vectis Prime Barrel",
+     "rarity": "Common",
+     "urlName": "vectis_prime_barrel",
+     "zh": null
+    },
+    {
      "name": "Cernos Prime Lower Limb",
      "rarity": "Rare",
      "urlName": "cernos_prime_lower_limb",
@@ -2134,12 +2140,6 @@
      "name": "Trinity Prime Neuroptics Blueprint",
      "rarity": "Common",
      "urlName": "trinity_prime_neuroptics_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Vectis Prime Barrel",
-     "rarity": "Common",
-     "urlName": "vectis_prime_barrel",
      "zh": null
     }
    ],
@@ -2497,6 +2497,12 @@
      "zh": null
     },
     {
+     "name": "Bronco Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "bronco_prime_blueprint",
+     "zh": null
+    },
+    {
      "name": "Volnus Prime Head",
      "rarity": "Uncommon",
      "urlName": "volnus_prime_head",
@@ -2512,12 +2518,6 @@
      "name": "Tenora Prime Stock",
      "rarity": "Uncommon",
      "urlName": "tenora_prime_stock",
-     "zh": null
-    },
-    {
-     "name": "Bronco Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "bronco_prime_blueprint",
      "zh": null
     },
     {
@@ -3696,15 +3696,15 @@
      "zh": null
     },
     {
-     "name": "Gram Prime Handle",
-     "rarity": "Rare",
-     "urlName": "gram_prime_handle",
-     "zh": null
-    },
-    {
      "name": "Redeemer Prime Blueprint",
      "rarity": "Uncommon",
      "urlName": "redeemer_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Gram Prime Handle",
+     "rarity": "Rare",
+     "urlName": "gram_prime_handle",
      "zh": null
     },
     {
@@ -4784,6 +4784,12 @@
      "zh": null
     },
     {
+     "name": "Mesa Prime Chassis Blueprint",
+     "rarity": "Common",
+     "urlName": "mesa_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
      "name": "Paris Prime Upper Limb",
      "rarity": "Common",
      "urlName": "paris_prime_upper_limb",
@@ -4799,12 +4805,6 @@
      "name": "Akbolto Prime Link",
      "rarity": "Uncommon",
      "urlName": "akbolto_prime_link",
-     "zh": null
-    },
-    {
-     "name": "Mesa Prime Chassis Blueprint",
-     "rarity": "Common",
-     "urlName": "mesa_prime_chassis_blueprint",
      "zh": null
     }
    ],
@@ -7268,6 +7268,12 @@
      "zh": "Forma 蓝图"
     },
     {
+     "name": "Bronco Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "bronco_prime_blueprint",
+     "zh": null
+    },
+    {
      "name": "Braton Prime Receiver",
      "rarity": "Common",
      "urlName": "braton_prime_receiver",
@@ -7277,12 +7283,6 @@
      "name": "Pandero Prime Barrel",
      "rarity": "Uncommon",
      "urlName": "pandero_prime_barrel",
-     "zh": null
-    },
-    {
-     "name": "Bronco Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "bronco_prime_blueprint",
      "zh": null
     },
     {
@@ -7652,6 +7652,12 @@
      "zh": "Forma 蓝图"
     },
     {
+     "name": "Bronco Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "bronco_prime_blueprint",
+     "zh": null
+    },
+    {
      "name": "Bronco Prime Barrel",
      "rarity": "Uncommon",
      "urlName": "bronco_prime_barrel",
@@ -7661,12 +7667,6 @@
      "name": "Hydroid Prime Chassis Blueprint",
      "rarity": "Common",
      "urlName": "hydroid_prime_chassis_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Bronco Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "bronco_prime_blueprint",
      "zh": null
     },
     {
@@ -8286,15 +8286,15 @@
    ],
    "rewards": [
     {
-     "name": "Rubico Prime Stock",
-     "rarity": "Uncommon",
-     "urlName": "rubico_prime_stock",
-     "zh": null
-    },
-    {
      "name": "Bronco Prime Blueprint",
      "rarity": "Common",
      "urlName": "bronco_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Rubico Prime Stock",
+     "rarity": "Uncommon",
+     "urlName": "rubico_prime_stock",
      "zh": null
     },
     {
@@ -8808,6 +8808,12 @@
      "zh": null
     },
     {
+     "name": "Caliban Prime Chassis Blueprint",
+     "rarity": "Common",
+     "urlName": "caliban_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
      "name": "Perigale Prime Barrel",
      "rarity": "Rare",
      "urlName": "perigale_prime_barrel",
@@ -8817,12 +8823,6 @@
      "name": "Athodai Prime Receiver",
      "rarity": "Uncommon",
      "urlName": "athodai_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "Caliban Prime Chassis Blueprint",
-     "rarity": "Common",
-     "urlName": "caliban_prime_chassis_blueprint",
      "zh": null
     }
    ],
@@ -9327,15 +9327,15 @@
      "zh": null
     },
     {
-     "name": "Soma Prime Stock",
-     "rarity": "Rare",
-     "urlName": "soma_prime_stock",
-     "zh": null
-    },
-    {
      "name": "Nova Prime Blueprint",
      "rarity": "Uncommon",
      "urlName": "nova_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Soma Prime Stock",
+     "rarity": "Rare",
+     "urlName": "soma_prime_stock",
      "zh": null
     }
    ],
@@ -9557,6 +9557,12 @@
      "zh": "Forma 蓝图"
     },
     {
+     "name": "Hikou Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "hikou_prime_blueprint",
+     "zh": null
+    },
+    {
      "name": "Cernos Prime Grip",
      "rarity": "Common",
      "urlName": "cernos_prime_grip",
@@ -9578,12 +9584,6 @@
      "name": "Nyx Prime Chassis Blueprint",
      "rarity": "Uncommon",
      "urlName": "nyx_prime_chassis_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Hikou Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "hikou_prime_blueprint",
      "zh": null
     }
    ],
@@ -10203,6 +10203,12 @@
      "zh": null
     },
     {
+     "name": "Vadarya Prime Receiver",
+     "rarity": "Uncommon",
+     "urlName": "vadarya_prime_receiver",
+     "zh": null
+    },
+    {
      "name": "Velox Prime Blueprint",
      "rarity": "Uncommon",
      "urlName": "velox_prime_blueprint",
@@ -10218,12 +10224,6 @@
      "name": "Sevagoth Prime Chassis Blueprint",
      "rarity": "Rare",
      "urlName": "sevagoth_prime_chassis_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Vadarya Prime Receiver",
-     "rarity": "Uncommon",
-     "urlName": "vadarya_prime_receiver",
      "zh": null
     }
    ],
@@ -11226,15 +11226,15 @@
      "zh": null
     },
     {
-     "name": "Trumna Prime Barrel",
-     "rarity": "Rare",
-     "urlName": "trumna_prime_barrel",
-     "zh": null
-    },
-    {
      "name": "Gyre Prime Chassis Blueprint",
      "rarity": "Uncommon",
      "urlName": "gyre_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Trumna Prime Barrel",
+     "rarity": "Rare",
+     "urlName": "trumna_prime_barrel",
      "zh": null
     },
     {
@@ -11732,6 +11732,12 @@
      "zh": null
     },
     {
+     "name": "Volt Prime Chassis Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "volt_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
      "name": "Odonata Prime Systems Blueprint",
      "rarity": "Common",
      "urlName": "odonata_prime_systems_blueprint",
@@ -11741,12 +11747,6 @@
      "name": "Volt Prime Neuroptics Blueprint",
      "rarity": "Rare",
      "urlName": "volt_prime_neuroptics_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Volt Prime Chassis Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "volt_prime_chassis_blueprint",
      "zh": null
     }
    ],
@@ -12728,6 +12728,12 @@
      "zh": null
     },
     {
+     "name": "Akjagara Prime Barrel",
+     "rarity": "Rare",
+     "urlName": "akjagara_prime_barrel",
+     "zh": null
+    },
+    {
      "name": "Orthos Prime Handle",
      "rarity": "Common",
      "urlName": "orthos_prime_handle",
@@ -12743,12 +12749,6 @@
      "name": "Rubico Prime Receiver",
      "rarity": "Common",
      "urlName": "rubico_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "Akjagara Prime Barrel",
-     "rarity": "Rare",
-     "urlName": "akjagara_prime_barrel",
      "zh": null
     },
     {
@@ -12920,15 +12920,15 @@
      "zh": null
     },
     {
-     "name": "Shade Prime Systems",
-     "rarity": "Uncommon",
-     "urlName": "shade_prime_systems",
-     "zh": null
-    },
-    {
      "name": "Bronco Prime Blueprint",
      "rarity": "Common",
      "urlName": "bronco_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Shade Prime Systems",
+     "rarity": "Uncommon",
+     "urlName": "shade_prime_systems",
      "zh": null
     },
     {
@@ -13194,15 +13194,15 @@
      "zh": null
     },
     {
-     "name": "Akarius Prime Receiver",
-     "rarity": "Rare",
-     "urlName": "akarius_prime_receiver",
-     "zh": null
-    },
-    {
      "name": "Yareli Prime Chassis Blueprint",
      "rarity": "Common",
      "urlName": "yareli_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Akarius Prime Receiver",
+     "rarity": "Rare",
+     "urlName": "akarius_prime_receiver",
      "zh": null
     }
    ],
@@ -13372,6 +13372,12 @@
      "zh": null
     },
     {
+     "name": "Steflos Prime Receiver",
+     "rarity": "Common",
+     "urlName": "steflos_prime_receiver",
+     "zh": null
+    },
+    {
      "name": "Gyre Prime Chassis Blueprint",
      "rarity": "Uncommon",
      "urlName": "gyre_prime_chassis_blueprint",
@@ -13381,12 +13387,6 @@
      "name": "Dual Zoren Prime Blueprint",
      "rarity": "Uncommon",
      "urlName": "dual_zoren_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Steflos Prime Receiver",
-     "rarity": "Common",
-     "urlName": "steflos_prime_receiver",
      "zh": null
     }
    ],
@@ -13424,15 +13424,15 @@
      "zh": "Forma 蓝图"
     },
     {
-     "name": "Mag Prime Neuroptics Blueprint",
-     "rarity": "Common",
-     "urlName": "mag_prime_neuroptics_blueprint",
-     "zh": null
-    },
-    {
      "name": "Boar Prime Stock",
      "rarity": "Rare",
      "urlName": "boar_prime_stock",
+     "zh": null
+    },
+    {
+     "name": "Mag Prime Neuroptics Blueprint",
+     "rarity": "Common",
+     "urlName": "mag_prime_neuroptics_blueprint",
      "zh": null
     },
     {
@@ -13616,6 +13616,12 @@
      "zh": "Forma 蓝图"
     },
     {
+     "name": "Scindo Prime Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "scindo_prime_blueprint",
+     "zh": null
+    },
+    {
      "name": "Rhino Prime Neuroptics Blueprint",
      "rarity": "Uncommon",
      "urlName": "rhino_prime_neuroptics_blueprint",
@@ -13631,12 +13637,6 @@
      "name": "Boltor Prime Blueprint",
      "rarity": "Rare",
      "urlName": "boltor_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Scindo Prime Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "scindo_prime_blueprint",
      "zh": null
     },
     {
@@ -14581,6 +14581,12 @@
      "zh": null
     },
     {
+     "name": "Scindo Prime Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "scindo_prime_blueprint",
+     "zh": null
+    },
+    {
      "name": "Nyx Prime Systems Blueprint",
      "rarity": "Uncommon",
      "urlName": "nyx_prime_systems_blueprint",
@@ -14590,12 +14596,6 @@
      "name": "Valkyr Prime Blueprint",
      "rarity": "Common",
      "urlName": "valkyr_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Scindo Prime Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "scindo_prime_blueprint",
      "zh": null
     }
    ],
@@ -15017,6 +15017,12 @@
      "zh": "Forma 蓝图"
     },
     {
+     "name": "Perigale Prime Receiver",
+     "rarity": "Uncommon",
+     "urlName": "perigale_prime_receiver",
+     "zh": null
+    },
+    {
      "name": "Lavos Prime Blueprint",
      "rarity": "Uncommon",
      "urlName": "lavos_prime_blueprint",
@@ -15032,12 +15038,6 @@
      "name": "Cedo Prime Blueprint",
      "rarity": "Rare",
      "urlName": "cedo_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Perigale Prime Receiver",
-     "rarity": "Uncommon",
-     "urlName": "perigale_prime_receiver",
      "zh": null
     },
     {
@@ -15085,6 +15085,12 @@
      "zh": null
     },
     {
+     "name": "Corufell Prime Stock",
+     "rarity": "Common",
+     "urlName": "corufell_prime_stock",
+     "zh": null
+    },
+    {
      "name": "Cedo Prime Blueprint",
      "rarity": "Rare",
      "urlName": "cedo_prime_blueprint",
@@ -15094,12 +15100,6 @@
      "name": "Yareli Prime Blueprint",
      "rarity": "Uncommon",
      "urlName": "yareli_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Corufell Prime Stock",
-     "rarity": "Common",
-     "urlName": "corufell_prime_stock",
      "zh": null
     }
    ],
@@ -15329,15 +15329,15 @@
      "zh": "Forma 蓝图"
     },
     {
-     "name": "Orthos Prime Handle",
-     "rarity": "Common",
-     "urlName": "orthos_prime_handle",
-     "zh": null
-    },
-    {
      "name": "Bronco Prime Blueprint",
      "rarity": "Common",
      "urlName": "bronco_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Orthos Prime Handle",
+     "rarity": "Common",
+     "urlName": "orthos_prime_handle",
      "zh": null
     },
     {
@@ -15913,6 +15913,12 @@
      "zh": null
     },
     {
+     "name": "Reaper Prime Handle",
+     "rarity": "Common",
+     "urlName": "reaper_prime_handle",
+     "zh": null
+    },
+    {
      "name": "Ember Prime Systems Blueprint",
      "rarity": "Uncommon",
      "urlName": "ember_prime_systems_blueprint",
@@ -15928,12 +15934,6 @@
      "name": "Frost Prime Chassis Blueprint",
      "rarity": "Common",
      "urlName": "frost_prime_chassis_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Reaper Prime Handle",
-     "rarity": "Common",
-     "urlName": "reaper_prime_handle",
      "zh": null
     }
    ],
@@ -15965,6 +15965,12 @@
    ],
    "rewards": [
     {
+     "name": "Frost Prime Systems Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "frost_prime_systems_blueprint",
+     "zh": null
+    },
+    {
      "name": "Glaive Prime Blueprint",
      "rarity": "Rare",
      "urlName": "glaive_prime_blueprint",
@@ -15974,12 +15980,6 @@
      "name": "Loki Prime Chassis Blueprint",
      "rarity": "Uncommon",
      "urlName": "loki_prime_chassis_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Frost Prime Systems Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "frost_prime_systems_blueprint",
      "zh": null
     },
     {
@@ -16743,15 +16743,15 @@
      "zh": null
     },
     {
-     "name": "Lavos Prime Chassis Blueprint",
-     "rarity": "Common",
-     "urlName": "lavos_prime_chassis_blueprint",
-     "zh": null
-    },
-    {
      "name": "Vadarya Prime Receiver",
      "rarity": "Uncommon",
      "urlName": "vadarya_prime_receiver",
+     "zh": null
+    },
+    {
+     "name": "Lavos Prime Chassis Blueprint",
+     "rarity": "Common",
+     "urlName": "lavos_prime_chassis_blueprint",
      "zh": null
     },
     {
@@ -16801,15 +16801,15 @@
      "zh": null
     },
     {
-     "name": "Nami Skyla Prime Handle",
-     "rarity": "Uncommon",
-     "urlName": "nami_skyla_prime_handle",
-     "zh": null
-    },
-    {
      "name": "Bronco Prime Blueprint",
      "rarity": "Common",
      "urlName": "bronco_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Nami Skyla Prime Handle",
+     "rarity": "Uncommon",
+     "urlName": "nami_skyla_prime_handle",
      "zh": null
     },
     {
@@ -18210,9 +18210,9 @@
      "zh": null
     },
     {
-     "name": "Cedo Prime Receiver",
-     "rarity": "Uncommon",
-     "urlName": "cedo_prime_receiver",
+     "name": "Kompressa Prime Barrel",
+     "rarity": "Rare",
+     "urlName": "kompressa_prime_barrel",
      "zh": null
     },
     {
@@ -18222,15 +18222,15 @@
      "zh": null
     },
     {
-     "name": "Trumna Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "trumna_prime_blueprint",
+     "name": "Cedo Prime Receiver",
+     "rarity": "Uncommon",
+     "urlName": "cedo_prime_receiver",
      "zh": null
     },
     {
-     "name": "Kompressa Prime Barrel",
-     "rarity": "Rare",
-     "urlName": "kompressa_prime_barrel",
+     "name": "Trumna Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "trumna_prime_blueprint",
      "zh": null
     }
    ],
@@ -19233,6 +19233,12 @@
      "zh": null
     },
     {
+     "name": "Reaper Prime Blade",
+     "rarity": "Uncommon",
+     "urlName": "reaper_prime_blade",
+     "zh": null
+    },
+    {
      "name": "Mag Prime Blueprint",
      "rarity": "Rare",
      "urlName": "mag_prime_blueprint",
@@ -19242,12 +19248,6 @@
      "name": "Dakra Prime Handle",
      "rarity": "Common",
      "urlName": "dakra_prime_handle",
-     "zh": null
-    },
-    {
-     "name": "Reaper Prime Blade",
-     "rarity": "Uncommon",
-     "urlName": "reaper_prime_blade",
      "zh": null
     }
    ],
@@ -19420,15 +19420,15 @@
      "zh": null
     },
     {
-     "name": "Fang Prime Blade",
-     "rarity": "Common",
-     "urlName": "fang_prime_blade",
-     "zh": null
-    },
-    {
      "name": "Bronco Prime Blueprint",
      "rarity": "Common",
      "urlName": "bronco_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Fang Prime Blade",
+     "rarity": "Common",
+     "urlName": "fang_prime_blade",
      "zh": null
     },
     {
@@ -19606,6 +19606,12 @@
      "zh": "Forma 蓝图"
     },
     {
+     "name": "Bronco Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "bronco_prime_blueprint",
+     "zh": null
+    },
+    {
      "name": "Gram Prime Blade",
      "rarity": "Common",
      "urlName": "gram_prime_blade",
@@ -19615,12 +19621,6 @@
      "name": "Ivara Prime Blueprint",
      "rarity": "Uncommon",
      "urlName": "ivara_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Bronco Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "bronco_prime_blueprint",
      "zh": null
     },
     {
@@ -21590,6 +21590,12 @@
      "zh": null
     },
     {
+     "name": "Afentis Prime Handle",
+     "rarity": "Common",
+     "urlName": "afentis_prime_handle",
+     "zh": null
+    },
+    {
      "name": "Cedo Prime Receiver",
      "rarity": "Uncommon",
      "urlName": "cedo_prime_receiver",
@@ -21611,12 +21617,6 @@
      "name": "Quassus Prime Blade",
      "rarity": "Rare",
      "urlName": "quassus_prime_blade",
-     "zh": null
-    },
-    {
-     "name": "Afentis Prime Handle",
-     "rarity": "Common",
-     "urlName": "afentis_prime_handle",
      "zh": null
     }
    ],
@@ -21660,15 +21660,15 @@
      "zh": null
     },
     {
-     "name": "Hydroid Prime Chassis Blueprint",
-     "rarity": "Common",
-     "urlName": "hydroid_prime_chassis_blueprint",
-     "zh": null
-    },
-    {
      "name": "Mesa Prime Chassis Blueprint",
      "rarity": "Common",
      "urlName": "mesa_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Hydroid Prime Chassis Blueprint",
+     "rarity": "Common",
+     "urlName": "hydroid_prime_chassis_blueprint",
      "zh": null
     },
     {
@@ -21987,6 +21987,12 @@
      "zh": null
     },
     {
+     "name": "Hikou Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "hikou_prime_blueprint",
+     "zh": null
+    },
+    {
      "name": "Paris Prime String",
      "rarity": "Common",
      "urlName": "paris_prime_string",
@@ -21996,12 +22002,6 @@
      "name": "Spira Prime Pouch",
      "rarity": "Rare",
      "urlName": "spira_prime_pouch",
-     "zh": null
-    },
-    {
-     "name": "Hikou Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "hikou_prime_blueprint",
      "zh": null
     }
    ],
@@ -24085,15 +24085,15 @@
      "zh": null
     },
     {
-     "name": "Trumna Prime Barrel",
-     "rarity": "Rare",
-     "urlName": "trumna_prime_barrel",
-     "zh": null
-    },
-    {
      "name": "Perigale Prime Receiver",
      "rarity": "Uncommon",
      "urlName": "perigale_prime_receiver",
+     "zh": null
+    },
+    {
+     "name": "Trumna Prime Barrel",
+     "rarity": "Rare",
+     "urlName": "trumna_prime_barrel",
      "zh": null
     },
     {
@@ -24585,6 +24585,12 @@
      "zh": "Forma 蓝图"
     },
     {
+     "name": "Bronco Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "bronco_prime_blueprint",
+     "zh": null
+    },
+    {
      "name": "Ash Prime Chassis Blueprint",
      "rarity": "Common",
      "urlName": "ash_prime_chassis_blueprint",
@@ -24594,12 +24600,6 @@
      "name": "Fragor Prime Handle",
      "rarity": "Uncommon",
      "urlName": "fragor_prime_handle",
-     "zh": null
-    },
-    {
-     "name": "Bronco Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "bronco_prime_blueprint",
      "zh": null
     },
     {
@@ -25415,6 +25415,12 @@
      "zh": null
     },
     {
+     "name": "Yareli Prime Chassis Blueprint",
+     "rarity": "Common",
+     "urlName": "yareli_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
      "name": "Sevagoth Prime Blueprint",
      "rarity": "Uncommon",
      "urlName": "sevagoth_prime_blueprint",
@@ -25424,12 +25430,6 @@
      "name": "Zylok Prime Blueprint",
      "rarity": "Rare",
      "urlName": "zylok_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Yareli Prime Chassis Blueprint",
-     "rarity": "Common",
-     "urlName": "yareli_prime_chassis_blueprint",
      "zh": null
     },
     {
@@ -25479,6 +25479,12 @@
      "zh": null
     },
     {
+     "name": "Akjagara Prime Barrel",
+     "rarity": "Rare",
+     "urlName": "akjagara_prime_barrel",
+     "zh": null
+    },
+    {
      "name": "Orthos Prime Handle",
      "rarity": "Common",
      "urlName": "orthos_prime_handle",
@@ -25494,12 +25500,6 @@
      "name": "Ballistica Prime Lower Limb",
      "rarity": "Common",
      "urlName": "ballistica_prime_lower_limb",
-     "zh": null
-    },
-    {
-     "name": "Akjagara Prime Barrel",
-     "rarity": "Rare",
-     "urlName": "akjagara_prime_barrel",
      "zh": null
     }
    ],
@@ -25671,15 +25671,15 @@
      "zh": null
     },
     {
-     "name": "Braton Prime Receiver",
-     "rarity": "Uncommon",
-     "urlName": "braton_prime_receiver",
-     "zh": null
-    },
-    {
      "name": "Bronco Prime Blueprint",
      "rarity": "Common",
      "urlName": "bronco_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Braton Prime Receiver",
+     "rarity": "Uncommon",
+     "urlName": "braton_prime_receiver",
      "zh": null
     },
     {
@@ -26240,6 +26240,12 @@
      "zh": null
     },
     {
+     "name": "Mag Prime Chassis Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "mag_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
      "name": "Orthos Prime Handle",
      "rarity": "Common",
      "urlName": "orthos_prime_handle",
@@ -26255,12 +26261,6 @@
      "name": "Dakra Prime Handle",
      "rarity": "Common",
      "urlName": "dakra_prime_handle",
-     "zh": null
-    },
-    {
-     "name": "Mag Prime Chassis Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "mag_prime_chassis_blueprint",
      "zh": null
     }
    ],
@@ -26362,6 +26362,18 @@
      "zh": "Forma 蓝图"
     },
     {
+     "name": "Mag Prime Chassis Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "mag_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Boar Prime Stock",
+     "rarity": "Rare",
+     "urlName": "boar_prime_stock",
+     "zh": null
+    },
+    {
      "name": "Dakra Prime Blueprint",
      "rarity": "Uncommon",
      "urlName": "dakra_prime_blueprint",
@@ -26374,21 +26386,9 @@
      "zh": null
     },
     {
-     "name": "Boar Prime Stock",
-     "rarity": "Rare",
-     "urlName": "boar_prime_stock",
-     "zh": null
-    },
-    {
      "name": "Soma Prime Blueprint",
      "rarity": "Common",
      "urlName": "soma_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Mag Prime Chassis Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "mag_prime_chassis_blueprint",
      "zh": null
     }
    ],
@@ -26875,6 +26875,12 @@
      "zh": "Forma 蓝图"
     },
     {
+     "name": "Scindo Prime Handle",
+     "rarity": "Uncommon",
+     "urlName": "scindo_prime_handle",
+     "zh": null
+    },
+    {
      "name": "Saryn Prime Systems Blueprint",
      "rarity": "Common",
      "urlName": "saryn_prime_systems_blueprint",
@@ -26896,12 +26902,6 @@
      "name": "Nova Prime Neuroptics Blueprint",
      "rarity": "Common",
      "urlName": "nova_prime_neuroptics_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Scindo Prime Handle",
-     "rarity": "Uncommon",
-     "urlName": "scindo_prime_handle",
      "zh": null
     }
    ],
@@ -27073,6 +27073,12 @@
      "zh": null
     },
     {
+     "name": "Mesa Prime Chassis Blueprint",
+     "rarity": "Common",
+     "urlName": "mesa_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
      "name": "Chroma Prime Systems Blueprint",
      "rarity": "Rare",
      "urlName": "chroma_prime_systems_blueprint",
@@ -27082,12 +27088,6 @@
      "name": "Atlas Prime Systems Blueprint",
      "rarity": "Uncommon",
      "urlName": "atlas_prime_systems_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Mesa Prime Chassis Blueprint",
-     "rarity": "Common",
-     "urlName": "mesa_prime_chassis_blueprint",
      "zh": null
     },
     {
@@ -27513,15 +27513,15 @@
      "zh": null
     },
     {
-     "name": "Lavos Prime Chassis Blueprint",
-     "rarity": "Common",
-     "urlName": "lavos_prime_chassis_blueprint",
+     "name": "Daikyu Prime Upper Limb",
+     "rarity": "Uncommon",
+     "urlName": "daikyu_prime_upper_limb",
      "zh": null
     },
     {
-     "name": "Kompressa Prime Blueprint",
+     "name": "Lavos Prime Chassis Blueprint",
      "rarity": "Common",
-     "urlName": "kompressa_prime_blueprint",
+     "urlName": "lavos_prime_chassis_blueprint",
      "zh": null
     },
     {
@@ -27531,9 +27531,9 @@
      "zh": null
     },
     {
-     "name": "Daikyu Prime Upper Limb",
-     "rarity": "Uncommon",
-     "urlName": "daikyu_prime_upper_limb",
+     "name": "Kompressa Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "kompressa_prime_blueprint",
      "zh": null
     }
    ],
@@ -28079,15 +28079,15 @@
      "zh": null
     },
     {
-     "name": "Cedo Prime Receiver",
-     "rarity": "Uncommon",
-     "urlName": "cedo_prime_receiver",
-     "zh": null
-    },
-    {
      "name": "Afentis Prime Handle",
      "rarity": "Common",
      "urlName": "afentis_prime_handle",
+     "zh": null
+    },
+    {
+     "name": "Cedo Prime Receiver",
+     "rarity": "Uncommon",
+     "urlName": "cedo_prime_receiver",
      "zh": null
     },
     {
@@ -28189,6 +28189,12 @@
    ],
    "rewards": [
     {
+     "name": "Bronco Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "bronco_prime_blueprint",
+     "zh": null
+    },
+    {
      "name": "Pyrana Prime Barrel",
      "rarity": "Common",
      "urlName": "pyrana_prime_barrel",
@@ -28198,12 +28204,6 @@
      "name": "Rubico Prime Stock",
      "rarity": "Uncommon",
      "urlName": "rubico_prime_stock",
-     "zh": null
-    },
-    {
-     "name": "Bronco Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "bronco_prime_blueprint",
      "zh": null
     },
     {
@@ -28521,15 +28521,15 @@
      "zh": null
     },
     {
-     "name": "Epitaph Prime Receiver",
-     "rarity": "Rare",
-     "urlName": "epitaph_prime_receiver",
-     "zh": null
-    },
-    {
      "name": "Daikyu Prime Upper Limb",
      "rarity": "Uncommon",
      "urlName": "daikyu_prime_upper_limb",
+     "zh": null
+    },
+    {
+     "name": "Epitaph Prime Receiver",
+     "rarity": "Rare",
+     "urlName": "epitaph_prime_receiver",
      "zh": null
     },
     {
@@ -28708,9 +28708,9 @@
      "zh": null
     },
     {
-     "name": "Latron Prime Stock",
-     "rarity": "Common",
-     "urlName": "latron_prime_stock",
+     "name": "Frost Prime Blueprint",
+     "rarity": "Rare",
+     "urlName": "frost_prime_blueprint",
      "zh": null
     },
     {
@@ -28720,15 +28720,15 @@
      "zh": null
     },
     {
-     "name": "Ember Prime Chassis Blueprint",
+     "name": "Latron Prime Stock",
      "rarity": "Common",
-     "urlName": "ember_prime_chassis_blueprint",
+     "urlName": "latron_prime_stock",
      "zh": null
     },
     {
-     "name": "Frost Prime Blueprint",
-     "rarity": "Rare",
-     "urlName": "frost_prime_blueprint",
+     "name": "Ember Prime Chassis Blueprint",
+     "rarity": "Common",
+     "urlName": "ember_prime_chassis_blueprint",
      "zh": null
     },
     {
@@ -28772,21 +28772,9 @@
      "zh": null
     },
     {
-     "name": "Glaive Prime Disc",
-     "rarity": "Uncommon",
-     "urlName": "glaive_prime_disc",
-     "zh": null
-    },
-    {
-     "name": "Loki Prime Blueprint",
+     "name": "Ember Prime Neuroptics Blueprint",
      "rarity": "Common",
-     "urlName": "loki_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Reaper Prime Handle",
-     "rarity": "Common",
-     "urlName": "reaper_prime_handle",
+     "urlName": "ember_prime_neuroptics_blueprint",
      "zh": null
     },
     {
@@ -28796,9 +28784,21 @@
      "zh": null
     },
     {
-     "name": "Ember Prime Neuroptics Blueprint",
+     "name": "Reaper Prime Handle",
      "rarity": "Common",
-     "urlName": "ember_prime_neuroptics_blueprint",
+     "urlName": "reaper_prime_handle",
+     "zh": null
+    },
+    {
+     "name": "Glaive Prime Disc",
+     "rarity": "Uncommon",
+     "urlName": "glaive_prime_disc",
+     "zh": null
+    },
+    {
+     "name": "Loki Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "loki_prime_blueprint",
      "zh": null
     }
    ],
@@ -28836,18 +28836,6 @@
      "zh": "Forma 蓝图"
     },
     {
-     "name": "Reaper Prime Handle",
-     "rarity": "Common",
-     "urlName": "reaper_prime_handle",
-     "zh": null
-    },
-    {
-     "name": "Latron Prime Stock",
-     "rarity": "Common",
-     "urlName": "latron_prime_stock",
-     "zh": null
-    },
-    {
      "name": "Mag Prime Chassis Blueprint",
      "rarity": "Uncommon",
      "urlName": "mag_prime_chassis_blueprint",
@@ -28857,6 +28845,18 @@
      "name": "Frost Prime Blueprint",
      "rarity": "Rare",
      "urlName": "frost_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Reaper Prime Handle",
+     "rarity": "Common",
+     "urlName": "reaper_prime_handle",
+     "zh": null
+    },
+    {
+     "name": "Latron Prime Stock",
+     "rarity": "Common",
+     "urlName": "latron_prime_stock",
      "zh": null
     },
     {
@@ -28900,6 +28900,12 @@
      "zh": null
     },
     {
+     "name": "Bronco Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "bronco_prime_blueprint",
+     "zh": null
+    },
+    {
      "name": "Orthos Prime Handle",
      "rarity": "Common",
      "urlName": "orthos_prime_handle",
@@ -28909,12 +28915,6 @@
      "name": "Shade Prime Systems",
      "rarity": "Uncommon",
      "urlName": "shade_prime_systems",
-     "zh": null
-    },
-    {
-     "name": "Bronco Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "bronco_prime_blueprint",
      "zh": null
     },
     {
@@ -30704,6 +30704,12 @@
      "zh": null
     },
     {
+     "name": "Kompressa Prime Barrel",
+     "rarity": "Rare",
+     "urlName": "kompressa_prime_barrel",
+     "zh": null
+    },
+    {
      "name": "Protea Prime Blueprint",
      "rarity": "Common",
      "urlName": "protea_prime_blueprint",
@@ -30713,12 +30719,6 @@
      "name": "Acceltra Prime Receiver",
      "rarity": "Uncommon",
      "urlName": "acceltra_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "Kompressa Prime Barrel",
-     "rarity": "Rare",
-     "urlName": "kompressa_prime_barrel",
      "zh": null
     }
    ],
@@ -31594,15 +31594,15 @@
      "zh": null
     },
     {
-     "name": "Ash Prime Neuroptics Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "ash_prime_neuroptics_blueprint",
-     "zh": null
-    },
-    {
      "name": "Hikou Prime Blueprint",
      "rarity": "Common",
      "urlName": "hikou_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Ash Prime Neuroptics Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "ash_prime_neuroptics_blueprint",
      "zh": null
     },
     {
@@ -31838,9 +31838,21 @@
      "zh": "Forma 蓝图"
     },
     {
+     "name": "Scindo Prime Handle",
+     "rarity": "Uncommon",
+     "urlName": "scindo_prime_handle",
+     "zh": null
+    },
+    {
      "name": "Hikou Prime Pouch",
      "rarity": "Common",
      "urlName": "hikou_prime_pouch",
+     "zh": null
+    },
+    {
+     "name": "Nyx Prime Neuroptics Blueprint",
+     "rarity": "Rare",
+     "urlName": "nyx_prime_neuroptics_blueprint",
      "zh": null
     },
     {
@@ -31853,18 +31865,6 @@
      "name": "Boltor Prime Barrel",
      "rarity": "Common",
      "urlName": "boltor_prime_barrel",
-     "zh": null
-    },
-    {
-     "name": "Scindo Prime Handle",
-     "rarity": "Uncommon",
-     "urlName": "scindo_prime_handle",
-     "zh": null
-    },
-    {
-     "name": "Nyx Prime Neuroptics Blueprint",
-     "rarity": "Rare",
-     "urlName": "nyx_prime_neuroptics_blueprint",
      "zh": null
     }
    ],
@@ -32156,18 +32156,6 @@
      "zh": null
     },
     {
-     "name": "Cernos Prime Upper Limb",
-     "rarity": "Common",
-     "urlName": "cernos_prime_upper_limb",
-     "zh": null
-    },
-    {
-     "name": "Valkyr Prime Neuroptics Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "valkyr_prime_neuroptics_blueprint",
-     "zh": null
-    },
-    {
      "name": "Scindo Prime Handle",
      "rarity": "Common",
      "urlName": "scindo_prime_handle",
@@ -32177,6 +32165,18 @@
      "name": "Nyx Prime Neuroptics Blueprint",
      "rarity": "Rare",
      "urlName": "nyx_prime_neuroptics_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Cernos Prime Upper Limb",
+     "rarity": "Common",
+     "urlName": "cernos_prime_upper_limb",
+     "zh": null
+    },
+    {
+     "name": "Valkyr Prime Neuroptics Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "valkyr_prime_neuroptics_blueprint",
      "zh": null
     }
    ],
@@ -32732,27 +32732,27 @@
      "zh": null
     },
     {
-     "name": "Odonata Prime Systems Blueprint",
-     "rarity": "Common",
-     "urlName": "odonata_prime_systems_blueprint",
-     "zh": null
-    },
-    {
      "name": "Volt Prime Chassis Blueprint",
      "rarity": "Uncommon",
      "urlName": "volt_prime_chassis_blueprint",
      "zh": null
     },
     {
-     "name": "Wyrm Prime Systems",
-     "rarity": "Uncommon",
-     "urlName": "wyrm_prime_systems",
+     "name": "Odonata Prime Systems Blueprint",
+     "rarity": "Common",
+     "urlName": "odonata_prime_systems_blueprint",
      "zh": null
     },
     {
      "name": "Loki Prime Neuroptics Blueprint",
      "rarity": "Common",
      "urlName": "loki_prime_neuroptics_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Wyrm Prime Systems",
+     "rarity": "Uncommon",
+     "urlName": "wyrm_prime_systems",
      "zh": null
     }
    ],
@@ -33948,6 +33948,12 @@
      "zh": null
     },
     {
+     "name": "Daikyu Prime Upper Limb",
+     "rarity": "Uncommon",
+     "urlName": "daikyu_prime_upper_limb",
+     "zh": null
+    },
+    {
      "name": "Protea Prime Systems Blueprint",
      "rarity": "Rare",
      "urlName": "protea_prime_systems_blueprint",
@@ -33963,12 +33969,6 @@
      "name": "Akarius Prime Link",
      "rarity": "Uncommon",
      "urlName": "akarius_prime_link",
-     "zh": null
-    },
-    {
-     "name": "Daikyu Prime Upper Limb",
-     "rarity": "Uncommon",
-     "urlName": "daikyu_prime_upper_limb",
      "zh": null
     }
    ],
@@ -35294,6 +35294,12 @@
      "zh": null
     },
     {
+     "name": "Ember Prime Neuroptics Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "ember_prime_neuroptics_blueprint",
+     "zh": null
+    },
+    {
      "name": "Sicarus Prime Receiver",
      "rarity": "Rare",
      "urlName": "sicarus_prime_receiver",
@@ -35303,12 +35309,6 @@
      "name": "Rhino Prime Neuroptics Blueprint",
      "rarity": "Uncommon",
      "urlName": "rhino_prime_neuroptics_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Ember Prime Neuroptics Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "ember_prime_neuroptics_blueprint",
      "zh": null
     },
     {
@@ -36010,15 +36010,15 @@
      "zh": null
     },
     {
-     "name": "Nikana Prime Blade",
-     "rarity": "Rare",
-     "urlName": "nikana_prime_blade",
-     "zh": null
-    },
-    {
      "name": "Volt Prime Chassis Blueprint",
      "rarity": "Uncommon",
      "urlName": "volt_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Nikana Prime Blade",
+     "rarity": "Rare",
+     "urlName": "nikana_prime_blade",
      "zh": null
     }
    ],
@@ -36056,15 +36056,15 @@
      "zh": "Forma 蓝图"
     },
     {
-     "name": "Valkyr Prime Systems Blueprint",
-     "rarity": "Rare",
-     "urlName": "valkyr_prime_systems_blueprint",
-     "zh": null
-    },
-    {
      "name": "Volt Prime Chassis Blueprint",
      "rarity": "Uncommon",
      "urlName": "volt_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Valkyr Prime Systems Blueprint",
+     "rarity": "Rare",
+     "urlName": "valkyr_prime_systems_blueprint",
      "zh": null
     },
     {
@@ -37326,15 +37326,15 @@
      "zh": null
     },
     {
-     "name": "Braton Prime Receiver",
-     "rarity": "Common",
-     "urlName": "braton_prime_receiver",
-     "zh": null
-    },
-    {
      "name": "Yareli Prime Chassis Blueprint",
      "rarity": "Common",
      "urlName": "yareli_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Braton Prime Receiver",
+     "rarity": "Common",
+     "urlName": "braton_prime_receiver",
      "zh": null
     },
     {
@@ -37446,15 +37446,15 @@
      "zh": null
     },
     {
-     "name": "Yareli Prime Neuroptics Blueprint",
-     "rarity": "Rare",
-     "urlName": "yareli_prime_neuroptics_blueprint",
-     "zh": null
-    },
-    {
      "name": "Daikyu Prime Upper Limb",
      "rarity": "Uncommon",
      "urlName": "daikyu_prime_upper_limb",
+     "zh": null
+    },
+    {
+     "name": "Yareli Prime Neuroptics Blueprint",
+     "rarity": "Rare",
+     "urlName": "yareli_prime_neuroptics_blueprint",
      "zh": null
     },
     {
@@ -38016,15 +38016,21 @@
      "zh": null
     },
     {
-     "name": "Atlas Prime Systems Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "atlas_prime_systems_blueprint",
+     "name": "Akjagara Prime Barrel",
+     "rarity": "Rare",
+     "urlName": "akjagara_prime_barrel",
      "zh": null
     },
     {
      "name": "Mesa Prime Chassis Blueprint",
      "rarity": "Common",
      "urlName": "mesa_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Atlas Prime Systems Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "atlas_prime_systems_blueprint",
      "zh": null
     },
     {
@@ -38037,12 +38043,6 @@
      "name": "Equinox Prime Neuroptics Blueprint",
      "rarity": "Uncommon",
      "urlName": "equinox_prime_neuroptics_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Akjagara Prime Barrel",
-     "rarity": "Rare",
-     "urlName": "akjagara_prime_barrel",
      "zh": null
     }
    ],
@@ -38214,6 +38214,12 @@
      "zh": null
     },
     {
+     "name": "Akjagara Prime Barrel",
+     "rarity": "Rare",
+     "urlName": "akjagara_prime_barrel",
+     "zh": null
+    },
+    {
      "name": "Ballistica Prime String",
      "rarity": "Uncommon",
      "urlName": "ballistica_prime_string",
@@ -38229,12 +38235,6 @@
      "name": "Nami Skyla Prime Blueprint",
      "rarity": "Common",
      "urlName": "nami_skyla_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Akjagara Prime Barrel",
-     "rarity": "Rare",
-     "urlName": "akjagara_prime_barrel",
      "zh": null
     }
    ],
@@ -38412,15 +38412,15 @@
      "zh": null
     },
     {
-     "name": "Pyrana Prime Barrel",
-     "rarity": "Common",
-     "urlName": "pyrana_prime_barrel",
-     "zh": null
-    },
-    {
      "name": "Akjagara Prime Barrel",
      "rarity": "Rare",
      "urlName": "akjagara_prime_barrel",
+     "zh": null
+    },
+    {
+     "name": "Pyrana Prime Barrel",
+     "rarity": "Common",
+     "urlName": "pyrana_prime_barrel",
      "zh": null
     },
     {
@@ -38840,6 +38840,18 @@
      "zh": null
     },
     {
+     "name": "Yareli Prime Chassis Blueprint",
+     "rarity": "Common",
+     "urlName": "yareli_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Athodai Prime Barrel",
+     "rarity": "Rare",
+     "urlName": "athodai_prime_barrel",
+     "zh": null
+    },
+    {
      "name": "Perigale Prime Stock",
      "rarity": "Common",
      "urlName": "perigale_prime_stock",
@@ -38852,21 +38864,9 @@
      "zh": null
     },
     {
-     "name": "Yareli Prime Chassis Blueprint",
-     "rarity": "Common",
-     "urlName": "yareli_prime_chassis_blueprint",
-     "zh": null
-    },
-    {
      "name": "Sarofang Prime Blueprint",
      "rarity": "Uncommon",
      "urlName": "sarofang_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Athodai Prime Barrel",
-     "rarity": "Rare",
-     "urlName": "athodai_prime_barrel",
      "zh": null
     }
    ],
@@ -39032,6 +39032,12 @@
      "zh": "Forma 蓝图"
     },
     {
+     "name": "Mag Prime Chassis Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "mag_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
      "name": "Dakra Prime Blade",
      "rarity": "Uncommon",
      "urlName": "dakra_prime_blade",
@@ -39047,12 +39053,6 @@
      "name": "Boltor Prime Blueprint",
      "rarity": "Rare",
      "urlName": "boltor_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Mag Prime Chassis Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "mag_prime_chassis_blueprint",
      "zh": null
     },
     {
@@ -39358,6 +39358,12 @@
      "zh": null
     },
     {
+     "name": "Boar Prime Stock",
+     "rarity": "Rare",
+     "urlName": "boar_prime_stock",
+     "zh": null
+    },
+    {
      "name": "Dakra Prime Blueprint",
      "rarity": "Uncommon",
      "urlName": "dakra_prime_blueprint",
@@ -39367,12 +39373,6 @@
      "name": "Latron Prime Receiver",
      "rarity": "Uncommon",
      "urlName": "latron_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "Boar Prime Stock",
-     "rarity": "Rare",
-     "urlName": "boar_prime_stock",
      "zh": null
     },
     {
@@ -39474,6 +39474,12 @@
    ],
    "rewards": [
     {
+     "name": "Mesa Prime Chassis Blueprint",
+     "rarity": "Common",
+     "urlName": "mesa_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
      "name": "Chroma Prime Systems Blueprint",
      "rarity": "Rare",
      "urlName": "chroma_prime_systems_blueprint",
@@ -39501,12 +39507,6 @@
      "name": "Kronen Prime Blueprint",
      "rarity": "Common",
      "urlName": "kronen_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Mesa Prime Chassis Blueprint",
-     "rarity": "Common",
-     "urlName": "mesa_prime_chassis_blueprint",
      "zh": null
     }
    ],
@@ -39862,9 +39862,9 @@
      "zh": null
     },
     {
-     "name": "Caliban Prime Neuroptics Blueprint",
-     "rarity": "Rare",
-     "urlName": "caliban_prime_neuroptics_blueprint",
+     "name": "Daikyu Prime Upper Limb",
+     "rarity": "Uncommon",
+     "urlName": "daikyu_prime_upper_limb",
      "zh": null
     },
     {
@@ -39874,15 +39874,15 @@
      "zh": null
     },
     {
-     "name": "Kompressa Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "kompressa_prime_blueprint",
+     "name": "Caliban Prime Neuroptics Blueprint",
+     "rarity": "Rare",
+     "urlName": "caliban_prime_neuroptics_blueprint",
      "zh": null
     },
     {
-     "name": "Daikyu Prime Upper Limb",
-     "rarity": "Uncommon",
-     "urlName": "daikyu_prime_upper_limb",
+     "name": "Kompressa Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "kompressa_prime_blueprint",
      "zh": null
     }
    ],
@@ -39920,6 +39920,12 @@
      "zh": null
     },
     {
+     "name": "Afentis Prime Barrel",
+     "rarity": "Uncommon",
+     "urlName": "afentis_prime_barrel",
+     "zh": null
+    },
+    {
      "name": "Caliban Prime Systems Blueprint",
      "rarity": "Rare",
      "urlName": "caliban_prime_systems_blueprint",
@@ -39941,12 +39947,6 @@
      "name": "Venato Prime Blueprint",
      "rarity": "Uncommon",
      "urlName": "venato_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Afentis Prime Barrel",
-     "rarity": "Uncommon",
-     "urlName": "afentis_prime_barrel",
      "zh": null
     }
    ],
@@ -40046,15 +40046,9 @@
      "zh": null
     },
     {
-     "name": "Caliban Prime Chassis Blueprint",
-     "rarity": "Common",
-     "urlName": "caliban_prime_chassis_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Corufell Prime Receiver",
-     "rarity": "Rare",
-     "urlName": "corufell_prime_receiver",
+     "name": "Afentis Prime Barrel",
+     "rarity": "Uncommon",
+     "urlName": "afentis_prime_barrel",
      "zh": null
     },
     {
@@ -40064,9 +40058,15 @@
      "zh": null
     },
     {
-     "name": "Afentis Prime Barrel",
-     "rarity": "Uncommon",
-     "urlName": "afentis_prime_barrel",
+     "name": "Caliban Prime Chassis Blueprint",
+     "rarity": "Common",
+     "urlName": "caliban_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Corufell Prime Receiver",
+     "rarity": "Rare",
+     "urlName": "corufell_prime_receiver",
      "zh": null
     }
    ],
@@ -40102,6 +40102,12 @@
      "zh": null
     },
     {
+     "name": "Vadarya Prime Receiver",
+     "rarity": "Uncommon",
+     "urlName": "vadarya_prime_receiver",
+     "zh": null
+    },
+    {
      "name": "Caliban Prime Systems Blueprint",
      "rarity": "Rare",
      "urlName": "caliban_prime_systems_blueprint",
@@ -40111,12 +40117,6 @@
      "name": "Daikyu Prime Blueprint",
      "rarity": "Common",
      "urlName": "daikyu_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Vadarya Prime Receiver",
-     "rarity": "Uncommon",
-     "urlName": "vadarya_prime_receiver",
      "zh": null
     },
     {
@@ -40813,15 +40813,15 @@
      "zh": null
     },
     {
-     "name": "Wyrm Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "wyrm_prime_blueprint",
-     "zh": null
-    },
-    {
      "name": "Reaper Prime Blade",
      "rarity": "Uncommon",
      "urlName": "reaper_prime_blade",
+     "zh": null
+    },
+    {
+     "name": "Wyrm Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "wyrm_prime_blueprint",
      "zh": null
     },
     {
@@ -41063,27 +41063,27 @@
      "zh": null
     },
     {
-     "name": "Ember Prime Chassis Blueprint",
-     "rarity": "Common",
-     "urlName": "ember_prime_chassis_blueprint",
-     "zh": null
-    },
-    {
      "name": "Frost Prime Blueprint",
      "rarity": "Rare",
      "urlName": "frost_prime_blueprint",
      "zh": null
     },
     {
-     "name": "Sicarus Prime Barrel",
+     "name": "Ember Prime Chassis Blueprint",
      "rarity": "Common",
-     "urlName": "sicarus_prime_barrel",
+     "urlName": "ember_prime_chassis_blueprint",
      "zh": null
     },
     {
      "name": "Bo Prime Handle",
      "rarity": "Uncommon",
      "urlName": "bo_prime_handle",
+     "zh": null
+    },
+    {
+     "name": "Sicarus Prime Barrel",
+     "rarity": "Common",
+     "urlName": "sicarus_prime_barrel",
      "zh": null
     }
    ],
@@ -42969,27 +42969,27 @@
      "zh": "Forma 蓝图"
     },
     {
-     "name": "Daikyu Prime Lower Limb",
-     "rarity": "Uncommon",
-     "urlName": "daikyu_prime_lower_limb",
-     "zh": null
-    },
-    {
      "name": "Bronco Prime Blueprint",
      "rarity": "Common",
      "urlName": "bronco_prime_blueprint",
      "zh": null
     },
     {
-     "name": "Venato Prime Blueprint",
+     "name": "Daikyu Prime Lower Limb",
      "rarity": "Uncommon",
-     "urlName": "venato_prime_blueprint",
+     "urlName": "daikyu_prime_lower_limb",
      "zh": null
     },
     {
      "name": "Kompressa Prime Barrel",
      "rarity": "Rare",
      "urlName": "kompressa_prime_barrel",
+     "zh": null
+    },
+    {
+     "name": "Venato Prime Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "venato_prime_blueprint",
      "zh": null
     },
     {
@@ -46291,6 +46291,12 @@
      "zh": "Forma 蓝图"
     },
     {
+     "name": "Hikou Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "hikou_prime_blueprint",
+     "zh": null
+    },
+    {
      "name": "Rhino Prime Blueprint",
      "rarity": "Rare",
      "urlName": "rhino_prime_blueprint",
@@ -46300,12 +46306,6 @@
      "name": "Nyx Prime Chassis Blueprint",
      "rarity": "Uncommon",
      "urlName": "nyx_prime_chassis_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Hikou Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "hikou_prime_blueprint",
      "zh": null
     },
     {
@@ -46483,15 +46483,15 @@
      "zh": null
     },
     {
-     "name": "Aksomati Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "aksomati_prime_blueprint",
-     "zh": null
-    },
-    {
      "name": "Mesa Prime Chassis Blueprint",
      "rarity": "Common",
      "urlName": "mesa_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Aksomati Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "aksomati_prime_blueprint",
      "zh": null
     },
     {
@@ -46798,6 +46798,18 @@
    ],
    "rewards": [
     {
+     "name": "Ember Prime Neuroptics Blueprint",
+     "rarity": "Common",
+     "urlName": "ember_prime_neuroptics_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Frost Prime Systems Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "frost_prime_systems_blueprint",
+     "zh": null
+    },
+    {
      "name": "Reaper Prime Blueprint",
      "rarity": "Common",
      "urlName": "reaper_prime_blueprint",
@@ -46819,18 +46831,6 @@
      "name": "Latron Prime Receiver",
      "rarity": "Common",
      "urlName": "latron_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "Frost Prime Systems Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "frost_prime_systems_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Ember Prime Neuroptics Blueprint",
-     "rarity": "Common",
-     "urlName": "ember_prime_neuroptics_blueprint",
      "zh": null
     }
    ],
@@ -47060,15 +47060,15 @@
      "zh": null
     },
     {
-     "name": "Akjagara Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "akjagara_prime_blueprint",
-     "zh": null
-    },
-    {
      "name": "Bronco Prime Blueprint",
      "rarity": "Common",
      "urlName": "bronco_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Akjagara Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "akjagara_prime_blueprint",
      "zh": null
     },
     {
@@ -47764,6 +47764,12 @@
      "zh": null
     },
     {
+     "name": "Vadarya Prime Receiver",
+     "rarity": "Uncommon",
+     "urlName": "vadarya_prime_receiver",
+     "zh": null
+    },
+    {
      "name": "Fang Prime Blade",
      "rarity": "Common",
      "urlName": "fang_prime_blade",
@@ -47779,12 +47785,6 @@
      "name": "Sevagoth Prime Chassis Blueprint",
      "rarity": "Rare",
      "urlName": "sevagoth_prime_chassis_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Vadarya Prime Receiver",
-     "rarity": "Uncommon",
-     "urlName": "vadarya_prime_receiver",
      "zh": null
     },
     {
@@ -49173,6 +49173,12 @@
      "zh": null
     },
     {
+     "name": "Yareli Prime Chassis Blueprint",
+     "rarity": "Common",
+     "urlName": "yareli_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
      "name": "Epitaph Prime Barrel",
      "rarity": "Uncommon",
      "urlName": "epitaph_prime_barrel",
@@ -49182,12 +49188,6 @@
      "name": "Xaku Prime Chassis Blueprint",
      "rarity": "Uncommon",
      "urlName": "xaku_prime_chassis_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Yareli Prime Chassis Blueprint",
-     "rarity": "Common",
-     "urlName": "yareli_prime_chassis_blueprint",
      "zh": null
     },
     {
@@ -49237,15 +49237,15 @@
      "zh": null
     },
     {
-     "name": "Xaku Prime Chassis Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "xaku_prime_chassis_blueprint",
-     "zh": null
-    },
-    {
      "name": "Yareli Prime Chassis Blueprint",
      "rarity": "Common",
      "urlName": "yareli_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Xaku Prime Chassis Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "xaku_prime_chassis_blueprint",
      "zh": null
     },
     {
@@ -49555,6 +49555,12 @@
      "zh": null
     },
     {
+     "name": "Styanax Prime Systems Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "styanax_prime_systems_blueprint",
+     "zh": null
+    },
+    {
      "name": "Trumna Prime Blueprint",
      "rarity": "Common",
      "urlName": "trumna_prime_blueprint",
@@ -49564,12 +49570,6 @@
      "name": "Yareli Prime Systems Blueprint",
      "rarity": "Rare",
      "urlName": "yareli_prime_systems_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Styanax Prime Systems Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "styanax_prime_systems_blueprint",
      "zh": null
     }
    ],
@@ -50431,6 +50431,12 @@
      "zh": null
     },
     {
+     "name": "Mesa Prime Chassis Blueprint",
+     "rarity": "Common",
+     "urlName": "mesa_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
      "name": "Caliban Prime Neuroptics Blueprint",
      "rarity": "Uncommon",
      "urlName": "caliban_prime_neuroptics_blueprint",
@@ -50440,12 +50446,6 @@
      "name": "Ember Prime Blueprint",
      "rarity": "Rare",
      "urlName": "ember_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Mesa Prime Chassis Blueprint",
-     "rarity": "Common",
-     "urlName": "mesa_prime_chassis_blueprint",
      "zh": null
     },
     {
@@ -50489,6 +50489,12 @@
    ],
    "rewards": [
     {
+     "name": "Ember Prime Neuroptics Blueprint",
+     "rarity": "Common",
+     "urlName": "ember_prime_neuroptics_blueprint",
+     "zh": null
+    },
+    {
      "name": "Ash Prime Chassis Blueprint",
      "rarity": "Common",
      "urlName": "ash_prime_chassis_blueprint",
@@ -50516,12 +50522,6 @@
      "name": "Caliban Prime Blueprint",
      "rarity": "Common",
      "urlName": "caliban_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Ember Prime Neuroptics Blueprint",
-     "rarity": "Common",
-     "urlName": "ember_prime_neuroptics_blueprint",
      "zh": null
     }
    ],
@@ -50553,15 +50553,15 @@
    ],
    "rewards": [
     {
-     "name": "Ash Prime Neuroptics Blueprint",
-     "rarity": "Common",
-     "urlName": "ash_prime_neuroptics_blueprint",
-     "zh": null
-    },
-    {
      "name": "Caliban Prime Chassis Blueprint",
      "rarity": "Common",
      "urlName": "caliban_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Ash Prime Neuroptics Blueprint",
+     "rarity": "Common",
+     "urlName": "ash_prime_neuroptics_blueprint",
      "zh": null
     },
     {
@@ -50586,100 +50586,6 @@
      "name": "Mesa Prime Blueprint",
      "rarity": "Common",
      "urlName": "mesa_prime_blueprint",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "axi_a24_relic": {
-   "name": "Axi A24",
-   "tier": "Axi",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "Alternox Prime Blueprint",
-     "rarity": "Rare",
-     "urlName": "alternox_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Daikyu Prime Upper Limb",
-     "rarity": "Uncommon",
-     "urlName": "daikyu_prime_upper_limb",
-     "zh": null
-    },
-    {
-     "name": "Afentis Prime Barrel",
-     "rarity": "Uncommon",
-     "urlName": "afentis_prime_barrel",
-     "zh": null
-    },
-    {
-     "name": "Yareli Prime Chassis Blueprint",
-     "rarity": "Common",
-     "urlName": "yareli_prime_chassis_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Vitrica Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "vitrica_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Bronco Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "bronco_prime_blueprint",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "axi_a25_relic": {
-   "name": "Axi A25",
-   "tier": "Axi",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "Fang Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "fang_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Venato Prime Handle",
-     "rarity": "Common",
-     "urlName": "venato_prime_handle",
-     "zh": null
-    },
-    {
-     "name": "Athodai Prime Barrel",
-     "rarity": "Rare",
-     "urlName": "athodai_prime_barrel",
-     "zh": null
-    },
-    {
-     "name": "Vadarya Prime Receiver",
-     "rarity": "Uncommon",
-     "urlName": "vadarya_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "Styanax Prime Systems Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "styanax_prime_systems_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Corufell Prime Stock",
-     "rarity": "Common",
-     "urlName": "corufell_prime_stock",
      "zh": null
     }
    ],
@@ -50733,100 +50639,6 @@
    "varzia": false,
    "varziaSet": null
   },
-  "axi_b13_relic": {
-   "name": "Axi B13",
-   "tier": "Axi",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "2X Forma Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Boar Prime Stock",
-     "rarity": "Rare",
-     "urlName": "boar_prime_stock",
-     "zh": null
-    },
-    {
-     "name": "Frost Prime Systems Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "frost_prime_systems_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Mesa Prime Chassis Blueprint",
-     "rarity": "Common",
-     "urlName": "mesa_prime_chassis_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Carrier Prime",
-     "rarity": "Common",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Vectis Prime Barrel",
-     "rarity": "Common",
-     "urlName": "vectis_prime_barrel",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "axi_c14_relic": {
-   "name": "Axi C14",
-   "tier": "Axi",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "Vadarya Prime Stock",
-     "rarity": "Common",
-     "urlName": "vadarya_prime_stock",
-     "zh": null
-    },
-    {
-     "name": "2X Forma Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Burston Prime Stock",
-     "rarity": "Common",
-     "urlName": "burston_prime_stock",
-     "zh": null
-    },
-    {
-     "name": "Daikyu Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "daikyu_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Citrine Prime Blueprint",
-     "rarity": "Rare",
-     "urlName": "citrine_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Perigale Prime Receiver",
-     "rarity": "Uncommon",
-     "urlName": "perigale_prime_receiver",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
   "axi_f6_relic": {
    "name": "Axi F6",
    "tier": "Axi",
@@ -50868,100 +50680,6 @@
      "name": "Reaper Prime Blade",
      "rarity": "Uncommon",
      "urlName": "reaper_prime_blade",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "axi_k13_relic": {
-   "name": "Axi K13",
-   "tier": "Axi",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "Styanax Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "styanax_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Kestrel Prime Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "kestrel_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Kompressa Prime Barrel",
-     "rarity": "Rare",
-     "urlName": "kompressa_prime_barrel",
-     "zh": null
-    },
-    {
-     "name": "Rauta Prime Stock",
-     "rarity": "Uncommon",
-     "urlName": "rauta_prime_stock",
-     "zh": null
-    },
-    {
-     "name": "Steflos Prime Receiver",
-     "rarity": "Common",
-     "urlName": "steflos_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "Caliban Prime Chassis Blueprint",
-     "rarity": "Common",
-     "urlName": "caliban_prime_chassis_blueprint",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "axi_k14_relic": {
-   "name": "Axi K14",
-   "tier": "Axi",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "Paris Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "paris_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Lex Prime Barrel",
-     "rarity": "Common",
-     "urlName": "lex_prime_barrel",
-     "zh": null
-    },
-    {
-     "name": "Kompressa Prime Receiver",
-     "rarity": "Uncommon",
-     "urlName": "kompressa_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "Kullervo Prime Neuroptics Blueprint",
-     "rarity": "Rare",
-     "urlName": "kullervo_prime_neuroptics_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Gyre Prime Chassis Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "gyre_prime_chassis_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Afentis Prime Handle",
-     "rarity": "Common",
-     "urlName": "afentis_prime_handle",
      "zh": null
     }
    ],
@@ -51109,100 +50827,6 @@
    "varzia": false,
    "varziaSet": null
   },
-  "lith_g15_relic": {
-   "name": "Lith G15",
-   "tier": "Lith",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "Paris Prime Grip",
-     "rarity": "Uncommon",
-     "urlName": "paris_prime_grip",
-     "zh": null
-    },
-    {
-     "name": "Akbronco Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "akbronco_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Lex Prime Receiver",
-     "rarity": "Common",
-     "urlName": "lex_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "2X Forma Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Fang Prime Blade",
-     "rarity": "Common",
-     "urlName": "fang_prime_blade",
-     "zh": null
-    },
-    {
-     "name": "Gyre Prime Neuroptics Blueprint",
-     "rarity": "Rare",
-     "urlName": "gyre_prime_neuroptics_blueprint",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "lith_g16_relic": {
-   "name": "Lith G16",
-   "tier": "Lith",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "Bronco Prime Receiver",
-     "rarity": "Common",
-     "urlName": "bronco_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "2X Forma Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Sicarus Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "sicarus_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Rhino Prime Systems Blueprint",
-     "rarity": "Common",
-     "urlName": "rhino_prime_systems_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Boltor Prime Receiver",
-     "rarity": "Uncommon",
-     "urlName": "boltor_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "Glaive Prime Blueprint",
-     "rarity": "Rare",
-     "urlName": "glaive_prime_blueprint",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
   "lith_m11_relic": {
    "name": "Lith M11",
    "tier": "Lith",
@@ -51344,53 +50968,6 @@
    "varzia": false,
    "varziaSet": null
   },
-  "lith_o8_relic": {
-   "name": "Lith O8",
-   "tier": "Lith",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "2X Forma Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Odonata Prime Wings Blueprint",
-     "rarity": "Rare",
-     "urlName": "odonata_prime_wings_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Latron Prime Receiver",
-     "rarity": "Common",
-     "urlName": "latron_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "Mesa Prime Systems Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "mesa_prime_systems_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Redeemer Prime Blade",
-     "rarity": "Common",
-     "urlName": "redeemer_prime_blade",
-     "zh": null
-    },
-    {
-     "name": "Loki Prime Neuroptics Blueprint",
-     "rarity": "Common",
-     "urlName": "loki_prime_neuroptics_blueprint",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
   "lith_p10_relic": {
    "name": "Lith P10",
    "tier": "Lith",
@@ -51438,147 +51015,6 @@
    "varzia": false,
    "varziaSet": null
   },
-  "lith_r6_relic": {
-   "name": "Lith R6",
-   "tier": "Lith",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "Fang Prime Handle",
-     "rarity": "Uncommon",
-     "urlName": "fang_prime_handle",
-     "zh": null
-    },
-    {
-     "name": "Styanax Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "styanax_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "2X Forma Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Perigale Prime Stock",
-     "rarity": "Common",
-     "urlName": "perigale_prime_stock",
-     "zh": null
-    },
-    {
-     "name": "Kompressa Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "kompressa_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Rauta Prime Blueprint",
-     "rarity": "Rare",
-     "urlName": "rauta_prime_blueprint",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "lith_v12_relic": {
-   "name": "Lith V12",
-   "tier": "Lith",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "Braton Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "braton_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Bronco Prime Receiver",
-     "rarity": "Common",
-     "urlName": "bronco_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "Paris Prime String",
-     "rarity": "Common",
-     "urlName": "paris_prime_string",
-     "zh": null
-    },
-    {
-     "name": "Vadarya Prime Barrel",
-     "rarity": "Uncommon",
-     "urlName": "vadarya_prime_barrel",
-     "zh": null
-    },
-    {
-     "name": "Voruna Prime Systems Blueprint",
-     "rarity": "Rare",
-     "urlName": "voruna_prime_systems_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Steflos Prime Stock",
-     "rarity": "Uncommon",
-     "urlName": "steflos_prime_stock",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "lith_v20_relic": {
-   "name": "Lith V20",
-   "tier": "Lith",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "2X Forma Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Mag Prime Neuroptics Blueprint",
-     "rarity": "Common",
-     "urlName": "mag_prime_neuroptics_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Volt Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "volt_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Latron Prime Stock",
-     "rarity": "Common",
-     "urlName": "latron_prime_stock",
-     "zh": null
-    },
-    {
-     "name": "Vectis Prime Receiver",
-     "rarity": "Rare",
-     "urlName": "vectis_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "Wyrm Prime Systems",
-     "rarity": "Uncommon",
-     "urlName": "wyrm_prime_systems",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
   "meso_b14_relic": {
    "name": "Meso B14",
    "tier": "Meso",
@@ -51620,53 +51056,6 @@
      "name": "Rhino Prime Chassis Blueprint",
      "rarity": "Uncommon",
      "urlName": "rhino_prime_chassis_blueprint",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "meso_c16_relic": {
-   "name": "Meso C16",
-   "tier": "Meso",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "2X Forma Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Ash Prime Neuroptics Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "ash_prime_neuroptics_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Odonata Prime Systems Blueprint",
-     "rarity": "Common",
-     "urlName": "odonata_prime_systems_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Carrier Prime Cerebrum",
-     "rarity": "Rare",
-     "urlName": "carrier_prime_cerebrum",
-     "zh": null
-    },
-    {
-     "name": "Ember Prime Chassis Blueprint",
-     "rarity": "Common",
-     "urlName": "ember_prime_chassis_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Boar Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "boar_prime_blueprint",
      "zh": null
     }
    ],
@@ -51767,100 +51156,6 @@
    "varzia": false,
    "varziaSet": null
   },
-  "meso_s16_relic": {
-   "name": "Meso S16",
-   "tier": "Meso",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "Alternox Prime Receiver",
-     "rarity": "Common",
-     "urlName": "alternox_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "Bronco Prime Barrel",
-     "rarity": "Common",
-     "urlName": "bronco_prime_barrel",
-     "zh": null
-    },
-    {
-     "name": "Steflos Prime Barrel",
-     "rarity": "Rare",
-     "urlName": "steflos_prime_barrel",
-     "zh": null
-    },
-    {
-     "name": "Venato Prime Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "venato_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Kullervo Prime Systems Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "kullervo_prime_systems_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Corufell Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "corufell_prime_blueprint",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "meso_s23_relic": {
-   "name": "Meso S23",
-   "tier": "Meso",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "2X Forma Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Carrier Prime Systems",
-     "rarity": "Common",
-     "urlName": "carrier_prime_systems",
-     "zh": null
-    },
-    {
-     "name": "Boar Prime Barrel",
-     "rarity": "Uncommon",
-     "urlName": "boar_prime_barrel",
-     "zh": null
-    },
-    {
-     "name": "Hikou Prime Pouch",
-     "rarity": "Common",
-     "urlName": "hikou_prime_pouch",
-     "zh": null
-    },
-    {
-     "name": "Soma Prime Stock",
-     "rarity": "Rare",
-     "urlName": "soma_prime_stock",
-     "zh": null
-    },
-    {
-     "name": "Nova Prime Systems Blueprint",
-     "rarity": "Common",
-     "urlName": "nova_prime_systems_blueprint",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
   "meso_s24_relic": {
    "name": "Meso S24",
    "tier": "Meso",
@@ -51902,241 +51197,6 @@
      "name": "Boltor Prime Barrel",
      "rarity": "Common",
      "urlName": "boltor_prime_barrel",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "meso_v18_relic": {
-   "name": "Meso V18",
-   "tier": "Meso",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "Burston Prime Receiver",
-     "rarity": "Common",
-     "urlName": "burston_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "Orthos Prime Blade",
-     "rarity": "Uncommon",
-     "urlName": "orthos_prime_blade",
-     "zh": null
-    },
-    {
-     "name": "Caliban Prime Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "caliban_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Athodai Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "athodai_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Vadarya Prime Blueprint",
-     "rarity": "Rare",
-     "urlName": "vadarya_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Rauta Prime Barrel",
-     "rarity": "Common",
-     "urlName": "rauta_prime_barrel",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "meso_v19_relic": {
-   "name": "Meso V19",
-   "tier": "Meso",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "2X Forma Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Vectis Prime Stock",
-     "rarity": "Uncommon",
-     "urlName": "vectis_prime_stock",
-     "zh": null
-    },
-    {
-     "name": "Volt Prime Neuroptics Blueprint",
-     "rarity": "Rare",
-     "urlName": "volt_prime_neuroptics_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Soma Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "soma_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Dakra Prime Handle",
-     "rarity": "Common",
-     "urlName": "dakra_prime_handle",
-     "zh": null
-    },
-    {
-     "name": "Wyrm Prime",
-     "rarity": "Common",
-     "urlName": "",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "meso_v20_relic": {
-   "name": "Meso V20",
-   "tier": "Meso",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "Kompressa Prime Receiver",
-     "rarity": "Uncommon",
-     "urlName": "kompressa_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "2X Forma Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Paris Prime Upper Limb",
-     "rarity": "Common",
-     "urlName": "paris_prime_upper_limb",
-     "zh": null
-    },
-    {
-     "name": "Kestrel Prime Blade",
-     "rarity": "Common",
-     "urlName": "kestrel_prime_blade",
-     "zh": null
-    },
-    {
-     "name": "Vadarya Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "vadarya_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Vitrica Prime Handle",
-     "rarity": "Rare",
-     "urlName": "vitrica_prime_handle",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "neo_a17_relic": {
-   "name": "Neo A17",
-   "tier": "Neo",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "Daikyu Prime String",
-     "rarity": "Common",
-     "urlName": "daikyu_prime_string",
-     "zh": null
-    },
-    {
-     "name": "Afentis Prime Blueprint",
-     "rarity": "Rare",
-     "urlName": "afentis_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "2X Forma Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Sarofang Prime Handle",
-     "rarity": "Common",
-     "urlName": "sarofang_prime_handle",
-     "zh": null
-    },
-    {
-     "name": "Alternox Prime Barrel",
-     "rarity": "Uncommon",
-     "urlName": "alternox_prime_barrel",
-     "zh": null
-    },
-    {
-     "name": "Kullervo Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "kullervo_prime_blueprint",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "neo_a26_relic": {
-   "name": "Neo A26",
-   "tier": "Neo",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "2X Forma Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Ash Prime Systems Blueprint",
-     "rarity": "Rare",
-     "urlName": "ash_prime_systems_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Boar Prime Receiver",
-     "rarity": "Common",
-     "urlName": "boar_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "Loki Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "loki_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Frost Prime Chassis Blueprint",
-     "rarity": "Common",
-     "urlName": "frost_prime_chassis_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Soma Prime Receiver",
-     "rarity": "Uncommon",
-     "urlName": "soma_prime_receiver",
      "zh": null
     }
    ],
@@ -52284,53 +51344,6 @@
    "varzia": false,
    "varziaSet": null
   },
-  "neo_r6_relic": {
-   "name": "Neo R6",
-   "tier": "Neo",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "Braton Prime Barrel",
-     "rarity": "Common",
-     "urlName": "braton_prime_barrel",
-     "zh": null
-    },
-    {
-     "name": "Akbronco Prime Link",
-     "rarity": "Uncommon",
-     "urlName": "akbronco_prime_link",
-     "zh": null
-    },
-    {
-     "name": "Paris Prime Lower Limb",
-     "rarity": "Common",
-     "urlName": "paris_prime_lower_limb",
-     "zh": null
-    },
-    {
-     "name": "Voruna Prime Neuroptics Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "voruna_prime_neuroptics_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Citrine Prime Chassis Blueprint",
-     "rarity": "Common",
-     "urlName": "citrine_prime_chassis_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Rauta Prime Receiver",
-     "rarity": "Rare",
-     "urlName": "rauta_prime_receiver",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
   "neo_r7_relic": {
    "name": "Neo R7",
    "tier": "Neo",
@@ -52378,6 +51391,946 @@
    "varzia": false,
    "varziaSet": null
   },
+  "lith_g15_relic": {
+   "name": "Lith G15",
+   "tier": "Lith",
+   "isBaro": false,
+   "status": "active",
+   "events": [],
+   "rewards": [
+    {
+     "name": "Paris Prime Grip",
+     "rarity": "Uncommon",
+     "urlName": "paris_prime_grip",
+     "zh": null
+    },
+    {
+     "name": "Akbronco Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "akbronco_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Lex Prime Receiver",
+     "rarity": "Common",
+     "urlName": "lex_prime_receiver",
+     "zh": null
+    },
+    {
+     "name": "2X Forma Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "",
+     "zh": null
+    },
+    {
+     "name": "Fang Prime Blade",
+     "rarity": "Common",
+     "urlName": "fang_prime_blade",
+     "zh": null
+    },
+    {
+     "name": "Gyre Prime Neuroptics Blueprint",
+     "rarity": "Rare",
+     "urlName": "gyre_prime_neuroptics_blueprint",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "axi_a25_relic": {
+   "name": "Axi A25",
+   "tier": "Axi",
+   "isBaro": false,
+   "status": "active",
+   "events": [],
+   "rewards": [
+    {
+     "name": "Fang Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "fang_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Venato Prime Handle",
+     "rarity": "Common",
+     "urlName": "venato_prime_handle",
+     "zh": null
+    },
+    {
+     "name": "Athodai Prime Barrel",
+     "rarity": "Rare",
+     "urlName": "athodai_prime_barrel",
+     "zh": null
+    },
+    {
+     "name": "Vadarya Prime Receiver",
+     "rarity": "Uncommon",
+     "urlName": "vadarya_prime_receiver",
+     "zh": null
+    },
+    {
+     "name": "Styanax Prime Systems Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "styanax_prime_systems_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Corufell Prime Stock",
+     "rarity": "Common",
+     "urlName": "corufell_prime_stock",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "meso_v18_relic": {
+   "name": "Meso V18",
+   "tier": "Meso",
+   "isBaro": false,
+   "status": "active",
+   "events": [],
+   "rewards": [
+    {
+     "name": "Burston Prime Receiver",
+     "rarity": "Common",
+     "urlName": "burston_prime_receiver",
+     "zh": null
+    },
+    {
+     "name": "Orthos Prime Blade",
+     "rarity": "Uncommon",
+     "urlName": "orthos_prime_blade",
+     "zh": null
+    },
+    {
+     "name": "Caliban Prime Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "caliban_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Athodai Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "athodai_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Vadarya Prime Blueprint",
+     "rarity": "Rare",
+     "urlName": "vadarya_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Rauta Prime Barrel",
+     "rarity": "Common",
+     "urlName": "rauta_prime_barrel",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "axi_k14_relic": {
+   "name": "Axi K14",
+   "tier": "Axi",
+   "isBaro": false,
+   "status": "active",
+   "events": [],
+   "rewards": [
+    {
+     "name": "Paris Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "paris_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Lex Prime Barrel",
+     "rarity": "Common",
+     "urlName": "lex_prime_barrel",
+     "zh": null
+    },
+    {
+     "name": "Kompressa Prime Receiver",
+     "rarity": "Uncommon",
+     "urlName": "kompressa_prime_receiver",
+     "zh": null
+    },
+    {
+     "name": "Kullervo Prime Neuroptics Blueprint",
+     "rarity": "Rare",
+     "urlName": "kullervo_prime_neuroptics_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Gyre Prime Chassis Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "gyre_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Afentis Prime Handle",
+     "rarity": "Common",
+     "urlName": "afentis_prime_handle",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "lith_v12_relic": {
+   "name": "Lith V12",
+   "tier": "Lith",
+   "isBaro": false,
+   "status": "active",
+   "events": [],
+   "rewards": [
+    {
+     "name": "Braton Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "braton_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Bronco Prime Receiver",
+     "rarity": "Common",
+     "urlName": "bronco_prime_receiver",
+     "zh": null
+    },
+    {
+     "name": "Paris Prime String",
+     "rarity": "Common",
+     "urlName": "paris_prime_string",
+     "zh": null
+    },
+    {
+     "name": "Vadarya Prime Barrel",
+     "rarity": "Uncommon",
+     "urlName": "vadarya_prime_barrel",
+     "zh": null
+    },
+    {
+     "name": "Voruna Prime Systems Blueprint",
+     "rarity": "Rare",
+     "urlName": "voruna_prime_systems_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Steflos Prime Stock",
+     "rarity": "Uncommon",
+     "urlName": "steflos_prime_stock",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "lith_r6_relic": {
+   "name": "Lith R6",
+   "tier": "Lith",
+   "isBaro": false,
+   "status": "active",
+   "events": [],
+   "rewards": [
+    {
+     "name": "Fang Prime Handle",
+     "rarity": "Uncommon",
+     "urlName": "fang_prime_handle",
+     "zh": null
+    },
+    {
+     "name": "Styanax Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "styanax_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "2X Forma Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "",
+     "zh": null
+    },
+    {
+     "name": "Perigale Prime Stock",
+     "rarity": "Common",
+     "urlName": "perigale_prime_stock",
+     "zh": null
+    },
+    {
+     "name": "Kompressa Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "kompressa_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Rauta Prime Blueprint",
+     "rarity": "Rare",
+     "urlName": "rauta_prime_blueprint",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "neo_r6_relic": {
+   "name": "Neo R6",
+   "tier": "Neo",
+   "isBaro": false,
+   "status": "active",
+   "events": [],
+   "rewards": [
+    {
+     "name": "Braton Prime Barrel",
+     "rarity": "Common",
+     "urlName": "braton_prime_barrel",
+     "zh": null
+    },
+    {
+     "name": "Akbronco Prime Link",
+     "rarity": "Uncommon",
+     "urlName": "akbronco_prime_link",
+     "zh": null
+    },
+    {
+     "name": "Paris Prime Lower Limb",
+     "rarity": "Common",
+     "urlName": "paris_prime_lower_limb",
+     "zh": null
+    },
+    {
+     "name": "Voruna Prime Neuroptics Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "voruna_prime_neuroptics_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Citrine Prime Chassis Blueprint",
+     "rarity": "Common",
+     "urlName": "citrine_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Rauta Prime Receiver",
+     "rarity": "Rare",
+     "urlName": "rauta_prime_receiver",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "lith_g16_relic": {
+   "name": "Lith G16",
+   "tier": "Lith",
+   "isBaro": false,
+   "status": "active",
+   "events": [],
+   "rewards": [
+    {
+     "name": "Bronco Prime Receiver",
+     "rarity": "Common",
+     "urlName": "bronco_prime_receiver",
+     "zh": null
+    },
+    {
+     "name": "2X Forma Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "",
+     "zh": null
+    },
+    {
+     "name": "Sicarus Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "sicarus_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Rhino Prime Systems Blueprint",
+     "rarity": "Common",
+     "urlName": "rhino_prime_systems_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Boltor Prime Receiver",
+     "rarity": "Uncommon",
+     "urlName": "boltor_prime_receiver",
+     "zh": null
+    },
+    {
+     "name": "Glaive Prime Blueprint",
+     "rarity": "Rare",
+     "urlName": "glaive_prime_blueprint",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "axi_a24_relic": {
+   "name": "Axi A24",
+   "tier": "Axi",
+   "isBaro": false,
+   "status": "active",
+   "events": [],
+   "rewards": [
+    {
+     "name": "Alternox Prime Blueprint",
+     "rarity": "Rare",
+     "urlName": "alternox_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Daikyu Prime Upper Limb",
+     "rarity": "Uncommon",
+     "urlName": "daikyu_prime_upper_limb",
+     "zh": null
+    },
+    {
+     "name": "Afentis Prime Barrel",
+     "rarity": "Uncommon",
+     "urlName": "afentis_prime_barrel",
+     "zh": null
+    },
+    {
+     "name": "Yareli Prime Chassis Blueprint",
+     "rarity": "Common",
+     "urlName": "yareli_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Vitrica Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "vitrica_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Bronco Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "bronco_prime_blueprint",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "meso_v20_relic": {
+   "name": "Meso V20",
+   "tier": "Meso",
+   "isBaro": false,
+   "status": "active",
+   "events": [],
+   "rewards": [
+    {
+     "name": "Kompressa Prime Receiver",
+     "rarity": "Uncommon",
+     "urlName": "kompressa_prime_receiver",
+     "zh": null
+    },
+    {
+     "name": "2X Forma Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "",
+     "zh": null
+    },
+    {
+     "name": "Paris Prime Upper Limb",
+     "rarity": "Common",
+     "urlName": "paris_prime_upper_limb",
+     "zh": null
+    },
+    {
+     "name": "Kestrel Prime Blade",
+     "rarity": "Common",
+     "urlName": "kestrel_prime_blade",
+     "zh": null
+    },
+    {
+     "name": "Vadarya Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "vadarya_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Vitrica Prime Handle",
+     "rarity": "Rare",
+     "urlName": "vitrica_prime_handle",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "neo_a17_relic": {
+   "name": "Neo A17",
+   "tier": "Neo",
+   "isBaro": false,
+   "status": "active",
+   "events": [],
+   "rewards": [
+    {
+     "name": "Daikyu Prime String",
+     "rarity": "Common",
+     "urlName": "daikyu_prime_string",
+     "zh": null
+    },
+    {
+     "name": "Afentis Prime Blueprint",
+     "rarity": "Rare",
+     "urlName": "afentis_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "2X Forma Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "",
+     "zh": null
+    },
+    {
+     "name": "Sarofang Prime Handle",
+     "rarity": "Common",
+     "urlName": "sarofang_prime_handle",
+     "zh": null
+    },
+    {
+     "name": "Alternox Prime Barrel",
+     "rarity": "Uncommon",
+     "urlName": "alternox_prime_barrel",
+     "zh": null
+    },
+    {
+     "name": "Kullervo Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "kullervo_prime_blueprint",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "axi_k13_relic": {
+   "name": "Axi K13",
+   "tier": "Axi",
+   "isBaro": false,
+   "status": "active",
+   "events": [],
+   "rewards": [
+    {
+     "name": "Styanax Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "styanax_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Kestrel Prime Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "kestrel_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Kompressa Prime Barrel",
+     "rarity": "Rare",
+     "urlName": "kompressa_prime_barrel",
+     "zh": null
+    },
+    {
+     "name": "Rauta Prime Stock",
+     "rarity": "Uncommon",
+     "urlName": "rauta_prime_stock",
+     "zh": null
+    },
+    {
+     "name": "Steflos Prime Receiver",
+     "rarity": "Common",
+     "urlName": "steflos_prime_receiver",
+     "zh": null
+    },
+    {
+     "name": "Caliban Prime Chassis Blueprint",
+     "rarity": "Common",
+     "urlName": "caliban_prime_chassis_blueprint",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "axi_c14_relic": {
+   "name": "Axi C14",
+   "tier": "Axi",
+   "isBaro": false,
+   "status": "active",
+   "events": [],
+   "rewards": [
+    {
+     "name": "Vadarya Prime Stock",
+     "rarity": "Common",
+     "urlName": "vadarya_prime_stock",
+     "zh": null
+    },
+    {
+     "name": "2X Forma Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "",
+     "zh": null
+    },
+    {
+     "name": "Burston Prime Stock",
+     "rarity": "Common",
+     "urlName": "burston_prime_stock",
+     "zh": null
+    },
+    {
+     "name": "Daikyu Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "daikyu_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Citrine Prime Blueprint",
+     "rarity": "Rare",
+     "urlName": "citrine_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Perigale Prime Receiver",
+     "rarity": "Uncommon",
+     "urlName": "perigale_prime_receiver",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "axi_b13_relic": {
+   "name": "Axi B13",
+   "tier": "Axi",
+   "isBaro": false,
+   "status": "active",
+   "events": [],
+   "rewards": [
+    {
+     "name": "2X Forma Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "",
+     "zh": null
+    },
+    {
+     "name": "Boar Prime Stock",
+     "rarity": "Rare",
+     "urlName": "boar_prime_stock",
+     "zh": null
+    },
+    {
+     "name": "Frost Prime Systems Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "frost_prime_systems_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Mesa Prime Chassis Blueprint",
+     "rarity": "Common",
+     "urlName": "mesa_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Carrier Prime",
+     "rarity": "Common",
+     "urlName": "",
+     "zh": null
+    },
+    {
+     "name": "Vectis Prime Barrel",
+     "rarity": "Common",
+     "urlName": "vectis_prime_barrel",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "lith_o8_relic": {
+   "name": "Lith O8",
+   "tier": "Lith",
+   "isBaro": false,
+   "status": "active",
+   "events": [],
+   "rewards": [
+    {
+     "name": "2X Forma Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "",
+     "zh": null
+    },
+    {
+     "name": "Odonata Prime Wings Blueprint",
+     "rarity": "Rare",
+     "urlName": "odonata_prime_wings_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Latron Prime Receiver",
+     "rarity": "Common",
+     "urlName": "latron_prime_receiver",
+     "zh": null
+    },
+    {
+     "name": "Mesa Prime Systems Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "mesa_prime_systems_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Redeemer Prime Blade",
+     "rarity": "Common",
+     "urlName": "redeemer_prime_blade",
+     "zh": null
+    },
+    {
+     "name": "Loki Prime Neuroptics Blueprint",
+     "rarity": "Common",
+     "urlName": "loki_prime_neuroptics_blueprint",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "lith_v20_relic": {
+   "name": "Lith V20",
+   "tier": "Lith",
+   "isBaro": false,
+   "status": "active",
+   "events": [],
+   "rewards": [
+    {
+     "name": "2X Forma Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "",
+     "zh": null
+    },
+    {
+     "name": "Mag Prime Neuroptics Blueprint",
+     "rarity": "Common",
+     "urlName": "mag_prime_neuroptics_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Volt Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "volt_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Latron Prime Stock",
+     "rarity": "Common",
+     "urlName": "latron_prime_stock",
+     "zh": null
+    },
+    {
+     "name": "Vectis Prime Receiver",
+     "rarity": "Rare",
+     "urlName": "vectis_prime_receiver",
+     "zh": null
+    },
+    {
+     "name": "Wyrm Prime Systems",
+     "rarity": "Uncommon",
+     "urlName": "wyrm_prime_systems",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "meso_c16_relic": {
+   "name": "Meso C16",
+   "tier": "Meso",
+   "isBaro": false,
+   "status": "active",
+   "events": [],
+   "rewards": [
+    {
+     "name": "2X Forma Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "",
+     "zh": null
+    },
+    {
+     "name": "Ash Prime Neuroptics Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "ash_prime_neuroptics_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Odonata Prime Systems Blueprint",
+     "rarity": "Common",
+     "urlName": "odonata_prime_systems_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Carrier Prime Cerebrum",
+     "rarity": "Rare",
+     "urlName": "carrier_prime_cerebrum",
+     "zh": null
+    },
+    {
+     "name": "Ember Prime Chassis Blueprint",
+     "rarity": "Common",
+     "urlName": "ember_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Boar Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "boar_prime_blueprint",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "meso_s23_relic": {
+   "name": "Meso S23",
+   "tier": "Meso",
+   "isBaro": false,
+   "status": "active",
+   "events": [],
+   "rewards": [
+    {
+     "name": "2X Forma Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "",
+     "zh": null
+    },
+    {
+     "name": "Carrier Prime Systems",
+     "rarity": "Common",
+     "urlName": "carrier_prime_systems",
+     "zh": null
+    },
+    {
+     "name": "Boar Prime Barrel",
+     "rarity": "Uncommon",
+     "urlName": "boar_prime_barrel",
+     "zh": null
+    },
+    {
+     "name": "Hikou Prime Pouch",
+     "rarity": "Common",
+     "urlName": "hikou_prime_pouch",
+     "zh": null
+    },
+    {
+     "name": "Soma Prime Stock",
+     "rarity": "Rare",
+     "urlName": "soma_prime_stock",
+     "zh": null
+    },
+    {
+     "name": "Nova Prime Systems Blueprint",
+     "rarity": "Common",
+     "urlName": "nova_prime_systems_blueprint",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "meso_v19_relic": {
+   "name": "Meso V19",
+   "tier": "Meso",
+   "isBaro": false,
+   "status": "active",
+   "events": [],
+   "rewards": [
+    {
+     "name": "2X Forma Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "",
+     "zh": null
+    },
+    {
+     "name": "Vectis Prime Stock",
+     "rarity": "Uncommon",
+     "urlName": "vectis_prime_stock",
+     "zh": null
+    },
+    {
+     "name": "Volt Prime Neuroptics Blueprint",
+     "rarity": "Rare",
+     "urlName": "volt_prime_neuroptics_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Soma Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "soma_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Dakra Prime Handle",
+     "rarity": "Common",
+     "urlName": "dakra_prime_handle",
+     "zh": null
+    },
+    {
+     "name": "Wyrm Prime",
+     "rarity": "Common",
+     "urlName": "",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "neo_a26_relic": {
+   "name": "Neo A26",
+   "tier": "Neo",
+   "isBaro": false,
+   "status": "active",
+   "events": [],
+   "rewards": [
+    {
+     "name": "2X Forma Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "",
+     "zh": null
+    },
+    {
+     "name": "Ash Prime Systems Blueprint",
+     "rarity": "Rare",
+     "urlName": "ash_prime_systems_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Boar Prime Receiver",
+     "rarity": "Common",
+     "urlName": "boar_prime_receiver",
+     "zh": null
+    },
+    {
+     "name": "Loki Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "loki_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Frost Prime Chassis Blueprint",
+     "rarity": "Common",
+     "urlName": "frost_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Soma Prime Receiver",
+     "rarity": "Uncommon",
+     "urlName": "soma_prime_receiver",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
   "neo_r8_relic": {
    "name": "Neo R8",
    "tier": "Neo",
@@ -52419,6 +52372,53 @@
      "name": "Ankyros Prime Gauntlet",
      "rarity": "Common",
      "urlName": "ankyros_prime_gauntlet",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "meso_s16_relic": {
+   "name": "Meso S16",
+   "tier": "Meso",
+   "isBaro": false,
+   "status": "active",
+   "events": [],
+   "rewards": [
+    {
+     "name": "Alternox Prime Receiver",
+     "rarity": "Common",
+     "urlName": "alternox_prime_receiver",
+     "zh": null
+    },
+    {
+     "name": "Bronco Prime Barrel",
+     "rarity": "Common",
+     "urlName": "bronco_prime_barrel",
+     "zh": null
+    },
+    {
+     "name": "Steflos Prime Barrel",
+     "rarity": "Rare",
+     "urlName": "steflos_prime_barrel",
+     "zh": null
+    },
+    {
+     "name": "Venato Prime Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "venato_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Kullervo Prime Systems Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "kullervo_prime_systems_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Corufell Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "corufell_prime_blueprint",
      "zh": null
     }
    ],
