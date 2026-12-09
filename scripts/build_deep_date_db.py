@@ -39,7 +39,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from relic_release import resolve_local_relic_key, write_lifecycle_outputs
+from relic_release import resolve_local_relic_key, verified_tau_rotation_status, write_lifecycle_outputs
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT = os.path.dirname(SCRIPT_DIR)
@@ -70,6 +70,8 @@ OFFICIAL_PC_DATES = {
     "43.0.0": ("2026-06-17", "Jade Shadows: Constellations"),
     # https://www.warframe.com/en/patch-notes/pc/44-0-0
     "44.0.0": ("2026-09-23", "Iceblade of Narin"),
+    # https://www.warframe.com/en/patch-notes/pc/45-0-0
+    "45.0.0": ("2026-12-09", "Tau"),
 }
 
 MONTHS_FULL = [
@@ -633,6 +635,8 @@ def main():
 
         # 奖励与稀有度以官方掉落表构建的 relics.json 为准；wiki 仅提供生命周期。
         local_relic_info = local_relics.get(key, {})
+        if not info["isBaro"]:
+            status = verified_tau_rotation_status(key, local_relic_info) or status
         enriched_rewards = []
         for reward in local_relic_info.get("rewards", []):
             wname = reward.get("name", "")

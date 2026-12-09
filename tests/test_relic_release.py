@@ -6,6 +6,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from relic_release import (  # noqa: E402
+    TAU_ROTATION_EVIDENCE,
     migrate_approved_lifecycle_keys,
     resolve_local_relic_key,
     validate_lifecycle_release,
@@ -168,6 +169,27 @@ class RelicReleaseTests(unittest.TestCase):
         summary = {"generated": "g", "items": {"axi_o7_relic": summary_record}, "varziaRelics": []}
         with self.assertRaisesRegex(RuntimeError, "reward identity mismatch"):
             migrate_approved_lifecycle_keys({"axi_y2_relic": relic}, full, summary)
+
+    def test_verified_regular_rotation_changes_status_only_and_preserves_prime_resurgence(self):
+        key = "axi_a22_relic"
+        relic = dict(make_axi_y2_relic(), name="Axi A22", dropRotationEvidence=TAU_ROTATION_EVIDENCE)
+        row, item = make_lifecycle_record(relic, status="active")
+        for record in (row, item):
+            record.update(varzia=True, varziaSet="example-current-vendor-window")
+        existing = make_axi_y2_relic()
+        existing_row, existing_summary = make_lifecycle_record(existing)
+        relics = {key: relic, "axi_y2_relic": existing}
+        full = {"generated": "g", "relics": {key: row, "axi_y2_relic": existing_row}, "varziaRelics": [key]}
+        summary = {"generated": "g", "items": {key: item, "axi_y2_relic": existing_summary}, "varziaRelics": [key]}
+        saved_row, saved_item = copy.deepcopy(row), copy.deepcopy(item)
+        with self.assertRaisesRegex(RuntimeError, "verified rotation status mismatch"):
+            validate_lifecycle_release(relics, full, summary)
+        self.assertTrue(migrate_approved_lifecycle_keys(relics, full, summary))
+        self.assertEqual(full["relics"][key], {**saved_row, "status": "vaulted"})
+        self.assertEqual(summary["items"][key], {**saved_item, "status": "vaulted"})
+        self.assertEqual(full["varziaRelics"], [key])
+        self.assertEqual(summary["varziaRelics"], [key])
+        self.assertFalse(migrate_approved_lifecycle_keys(relics, full, summary))
 
     def test_official_reward_refresh_changes_only_snapshot_and_preserves_history(self):
         previous = make_axi_y2_relic()

@@ -1,3 +1,4 @@
+import copy
 import json
 import sys
 import tempfile
@@ -8,10 +9,14 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from build_relic_db import (  # noqa: E402
+    apply_reviewed_tau_rotation_status,
     build_names_zh,
+    is_regular_official_acquisition,
+    merge_official_relics,
     preserve_marketless_requiem_records,
     source_relic_key,
 )
+from relic_release import REVIEWED_TAU_ROTATION_RELICS, verified_tau_rotation_status  # noqa: E402
 
 
 class BuildRelicDbIdentityTests(unittest.TestCase):
@@ -67,6 +72,187 @@ class BuildRelicDbIdentityTests(unittest.TestCase):
             preserve_marketless_requiem_records({}, {}, {"Requiem V"})
         with self.assertRaisesRegex(RuntimeError, "no previous canonical record"):
             preserve_marketless_requiem_records({}, {}, {"Requiem I"})
+
+
+class OfficialRelicRewardTests(unittest.TestCase):
+    @staticmethod
+    def drops(relic, reward):
+        names = (reward, "Forma Blueprint", "Orokin Reactor Blueprint", "2X Forma Blueprint",
+                 "Exilus Weapon Adapter Blueprint", "Orokin Catalyst Blueprint")
+        by_refinement = {
+            "Intact": (25.33, 25.33, 25.33, 11, 11, 2),
+            "Exceptional": (23.33, 23.33, 23.33, 13, 13, 4),
+            "Flawless": (20, 20, 20, 17, 17, 6),
+            "Radiant": (16.67, 16.67, 16.67, 20, 20, 10),
+        }
+        drops = {}
+        for refinement, chances in by_refinement.items():
+            for name, chance in zip(names, chances):
+                drops.setdefault(name, {"sources": []})["sources"].append({
+                    "section": "Relics", "source": f"{relic} Relic ({refinement})",
+                    "chance": chance,
+                })
+        return drops
+
+    def test_official_whole_companions_stay_searchable_without_guessing_market_identity(self):
+        for relic, name in (("Axi B13", "Carrier Prime"), ("Meso V19", "Wyrm Prime")):
+            with self.subTest(relic=relic):
+                candidate = {}
+                market = [
+                    {"en": f"{name} Blueprint", "slug": "component_blueprint"},
+                    {"en": f"{name} Set", "slug": "companion_set"},
+                ]
+                merge_official_relics(candidate, self.drops(relic, name), market)
+                rewards = next(iter(candidate.values()))["rewards"]
+                self.assertEqual(len(rewards), 6)
+                companion = next(r for r in rewards if r["name"] == name)
+                self.assertEqual(companion["urlName"], "")
+                self.assertEqual(companion["rarity"], "Common")
+                self.assertEqual(companion["chances"], {
+                    "Intact": 25.33, "Exceptional": 23.33, "Flawless": 20, "Radiant": 16.67,
+                })
+
+    def test_an_actual_exact_market_identity_still_takes_precedence(self):
+        candidate = {}
+        merge_official_relics(candidate, self.drops("Axi B13", "Carrier Prime"), [
+            {"en": "Carrier Prime", "slug": "carrier_prime"},
+        ])
+        companion = next(r for r in candidate["axi_b13_relic"]["rewards"] if r["name"] == "Carrier Prime")
+        self.assertEqual(companion["urlName"], "carrier_prime")
+
+    def test_other_missing_prime_mappings_still_fail(self):
+        for relic, name in (("Axi B13", "Wyrm Prime"), ("Axi B14", "Carrier Prime"),
+                            ("Meso V19", "Wyrm Prime Blueprint")):
+            with self.subTest(relic=relic, reward=name):
+                with self.assertRaisesRegex(RuntimeError, "Official rewards missing market mappings"):
+                    merge_official_relics({}, self.drops(relic, name), [])
+
+    def test_expected_marketless_identity_does_not_exempt_incomplete_table(self):
+        drops = self.drops("Axi B13", "Carrier Prime")
+        drops["Carrier Prime"]["sources"].pop()
+        with self.assertRaisesRegex(RuntimeError, "Incomplete official reward table"):
+            merge_official_relics({}, drops, [])
+
+
+class ReviewedTauRotationTests(unittest.TestCase):
+    @staticmethod
+    def relics():
+        return {
+            **{key: {"name": name, "vaulted": False} for key, name in REVIEWED_TAU_ROTATION_RELICS.items()},
+            "neo_a1_relic": {"name": "Neo A1", "vaulted": False},
+        }
+
+    def setUp(self):
+        self.official = set(REVIEWED_TAU_ROTATION_RELICS) | {"axi_b13_relic", "lith_m11_relic"}
+        self.tau_drops = {"Lith M11 Relic": {"sources": [
+            {"section": "Missions", "source": "Perita/Coral  (Defense)", "rotation": "Rotation A", "chance": 10},
+        ]}}
+        self.key = "lith_a13_relic"
+
+    def test_complete_tau_evidence_affects_only_the_reviewed_identities(self):
+        candidate = self.relics()
+        apply_reviewed_tau_rotation_status(candidate, self.relics(), self.tau_drops, self.official)
+        self.assertEqual(
+            {key for key, relic in candidate.items() if verified_tau_rotation_status(key, relic) == "vaulted"},
+            set(REVIEWED_TAU_ROTATION_RELICS),
+        )
+        self.assertFalse(candidate["neo_a1_relic"]["vaulted"])
+
+    def test_missing_tau_or_opening_evidence_never_starts_retirement(self):
+        for drops, confirmed in (({}, self.official), (self.tau_drops, self.official - {self.key})):
+            candidate = self.relics()
+            apply_reviewed_tau_rotation_status(candidate, self.relics(), drops, confirmed)
+            self.assertEqual(candidate, self.relics())
+
+    def test_stale_feed_does_not_undo_confirmed_state_but_a_real_mission_return_can(self):
+        candidate = self.relics()
+        apply_reviewed_tau_rotation_status(candidate, self.relics(), self.tau_drops, self.official)
+        currently_unavailable = copy.deepcopy(candidate)
+        candidate = self.relics()
+        stale_drops = {"Lith A13 Relic": {"sources": [
+            {"section": "Missions", "source": "Void/Hepit (Capture)", "chance": 10},
+        ]}}
+        apply_reviewed_tau_rotation_status(candidate, currently_unavailable, stale_drops, self.official)
+        self.assertTrue(candidate[self.key]["vaulted"])
+
+        for section, source, rotation in (
+            ("Missions", "Void/Hepit (Capture)", ""),
+            ("Missions", "Perita/Coral  (Defense)", "Rotation B"),
+            ("Missions", "Höllvania/Hell-Scrub: Techrot (Survival)", "Rotation C"),
+            ("Cetus Bounty Rewards", "Level 40 - 60 Cetus Bounty", "Rotation A · Stage 1"),
+            ("Orb Vallis Bounty Rewards", "Level 5 - 15 Orb Vallis Bounty", "Rotation B · Stage 4 of 5"),
+            ("Cambion Drift Bounty Rewards", "Level 30 - 40 Cambion Drift Bounty", "Rotation C · Stage 1"),
+            ("Cambion Drift Bounty Rewards", "Level 40 - 50 Arcana Isolation Vault", "Rotation A · Stage 4 of 5"),
+        ):
+            with self.subTest(section=section, source=source):
+                candidate = self.relics()
+                row = {"section": section, "source": source, "rotation": rotation, "chance": 5}
+                later = {**self.tau_drops, "Lith A13 Relic (Radiant)": {"sources": [row]}}
+                apply_reviewed_tau_rotation_status(candidate, currently_unavailable, later, self.official)
+                self.assertFalse(candidate[self.key]["vaulted"])
+                self.assertTrue(all(candidate[key] == currently_unavailable[key] for key in candidate
+                                    if key != self.key))
+
+    def test_unknown_and_nonregular_sources_do_not_reopen_reviewed_relics(self):
+        previous = self.relics()
+        apply_reviewed_tau_rotation_status(previous, self.relics(), self.tau_drops, self.official)
+        for section, source, rotation in (
+            ("Missions", "Event: Earth/Coba (Defense)", ""),
+            ("Missions", "Event: Höllvania/Exterminate: Techrot (Exterminate)", ""),
+            ("Missions", "Dark Refractory, Deimos/Recall: Dactolyst (The Perita Rebellion)", "Rotation A"),
+            ("Missions", "Höllvania/Exterminate: (Exterminate)", ""),
+            ("Missions", "Höllvania/Exterminate: Scaldra/Techrot (Exterminate)", ""),
+            ("Missions", "Höllvania/Exterminate: Placeholder (Exterminate)", ""),
+            ("Missions", "Unknown/Placeholder", ""),
+            ("Missions", "Void/Placeholder (Capture)", ""),
+            ("Missions", "Void/Hepit (Unknown)", ""),
+            ("Missions", "Void/Hepit", ""),
+            ("Missions", "Void/Hepit (Capture)", "Rotation A · Stage 1"),
+            ("Missions", "Level 5 - 15 Cetus Bounty", "Rotation A · Stage 1"),
+            ("Cetus Bounty Rewards", "Void/Hepit (Capture)", ""),
+            ("Cetus Bounty Rewards", "Level 5 - 15 Orb Vallis Bounty", "Rotation A · Stage 1"),
+            ("Cetus Bounty Rewards", "Level 30 - 40 Arcana Isolation Vault", "Rotation A · Stage 1"),
+            ("Cetus Bounty Rewards", "Level 15 - 25 Ghoul Bounty", "Rotation A · Stage 1"),
+            ("Cetus Bounty Rewards", "Level 15 - 25 Plague Star", "Rotation A · Stage 1"),
+            ("Orb Vallis Bounty Rewards", "Final Stage", "Rotation B · Stage 4 of 5"),
+            ("Cambion Drift Bounty Rewards", "Level 40 - 50 Arcana Isolation Vault", "Unknown"),
+            ("Prime Resurgence", "Varzia", ""),
+        ):
+            with self.subTest(section=section, source=source):
+                row = {"section": section, "source": source, "rotation": rotation, "chance": 5}
+                self.assertFalse(is_regular_official_acquisition(row))
+                later = {**self.tau_drops, "Lith A13 Relic": {"sources": [row]}}
+                candidate = self.relics()
+                apply_reviewed_tau_rotation_status(candidate, previous, later, self.official)
+                self.assertEqual(candidate, previous)
+                # With no prior proof, an ambiguous acquisition is not declared retired or active.
+                candidate = self.relics()
+                apply_reviewed_tau_rotation_status(candidate, {}, later, self.official)
+                self.assertEqual(candidate[self.key], self.relics()[self.key])
+
+    def test_all_five_attested_hollvania_colon_labels_are_regular_missions(self):
+        for source, rotation in (
+            ("Höllvania/Assassinate: H-09 Tank (Assassination)", ""),
+            ("Höllvania/Exterminate: Scaldra (Exterminate)", ""),
+            ("Höllvania/Exterminate: Techrot (Exterminate)", ""),
+            ("Höllvania/Hell-Scrub: Scaldra (Survival)", "Rotation A"),
+            ("Höllvania/Hell-Scrub: Techrot (Survival)", "Rotation C"),
+        ):
+            with self.subTest(source=source):
+                self.assertTrue(is_regular_official_acquisition(
+                    {"section": "Missions", "source": source, "rotation": rotation, "chance": 5}
+                ))
+
+    def test_nonpositive_and_invalid_acquisition_probabilities_are_not_evidence(self):
+        for chance in (0, -1, None, True, "5", float("nan"), float("inf"), 101):
+            for section, source, rotation in (
+                ("Missions", "Void/Hepit (Capture)", ""),
+                ("Cetus Bounty Rewards", "Level 5 - 15 Cetus Bounty", "Rotation A · Stage 1"),
+            ):
+                with self.subTest(chance=chance, section=section):
+                    self.assertFalse(is_regular_official_acquisition(
+                        {"section": section, "source": source, "rotation": rotation, "chance": chance}
+                    ))
 
 
 if __name__ == "__main__":

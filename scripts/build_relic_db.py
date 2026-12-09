@@ -17,7 +17,12 @@ import sys
 import urllib.request
 from copy import deepcopy
 
-from relic_release import validate_relic_key_continuity
+from relic_release import (
+    REVIEWED_TAU_ROTATION_RELICS,
+    TAU_ROTATION_EVIDENCE,
+    validate_relic_key_continuity,
+    verified_tau_rotation_status,
+)
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT = os.path.dirname(SCRIPT_DIR)
@@ -45,6 +50,13 @@ REQUIEM_SOURCE_KEYS = {
     "Requiem II": "requiem_ii_relic",
     "Requiem III": "requiem_iii_relic",
     "Requiem IV": "requiem_iv_relic",
+}
+
+# DE Update 45 lists whole companions here, not their blueprints or sets.
+# Keep the official reward discoverable without inventing a market identity.
+OFFICIAL_MARKETLESS_PRIME_REWARDS = {
+    ("Axi B13", "Carrier Prime"),
+    ("Meso V19", "Wyrm Prime"),
 }
 
 
@@ -180,8 +192,11 @@ def merge_official_relics(relics, drops, market_items):
         raise RuntimeError(f"Official Requiem reward tables missing: {sorted(missing_requiem)}")
     for slug, info in official.items():
         rewards = list(info.pop("rewards").values())
-        unmapped = [reward["name"] for reward in rewards
-                    if "Prime" in reward["name"] and not reward["urlName"]]
+        unmapped = [
+            reward["name"] for reward in rewards
+            if "Prime" in reward["name"] and not reward["urlName"]
+            and (info["name"], reward["name"]) not in OFFICIAL_MARKETLESS_PRIME_REWARDS
+        ]
         if unmapped:
             raise RuntimeError(f"Official rewards missing market mappings for {info['name']}: {unmapped}")
         rarities = sorted(reward["rarity"] for reward in rewards)
@@ -207,6 +222,99 @@ def merge_official_relics(relics, drops, market_items):
                             "vaulted": False, "rewards": rewards}
             added += 1
     print(f"  Applied official rewards to {len(official)} relics; added {added} missing relics")
+    return set(official)
+
+
+# DE's regular mission and bounty labels in the pre-Tau and U45 PC tables.
+# These are evidence of ordinary drops, not generic source labels or vendors.
+MISSION_WORLDS = {
+    "Ceres", "Dark Refractory, Deimos", "Deimos", "Duviri", "Earth", "Eris", "Eris Mortem", "Europa",
+    "Fornax", "Höllvania", "Jupiter", "Kuva Fortress", "Lua", "Mars", "Mercury", "Neptune", "Perita",
+    "Phobos", "Pluto", "Sanctuary", "Saturn", "Sedna", "Uranus", "Veil Proxima", "Venus", "Void", "Zariman",
+}
+MISSION_TYPES = {
+    "Alchemy", "Arena", "Ascension", "Assassination", "Caches", "Capture", "Conclave", "Convoy", "Defection",
+    "Defense", "Disruption", "Excavation", "Exterminate", "Follie's Hunt", "Hard", "Infested Salvage",
+    "Interception", "Legacyte Harvest", "Mayhem", "Mobile Defense", "Normal", "Pursuit", "Racket",
+    "Rescue", "Rush", "Sabotage", "Sanctuary Onslaught", "Shrine Defense", "Skirmish", "Spy", "Survival",
+    "The Circuit", "The Perita Rebellion", "Void Armageddon", "Void Cascade", "Void Flood",
+}
+MISSION_SOURCE = re.compile(r"([^/:]+)/([\w][\w'.’ ,\-]*?) +\(([^()]+)\)")
+# The five regular colon-bearing Höllvania labels attested in DE's tables.
+# Keep the colon exception exact: other labels include Event and Recall missions.
+HOLLVANIA_COLON_MISSIONS = {
+    "Höllvania/Assassinate: H-09 Tank (Assassination)",
+    "Höllvania/Exterminate: Scaldra (Exterminate)",
+    "Höllvania/Exterminate: Techrot (Exterminate)",
+    "Höllvania/Hell-Scrub: Scaldra (Survival)",
+    "Höllvania/Hell-Scrub: Techrot (Survival)",
+}
+NONREGULAR_SOURCE = re.compile(r"\b(?:event|ghouls?|plague|varzia|unknown|placeholder)\b", re.I)
+BOUNTY_SOURCE = re.compile(r"Level (\d{1,3}) - (\d{1,3}) (.+)")
+OUTDOOR_BOUNTY_LEVELS = {(5, 15), (10, 30), (20, 40), (30, 50), (40, 60), (50, 70), (100, 100)}
+BOUNTY_LEVELS = {
+    "Cetus Bounty Rewards": {"Cetus Bounty": OUTDOOR_BOUNTY_LEVELS},
+    "Orb Vallis Bounty Rewards": {"Orb Vallis Bounty": OUTDOOR_BOUNTY_LEVELS},
+    "Cambion Drift Bounty Rewards": {
+        "Cambion Drift Bounty": {(5, 15), (15, 25), (25, 30), (30, 40), (40, 60), (100, 100)},
+        "Arcana Isolation Vault": {(30, 40), (40, 50), (50, 60)},
+    },
+}
+ROTATIONS = {"Rotation A", "Rotation B", "Rotation C"}
+BOUNTY_STAGES = {"Stage 1", "Stage 2, Stage 3 of 4, and Stage 3 of 5", "Stage 4 of 5", "Final Stage"}
+
+
+def is_regular_official_acquisition(row):
+    if not isinstance(row, dict):
+        return False
+    section, source, chance = (row.get(k) for k in ("section", "source", "chance"))
+    rotation = row.get("rotation", "")
+    if (not all(isinstance(value, str) for value in (section, source, rotation))
+            or type(chance) not in (int, float) or not 0 < chance <= 100
+            or NONREGULAR_SOURCE.search(source)):
+        return False
+    if section == "Missions":
+        if rotation and rotation not in ROTATIONS:
+            return False
+        if source in HOLLVANIA_COLON_MISSIONS:
+            return True
+        match = MISSION_SOURCE.fullmatch(source)
+        return bool(match and match[1] in MISSION_WORLDS and match[3] in MISSION_TYPES)
+    match = BOUNTY_SOURCE.fullmatch(source)
+    bounds = BOUNTY_LEVELS.get(section, {}).get(match[3], ()) if match else ()
+    rotation_name, _, stage = rotation.partition(" · ")
+    return bool(match and (int(match[1]), int(match[2])) in bounds
+                and rotation_name in ROTATIONS and stage in BOUNTY_STAGES)
+
+
+def apply_reviewed_tau_rotation_status(relics, previous_relics, drops, official_keys):
+    """Use the audited rotation only with complete Tau evidence; keep prior proof on stale input."""
+    def sources(item):
+        return drops.get(item, {}).get("sources", [])
+
+    # Permanent Prime Legends anchors distinguish a released Tau table from the
+    # pre-Tau feed; every affected relic must still have validated opening rewards.
+    has_tau_table = (
+        (REVIEWED_TAU_ROTATION_RELICS.keys() | {"lith_m11_relic", "axi_b13_relic"}) <= official_keys
+        and any(is_regular_official_acquisition(row) and row["section"] == "Missions"
+                and row["source"].startswith("Perita/") for row in sources("Lith M11 Relic"))
+    )
+    for key, name in REVIEWED_TAU_ROTATION_RELICS.items():
+        relic = relics.get(key, {})
+        if relic.get("name") != name:
+            continue
+        verified = verified_tau_rotation_status(key, previous_relics.get(key, {}))
+        if has_tau_table:
+            acquisition = [*sources(f"{name} Relic"), *sources(f"{name} Relic (Radiant)")]
+            if not acquisition:
+                verified = "vaulted"
+            elif any(map(is_regular_official_acquisition, acquisition)):
+                # A later normal mission or bounty can supersede the reviewed rotation.
+                # Event and vendor sources are not evidence of ordinary drops.
+                verified = "active"
+        if verified is not None:
+            relic["vaulted"] = verified == "vaulted"
+            relic["dropRotationEvidence"] = TAU_ROTATION_EVIDENCE
 
 
 def build():
@@ -280,7 +388,8 @@ def build():
     print("Loading shared market names and official drop-table index...")
     market_items = fetch_asset(NAMES_SOURCE_URLS, list, 1500)
     drops = fetch_asset(DROPS_SOURCE_URLS, dict, 2000)
-    merge_official_relics(relics, drops, market_items)
+    official_keys = merge_official_relics(relics, drops, market_items)
+    apply_reviewed_tau_rotation_status(relics, previous_relics, drops, official_keys)
     reward_set = {}
     rarity_rank = {"Common": 0, "Uncommon": 1, "Rare": 2}
     for relic in relics.values():

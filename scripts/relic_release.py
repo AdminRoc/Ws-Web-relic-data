@@ -35,6 +35,29 @@ APPROVED_KEY_RENAMES = {
 }
 
 
+# https://www.warframe.com/en/patch-notes/pc/45-0-0
+# The exact regular-drop rotation reviewed against DE's 2026-12-09 PC tables.
+# Prime Resurgence / Varzia is a separate availability field.
+TAU_ROTATION_EVIDENCE = "de-pc-tau-drop-tables"
+REVIEWED_TAU_ROTATION_RELICS = {
+    name.lower().replace(" ", "_") + "_relic": name
+    for name in (
+        "Axi A21", "Axi A22", "Axi D6", "Axi P10", "Axi S21",
+        "Lith A13", "Lith C15", "Lith G14", "Lith L8", "Lith V11",
+        "Meso C11", "Meso D8", "Meso D9", "Meso V17", "Neo A16", "Neo C11", "Neo V13",
+    )
+}
+
+
+def verified_tau_rotation_status(key: str, relic: dict) -> str | None:
+    if (key in REVIEWED_TAU_ROTATION_RELICS
+            and relic.get("name") == REVIEWED_TAU_ROTATION_RELICS[key]
+            and relic.get("dropRotationEvidence") == TAU_ROTATION_EVIDENCE
+            and type(relic.get("vaulted")) is bool):
+        return "vaulted" if relic["vaulted"] else "active"
+    return None
+
+
 def _require_object(value: Any, label: str) -> dict:
     if not isinstance(value, dict):
         raise RuntimeError(f"{label} must be a JSON object")
@@ -351,7 +374,21 @@ def migrate_approved_lifecycle_keys(
                 "Refreshed official reward snapshots while preserving lifecycle history: "
                 + ", ".join(updated)
             )
+    changed |= _sync_reviewed_tau_rotation_status(relics, full_rows, summary_rows)
     validate_lifecycle_release(relics, full, summary)
+    return changed
+
+
+def _sync_reviewed_tau_rotation_status(relics: dict, full_rows: dict, summary_rows: dict) -> bool:
+    changed = False
+    for key in REVIEWED_TAU_ROTATION_RELICS.keys() & full_rows.keys() & summary_rows.keys():
+        status = verified_tau_rotation_status(key, relics.get(key, {}))
+        row, summary = full_rows[key], summary_rows[key]
+        if status is None or row.get("status") == "baro":
+            continue
+        if row.get("status") != status or summary.get("status") != status:
+            row["status"] = summary["status"] = status
+            changed = True
     return changed
 
 
@@ -462,6 +499,10 @@ def validate_lifecycle_release(relics: dict, full: dict, summary: dict) -> int:
                    for reward in canonical.get("rewards", []))
         ):
             raise RuntimeError(f"Lifecycle canonical reward mismatch: {key}")
+
+        verified_status = verified_tau_rotation_status(key, canonical)
+        if verified_status is not None and row.get("status") not in (verified_status, "baro"):
+            raise RuntimeError(f"Lifecycle verified rotation status mismatch: {key}")
 
         events = row.get("events")
         if not isinstance(events, list):
