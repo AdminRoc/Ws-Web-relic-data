@@ -1440,6 +1440,26 @@
     "highestRarity": "Uncommon"
   },
   {
+    "name": "Kullervo Prime Blueprint",
+    "urlName": "kullervo_prime_blueprint",
+    "highestRarity": "Common"
+  },
+  {
+    "name": "Kullervo Prime Chassis Blueprint",
+    "urlName": "kullervo_prime_chassis_blueprint",
+    "highestRarity": "Uncommon"
+  },
+  {
+    "name": "Kullervo Prime Neuroptics Blueprint",
+    "urlName": "kullervo_prime_neuroptics_blueprint",
+    "highestRarity": "Rare"
+  },
+  {
+    "name": "Kullervo Prime Systems Blueprint",
+    "urlName": "kullervo_prime_systems_blueprint",
+    "highestRarity": "Uncommon"
+  },
+  {
     "name": "Larkspur Prime Barrel",
     "urlName": "larkspur_prime_barrel",
     "highestRarity": "Rare"
@@ -2093,6 +2113,26 @@
     "name": "Quassus Prime Handle",
     "urlName": "quassus_prime_handle",
     "highestRarity": "Common"
+  },
+  {
+    "name": "Rauta Prime Barrel",
+    "urlName": "rauta_prime_barrel",
+    "highestRarity": "Common"
+  },
+  {
+    "name": "Rauta Prime Blueprint",
+    "urlName": "rauta_prime_blueprint",
+    "highestRarity": "Rare"
+  },
+  {
+    "name": "Rauta Prime Receiver",
+    "urlName": "rauta_prime_receiver",
+    "highestRarity": "Rare"
+  },
+  {
+    "name": "Rauta Prime Stock",
+    "urlName": "rauta_prime_stock",
+    "highestRarity": "Uncommon"
   },
   {
     "name": "Reaper Prime Blade",
@@ -2772,6 +2812,21 @@
   {
     "name": "Venka Prime Gauntlet",
     "urlName": "venka_prime_gauntlet",
+    "highestRarity": "Rare"
+  },
+  {
+    "name": "Vitrica Prime Blade",
+    "urlName": "vitrica_prime_blade",
+    "highestRarity": "Uncommon"
+  },
+  {
+    "name": "Vitrica Prime Blueprint",
+    "urlName": "vitrica_prime_blueprint",
+    "highestRarity": "Common"
+  },
+  {
+    "name": "Vitrica Prime Handle",
+    "urlName": "vitrica_prime_handle",
     "highestRarity": "Rare"
   },
   {
