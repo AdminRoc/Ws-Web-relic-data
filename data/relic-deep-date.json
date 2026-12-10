@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T00:39:28Z",
+ "generated": "2026-12-10T04:54:04Z",
  "note": "gameDate = 显示日期：gameDateTZ=UTC+8 时为精确北京时间（来自 patchlogs UTC 时间戳），gameDateTZ=US-ET 时为美国游戏日期（Wiki 或 DE 官方 PC 公告，无法精确转换北京时间）。安魂遗物已排除",
  "relics": {
   "axi_a1_relic": {
@@ -1514,6 +1514,62 @@
    "varzia": false,
    "varziaSet": null
   },
+  "axi_a27_relic": {
+   "name": "Axi A27",
+   "tier": "Axi",
+   "isBaro": false,
+   "status": "active",
+   "events": [
+    {
+     "type": "released",
+     "version": "45.0",
+     "gameDate": "2026-12-09",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    }
+   ],
+   "rewards": [
+    {
+     "name": "Forma Blueprint",
+     "rarity": "Common",
+     "urlName": "",
+     "zh": "Forma 蓝图"
+    },
+    {
+     "name": "Akjagara Prime Barrel",
+     "rarity": "Rare",
+     "urlName": "akjagara_prime_barrel",
+     "zh": null
+    },
+    {
+     "name": "Scindo Prime Handle",
+     "rarity": "Uncommon",
+     "urlName": "scindo_prime_handle",
+     "zh": null
+    },
+    {
+     "name": "Mag Prime Chassis Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "mag_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Ember Prime Neuroptics Blueprint",
+     "rarity": "Common",
+     "urlName": "ember_prime_neuroptics_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Hikou Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "hikou_prime_blueprint",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
   "axi_b1_relic": {
    "name": "Axi B1",
    "tier": "Axi",
@@ -2153,6 +2209,62 @@
    ],
    "varzia": true,
    "varziaSet": "T4VoidProjectionSevagothHydroidVaultABronze"
+  },
+  "axi_b13_relic": {
+   "name": "Axi B13",
+   "tier": "Axi",
+   "isBaro": false,
+   "status": "active",
+   "events": [
+    {
+     "type": "released",
+     "version": "45.0",
+     "gameDate": "2026-12-09",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    }
+   ],
+   "rewards": [
+    {
+     "name": "2X Forma Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "",
+     "zh": null
+    },
+    {
+     "name": "Boar Prime Stock",
+     "rarity": "Rare",
+     "urlName": "boar_prime_stock",
+     "zh": null
+    },
+    {
+     "name": "Frost Prime Systems Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "frost_prime_systems_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Mesa Prime Chassis Blueprint",
+     "rarity": "Common",
+     "urlName": "mesa_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Carrier Prime",
+     "rarity": "Common",
+     "urlName": "",
+     "zh": null
+    },
+    {
+     "name": "Vectis Prime Barrel",
+     "rarity": "Common",
+     "urlName": "vectis_prime_barrel",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
   },
   "axi_c1_relic": {
    "name": "Axi C1",
@@ -3668,6 +3780,62 @@
      "name": "Lavos Prime Blueprint",
      "rarity": "Uncommon",
      "urlName": "lavos_prime_blueprint",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "axi_f6_relic": {
+   "name": "Axi F6",
+   "tier": "Axi",
+   "isBaro": false,
+   "status": "active",
+   "events": [
+    {
+     "type": "released",
+     "version": "45.0",
+     "gameDate": "2026-12-09",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    }
+   ],
+   "rewards": [
+    {
+     "name": "Forma Blueprint",
+     "rarity": "Common",
+     "urlName": "",
+     "zh": "Forma 蓝图"
+    },
+    {
+     "name": "Bronco Prime Barrel",
+     "rarity": "Common",
+     "urlName": "bronco_prime_barrel",
+     "zh": null
+    },
+    {
+     "name": "Latron Prime Barrel",
+     "rarity": "Common",
+     "urlName": "latron_prime_barrel",
+     "zh": null
+    },
+    {
+     "name": "Frost Prime Blueprint",
+     "rarity": "Rare",
+     "urlName": "frost_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Redeemer Prime Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "redeemer_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Reaper Prime Blade",
+     "rarity": "Uncommon",
+     "urlName": "reaper_prime_blade",
      "zh": null
     }
    ],
@@ -7877,6 +8045,62 @@
    "varzia": true,
    "varziaSet": "T4VoidProjectionSevagothHydroidVaultBBronze"
   },
+  "axi_n26_relic": {
+   "name": "Axi N26",
+   "tier": "Axi",
+   "isBaro": false,
+   "status": "active",
+   "events": [
+    {
+     "type": "released",
+     "version": "45.0",
+     "gameDate": "2026-12-09",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    }
+   ],
+   "rewards": [
+    {
+     "name": "Forma Blueprint",
+     "rarity": "Common",
+     "urlName": "",
+     "zh": "Forma 蓝图"
+    },
+    {
+     "name": "Vasto Prime Receiver",
+     "rarity": "Common",
+     "urlName": "vasto_prime_receiver",
+     "zh": null
+    },
+    {
+     "name": "Nyx Prime Neuroptics Blueprint",
+     "rarity": "Rare",
+     "urlName": "nyx_prime_neuroptics_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Volt Prime Chassis Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "volt_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Scindo Prime Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "scindo_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Reaper Prime Handle",
+     "rarity": "Common",
+     "urlName": "reaper_prime_handle",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
   "axi_o1_relic": {
    "name": "Axi O1",
    "tier": "Axi",
@@ -10616,6 +10840,62 @@
      "name": "Gyre Prime Blueprint",
      "rarity": "Uncommon",
      "urlName": "gyre_prime_blueprint",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "axi_s22_relic": {
+   "name": "Axi S22",
+   "tier": "Axi",
+   "isBaro": false,
+   "status": "active",
+   "events": [
+    {
+     "type": "released",
+     "version": "45.0",
+     "gameDate": "2026-12-09",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    }
+   ],
+   "rewards": [
+    {
+     "name": "Forma Blueprint",
+     "rarity": "Common",
+     "urlName": "",
+     "zh": "Forma 蓝图"
+    },
+    {
+     "name": "Vasto Prime Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "vasto_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Ash Prime Chassis Blueprint",
+     "rarity": "Common",
+     "urlName": "ash_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Frost Prime Neuroptics Blueprint",
+     "rarity": "Common",
+     "urlName": "frost_prime_neuroptics_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Scindo Prime Blade",
+     "rarity": "Rare",
+     "urlName": "scindo_prime_blade",
+     "zh": null
+    },
+    {
+     "name": "Nova Prime Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "nova_prime_blueprint",
      "zh": null
     }
    ],
@@ -17052,6 +17332,62 @@
    "varzia": false,
    "varziaSet": null
   },
+  "lith_g16_relic": {
+   "name": "Lith G16",
+   "tier": "Lith",
+   "isBaro": false,
+   "status": "active",
+   "events": [
+    {
+     "type": "released",
+     "version": "45.0",
+     "gameDate": "2026-12-09",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    }
+   ],
+   "rewards": [
+    {
+     "name": "Bronco Prime Receiver",
+     "rarity": "Common",
+     "urlName": "bronco_prime_receiver",
+     "zh": null
+    },
+    {
+     "name": "2X Forma Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "",
+     "zh": null
+    },
+    {
+     "name": "Sicarus Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "sicarus_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Rhino Prime Systems Blueprint",
+     "rarity": "Common",
+     "urlName": "rhino_prime_systems_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Boltor Prime Receiver",
+     "rarity": "Uncommon",
+     "urlName": "boltor_prime_receiver",
+     "zh": null
+    },
+    {
+     "name": "Glaive Prime Blueprint",
+     "rarity": "Rare",
+     "urlName": "glaive_prime_blueprint",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
   "lith_h1_relic": {
    "name": "Lith H1",
    "tier": "Lith",
@@ -19678,6 +20014,118 @@
    "varzia": false,
    "varziaSet": null
   },
+  "lith_m11_relic": {
+   "name": "Lith M11",
+   "tier": "Lith",
+   "isBaro": false,
+   "status": "active",
+   "events": [
+    {
+     "type": "released",
+     "version": "45.0",
+     "gameDate": "2026-12-09",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    }
+   ],
+   "rewards": [
+    {
+     "name": "Forma Blueprint",
+     "rarity": "Common",
+     "urlName": "",
+     "zh": "Forma 蓝图"
+    },
+    {
+     "name": "Volt Prime Systems Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "volt_prime_systems_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Akjagara Prime Link",
+     "rarity": "Uncommon",
+     "urlName": "akjagara_prime_link",
+     "zh": null
+    },
+    {
+     "name": "Bo Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "bo_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Wyrm Prime Cerebrum",
+     "rarity": "Common",
+     "urlName": "wyrm_prime_cerebrum",
+     "zh": null
+    },
+    {
+     "name": "Mag Prime Blueprint",
+     "rarity": "Rare",
+     "urlName": "mag_prime_blueprint",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "lith_m12_relic": {
+   "name": "Lith M12",
+   "tier": "Lith",
+   "isBaro": false,
+   "status": "active",
+   "events": [
+    {
+     "type": "released",
+     "version": "45.0",
+     "gameDate": "2026-12-09",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    }
+   ],
+   "rewards": [
+    {
+     "name": "Forma Blueprint",
+     "rarity": "Common",
+     "urlName": "",
+     "zh": "Forma 蓝图"
+    },
+    {
+     "name": "Bo Prime Ornament",
+     "rarity": "Common",
+     "urlName": "bo_prime_ornament",
+     "zh": null
+    },
+    {
+     "name": "Mesa Prime Neuroptics Blueprint",
+     "rarity": "Rare",
+     "urlName": "mesa_prime_neuroptics_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Mag Prime Systems Blueprint",
+     "rarity": "Common",
+     "urlName": "mag_prime_systems_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Nyx Prime Chassis Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "nyx_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Vectis Prime Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "vectis_prime_blueprint",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
   "lith_n1_relic": {
    "name": "Lith N1",
    "tier": "Lith",
@@ -20895,6 +21343,62 @@
    "varzia": false,
    "varziaSet": null
   },
+  "lith_n27_relic": {
+   "name": "Lith N27",
+   "tier": "Lith",
+   "isBaro": false,
+   "status": "active",
+   "events": [
+    {
+     "type": "released",
+     "version": "45.0",
+     "gameDate": "2026-12-09",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    }
+   ],
+   "rewards": [
+    {
+     "name": "Forma Blueprint",
+     "rarity": "Common",
+     "urlName": "",
+     "zh": "Forma 蓝图"
+    },
+    {
+     "name": "Ash Prime Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "ash_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Reaper Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "reaper_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Dakra Prime Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "dakra_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Hikou Prime Stars",
+     "rarity": "Common",
+     "urlName": "hikou_prime_stars",
+     "zh": null
+    },
+    {
+     "name": "Nova Prime Chassis Blueprint",
+     "rarity": "Rare",
+     "urlName": "nova_prime_chassis_blueprint",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
   "lith_o1_relic": {
    "name": "Lith O1",
    "tier": "Lith",
@@ -21145,6 +21649,62 @@
      "name": "Xaku Prime Chassis Blueprint",
      "rarity": "Uncommon",
      "urlName": "xaku_prime_chassis_blueprint",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "lith_o8_relic": {
+   "name": "Lith O8",
+   "tier": "Lith",
+   "isBaro": false,
+   "status": "active",
+   "events": [
+    {
+     "type": "released",
+     "version": "45.0",
+     "gameDate": "2026-12-09",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    }
+   ],
+   "rewards": [
+    {
+     "name": "2X Forma Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "",
+     "zh": null
+    },
+    {
+     "name": "Odonata Prime Wings Blueprint",
+     "rarity": "Rare",
+     "urlName": "odonata_prime_wings_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Latron Prime Receiver",
+     "rarity": "Common",
+     "urlName": "latron_prime_receiver",
+     "zh": null
+    },
+    {
+     "name": "Mesa Prime Systems Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "mesa_prime_systems_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Redeemer Prime Blade",
+     "rarity": "Common",
+     "urlName": "redeemer_prime_blade",
+     "zh": null
+    },
+    {
+     "name": "Loki Prime Neuroptics Blueprint",
+     "rarity": "Common",
+     "urlName": "loki_prime_neuroptics_blueprint",
      "zh": null
     }
    ],
@@ -25156,6 +25716,62 @@
      "name": "Caliban Prime Blueprint",
      "rarity": "Uncommon",
      "urlName": "caliban_prime_blueprint",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "lith_v20_relic": {
+   "name": "Lith V20",
+   "tier": "Lith",
+   "isBaro": false,
+   "status": "active",
+   "events": [
+    {
+     "type": "released",
+     "version": "45.0",
+     "gameDate": "2026-12-09",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    }
+   ],
+   "rewards": [
+    {
+     "name": "2X Forma Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "",
+     "zh": null
+    },
+    {
+     "name": "Mag Prime Neuroptics Blueprint",
+     "rarity": "Common",
+     "urlName": "mag_prime_neuroptics_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Volt Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "volt_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Latron Prime Stock",
+     "rarity": "Common",
+     "urlName": "latron_prime_stock",
+     "zh": null
+    },
+    {
+     "name": "Vectis Prime Receiver",
+     "rarity": "Rare",
+     "urlName": "vectis_prime_receiver",
+     "zh": null
+    },
+    {
+     "name": "Wyrm Prime Systems",
+     "rarity": "Uncommon",
+     "urlName": "wyrm_prime_systems",
      "zh": null
     }
    ],
@@ -35993,6 +36609,118 @@
    "varzia": false,
    "varziaSet": null
   },
+  "meso_s23_relic": {
+   "name": "Meso S23",
+   "tier": "Meso",
+   "isBaro": false,
+   "status": "active",
+   "events": [
+    {
+     "type": "released",
+     "version": "45.0",
+     "gameDate": "2026-12-09",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    }
+   ],
+   "rewards": [
+    {
+     "name": "2X Forma Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "",
+     "zh": null
+    },
+    {
+     "name": "Carrier Prime Systems",
+     "rarity": "Common",
+     "urlName": "carrier_prime_systems",
+     "zh": null
+    },
+    {
+     "name": "Boar Prime Barrel",
+     "rarity": "Uncommon",
+     "urlName": "boar_prime_barrel",
+     "zh": null
+    },
+    {
+     "name": "Hikou Prime Pouch",
+     "rarity": "Common",
+     "urlName": "hikou_prime_pouch",
+     "zh": null
+    },
+    {
+     "name": "Soma Prime Stock",
+     "rarity": "Rare",
+     "urlName": "soma_prime_stock",
+     "zh": null
+    },
+    {
+     "name": "Nova Prime Systems Blueprint",
+     "rarity": "Common",
+     "urlName": "nova_prime_systems_blueprint",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "meso_s24_relic": {
+   "name": "Meso S24",
+   "tier": "Meso",
+   "isBaro": false,
+   "status": "active",
+   "events": [
+    {
+     "type": "released",
+     "version": "45.0",
+     "gameDate": "2026-12-09",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    }
+   ],
+   "rewards": [
+    {
+     "name": "Forma Blueprint",
+     "rarity": "Common",
+     "urlName": "",
+     "zh": "Forma 蓝图"
+    },
+    {
+     "name": "Bronco Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "bronco_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Ankyros Prime Blade",
+     "rarity": "Uncommon",
+     "urlName": "ankyros_prime_blade",
+     "zh": null
+    },
+    {
+     "name": "Sicarus Prime Receiver",
+     "rarity": "Rare",
+     "urlName": "sicarus_prime_receiver",
+     "zh": null
+    },
+    {
+     "name": "Rhino Prime Neuroptics Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "rhino_prime_neuroptics_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Boltor Prime Barrel",
+     "rarity": "Common",
+     "urlName": "boltor_prime_barrel",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
   "meso_t1_relic": {
    "name": "Meso T1",
    "tier": "Meso",
@@ -39721,6 +40449,62 @@
    "varzia": false,
    "varziaSet": null
   },
+  "neo_a26_relic": {
+   "name": "Neo A26",
+   "tier": "Neo",
+   "isBaro": false,
+   "status": "active",
+   "events": [
+    {
+     "type": "released",
+     "version": "45.0",
+     "gameDate": "2026-12-09",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    }
+   ],
+   "rewards": [
+    {
+     "name": "2X Forma Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "",
+     "zh": null
+    },
+    {
+     "name": "Ash Prime Systems Blueprint",
+     "rarity": "Rare",
+     "urlName": "ash_prime_systems_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Boar Prime Receiver",
+     "rarity": "Common",
+     "urlName": "boar_prime_receiver",
+     "zh": null
+    },
+    {
+     "name": "Loki Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "loki_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Frost Prime Chassis Blueprint",
+     "rarity": "Common",
+     "urlName": "frost_prime_chassis_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Soma Prime Receiver",
+     "rarity": "Uncommon",
+     "urlName": "soma_prime_receiver",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
   "neo_b1_relic": {
    "name": "Neo B1",
    "tier": "Neo",
@@ -41676,6 +42460,62 @@
      "name": "Daikyu Prime Grip",
      "rarity": "Rare",
      "urlName": "daikyu_prime_grip",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "neo_d11_relic": {
+   "name": "Neo D11",
+   "tier": "Neo",
+   "isBaro": false,
+   "status": "active",
+   "events": [
+    {
+     "type": "released",
+     "version": "45.0",
+     "gameDate": "2026-12-09",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    }
+   ],
+   "rewards": [
+    {
+     "name": "Forma Blueprint",
+     "rarity": "Common",
+     "urlName": "",
+     "zh": "Forma 蓝图"
+    },
+    {
+     "name": "Vasto Prime Barrel",
+     "rarity": "Common",
+     "urlName": "vasto_prime_barrel",
+     "zh": null
+    },
+    {
+     "name": "Dakra Prime Blade",
+     "rarity": "Rare",
+     "urlName": "dakra_prime_blade",
+     "zh": null
+    },
+    {
+     "name": "Akjagara Prime Receiver",
+     "rarity": "Uncommon",
+     "urlName": "akjagara_prime_receiver",
+     "zh": null
+    },
+    {
+     "name": "Nova Prime Neuroptics Blueprint",
+     "rarity": "Common",
+     "urlName": "nova_prime_neuroptics_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Loki Prime Chassis Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "loki_prime_chassis_blueprint",
      "zh": null
     }
    ],
@@ -44164,6 +45004,62 @@
      "name": "Acceltra Prime Receiver",
      "rarity": "Uncommon",
      "urlName": "acceltra_prime_receiver",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "neo_l9_relic": {
+   "name": "Neo L9",
+   "tier": "Neo",
+   "isBaro": false,
+   "status": "active",
+   "events": [
+    {
+     "type": "released",
+     "version": "45.0",
+     "gameDate": "2026-12-09",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    }
+   ],
+   "rewards": [
+    {
+     "name": "Forma Blueprint",
+     "rarity": "Common",
+     "urlName": "",
+     "zh": "Forma 蓝图"
+    },
+    {
+     "name": "Loki Prime Systems Blueprint",
+     "rarity": "Rare",
+     "urlName": "loki_prime_systems_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Wyrm Prime Carapace",
+     "rarity": "Common",
+     "urlName": "wyrm_prime_carapace",
+     "zh": null
+    },
+    {
+     "name": "Odonata Prime Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "odonata_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Mesa Prime Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "mesa_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Soma Prime Barrel",
+     "rarity": "Common",
+     "urlName": "soma_prime_barrel",
      "zh": null
     }
    ],
@@ -47542,6 +48438,118 @@
      "name": "Rauta Prime Receiver",
      "rarity": "Rare",
      "urlName": "rauta_prime_receiver",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "neo_r7_relic": {
+   "name": "Neo R7",
+   "tier": "Neo",
+   "isBaro": false,
+   "status": "active",
+   "events": [
+    {
+     "type": "released",
+     "version": "45.0",
+     "gameDate": "2026-12-09",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    }
+   ],
+   "rewards": [
+    {
+     "name": "Forma Blueprint",
+     "rarity": "Common",
+     "urlName": "",
+     "zh": "Forma 蓝图"
+    },
+    {
+     "name": "Odonata Prime Harness Blueprint",
+     "rarity": "Common",
+     "urlName": "odonata_prime_harness_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Latron Prime Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "latron_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Redeemer Prime Handle",
+     "rarity": "Rare",
+     "urlName": "redeemer_prime_handle",
+     "zh": null
+    },
+    {
+     "name": "Ember Prime Systems Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "ember_prime_systems_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Nyx Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "nyx_prime_blueprint",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "neo_r8_relic": {
+   "name": "Neo R8",
+   "tier": "Neo",
+   "isBaro": false,
+   "status": "active",
+   "events": [
+    {
+     "type": "released",
+     "version": "45.0",
+     "gameDate": "2026-12-09",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    }
+   ],
+   "rewards": [
+    {
+     "name": "2X Forma Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "",
+     "zh": null
+    },
+    {
+     "name": "Glaive Prime Blade",
+     "rarity": "Uncommon",
+     "urlName": "glaive_prime_blade",
+     "zh": null
+    },
+    {
+     "name": "Rhino Prime Blueprint",
+     "rarity": "Rare",
+     "urlName": "rhino_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Boltor Prime Stock",
+     "rarity": "Common",
+     "urlName": "boltor_prime_stock",
+     "zh": null
+    },
+    {
+     "name": "Sicarus Prime Barrel",
+     "rarity": "Common",
+     "urlName": "sicarus_prime_barrel",
+     "zh": null
+    },
+    {
+     "name": "Ankyros Prime Gauntlet",
+     "rarity": "Common",
+     "urlName": "ankyros_prime_gauntlet",
      "zh": null
     }
    ],
@@ -51568,335 +52576,6 @@
    "varzia": false,
    "varziaSet": null
   },
-  "axi_a27_relic": {
-   "name": "Axi A27",
-   "tier": "Axi",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "Forma Blueprint",
-     "rarity": "Common",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Akjagara Prime Barrel",
-     "rarity": "Rare",
-     "urlName": "akjagara_prime_barrel",
-     "zh": null
-    },
-    {
-     "name": "Scindo Prime Handle",
-     "rarity": "Uncommon",
-     "urlName": "scindo_prime_handle",
-     "zh": null
-    },
-    {
-     "name": "Mag Prime Chassis Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "mag_prime_chassis_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Ember Prime Neuroptics Blueprint",
-     "rarity": "Common",
-     "urlName": "ember_prime_neuroptics_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Hikou Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "hikou_prime_blueprint",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "axi_f6_relic": {
-   "name": "Axi F6",
-   "tier": "Axi",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "Forma Blueprint",
-     "rarity": "Common",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Bronco Prime Barrel",
-     "rarity": "Common",
-     "urlName": "bronco_prime_barrel",
-     "zh": null
-    },
-    {
-     "name": "Latron Prime Barrel",
-     "rarity": "Common",
-     "urlName": "latron_prime_barrel",
-     "zh": null
-    },
-    {
-     "name": "Frost Prime Blueprint",
-     "rarity": "Rare",
-     "urlName": "frost_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Redeemer Prime Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "redeemer_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Reaper Prime Blade",
-     "rarity": "Uncommon",
-     "urlName": "reaper_prime_blade",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "axi_n26_relic": {
-   "name": "Axi N26",
-   "tier": "Axi",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "Forma Blueprint",
-     "rarity": "Common",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Vasto Prime Receiver",
-     "rarity": "Common",
-     "urlName": "vasto_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "Nyx Prime Neuroptics Blueprint",
-     "rarity": "Rare",
-     "urlName": "nyx_prime_neuroptics_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Volt Prime Chassis Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "volt_prime_chassis_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Scindo Prime Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "scindo_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Reaper Prime Handle",
-     "rarity": "Common",
-     "urlName": "reaper_prime_handle",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "axi_s22_relic": {
-   "name": "Axi S22",
-   "tier": "Axi",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "Forma Blueprint",
-     "rarity": "Common",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Vasto Prime Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "vasto_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Ash Prime Chassis Blueprint",
-     "rarity": "Common",
-     "urlName": "ash_prime_chassis_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Frost Prime Neuroptics Blueprint",
-     "rarity": "Common",
-     "urlName": "frost_prime_neuroptics_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Scindo Prime Blade",
-     "rarity": "Rare",
-     "urlName": "scindo_prime_blade",
-     "zh": null
-    },
-    {
-     "name": "Nova Prime Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "nova_prime_blueprint",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "lith_m11_relic": {
-   "name": "Lith M11",
-   "tier": "Lith",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "Forma Blueprint",
-     "rarity": "Common",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Volt Prime Systems Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "volt_prime_systems_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Akjagara Prime Link",
-     "rarity": "Uncommon",
-     "urlName": "akjagara_prime_link",
-     "zh": null
-    },
-    {
-     "name": "Bo Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "bo_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Wyrm Prime Cerebrum",
-     "rarity": "Common",
-     "urlName": "wyrm_prime_cerebrum",
-     "zh": null
-    },
-    {
-     "name": "Mag Prime Blueprint",
-     "rarity": "Rare",
-     "urlName": "mag_prime_blueprint",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "lith_m12_relic": {
-   "name": "Lith M12",
-   "tier": "Lith",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "Forma Blueprint",
-     "rarity": "Common",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Bo Prime Ornament",
-     "rarity": "Common",
-     "urlName": "bo_prime_ornament",
-     "zh": null
-    },
-    {
-     "name": "Mesa Prime Neuroptics Blueprint",
-     "rarity": "Rare",
-     "urlName": "mesa_prime_neuroptics_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Mag Prime Systems Blueprint",
-     "rarity": "Common",
-     "urlName": "mag_prime_systems_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Nyx Prime Chassis Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "nyx_prime_chassis_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Vectis Prime Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "vectis_prime_blueprint",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "lith_n27_relic": {
-   "name": "Lith N27",
-   "tier": "Lith",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "Forma Blueprint",
-     "rarity": "Common",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Ash Prime Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "ash_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Reaper Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "reaper_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Dakra Prime Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "dakra_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Hikou Prime Stars",
-     "rarity": "Common",
-     "urlName": "hikou_prime_stars",
-     "zh": null
-    },
-    {
-     "name": "Nova Prime Chassis Blueprint",
-     "rarity": "Rare",
-     "urlName": "nova_prime_chassis_blueprint",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
   "lith_p10_relic": {
    "name": "Lith P10",
    "tier": "Lith",
@@ -51985,194 +52664,6 @@
      "name": "Gyre Prime Systems Blueprint",
      "rarity": "Common",
      "urlName": "gyre_prime_systems_blueprint",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "meso_s24_relic": {
-   "name": "Meso S24",
-   "tier": "Meso",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "Forma Blueprint",
-     "rarity": "Common",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Bronco Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "bronco_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Ankyros Prime Blade",
-     "rarity": "Uncommon",
-     "urlName": "ankyros_prime_blade",
-     "zh": null
-    },
-    {
-     "name": "Sicarus Prime Receiver",
-     "rarity": "Rare",
-     "urlName": "sicarus_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "Rhino Prime Neuroptics Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "rhino_prime_neuroptics_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Boltor Prime Barrel",
-     "rarity": "Common",
-     "urlName": "boltor_prime_barrel",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "neo_d11_relic": {
-   "name": "Neo D11",
-   "tier": "Neo",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "Forma Blueprint",
-     "rarity": "Common",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Vasto Prime Barrel",
-     "rarity": "Common",
-     "urlName": "vasto_prime_barrel",
-     "zh": null
-    },
-    {
-     "name": "Dakra Prime Blade",
-     "rarity": "Rare",
-     "urlName": "dakra_prime_blade",
-     "zh": null
-    },
-    {
-     "name": "Akjagara Prime Receiver",
-     "rarity": "Uncommon",
-     "urlName": "akjagara_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "Nova Prime Neuroptics Blueprint",
-     "rarity": "Common",
-     "urlName": "nova_prime_neuroptics_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Loki Prime Chassis Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "loki_prime_chassis_blueprint",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "neo_l9_relic": {
-   "name": "Neo L9",
-   "tier": "Neo",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "Forma Blueprint",
-     "rarity": "Common",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Loki Prime Systems Blueprint",
-     "rarity": "Rare",
-     "urlName": "loki_prime_systems_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Wyrm Prime Carapace",
-     "rarity": "Common",
-     "urlName": "wyrm_prime_carapace",
-     "zh": null
-    },
-    {
-     "name": "Odonata Prime Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "odonata_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Mesa Prime Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "mesa_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Soma Prime Barrel",
-     "rarity": "Common",
-     "urlName": "soma_prime_barrel",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "neo_r7_relic": {
-   "name": "Neo R7",
-   "tier": "Neo",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "Forma Blueprint",
-     "rarity": "Common",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Odonata Prime Harness Blueprint",
-     "rarity": "Common",
-     "urlName": "odonata_prime_harness_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Latron Prime Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "latron_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Redeemer Prime Handle",
-     "rarity": "Rare",
-     "urlName": "redeemer_prime_handle",
-     "zh": null
-    },
-    {
-     "name": "Ember Prime Systems Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "ember_prime_systems_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Nyx Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "nyx_prime_blueprint",
      "zh": null
     }
    ],
@@ -52320,53 +52811,6 @@
    "varzia": false,
    "varziaSet": null
   },
-  "lith_g16_relic": {
-   "name": "Lith G16",
-   "tier": "Lith",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "Bronco Prime Receiver",
-     "rarity": "Common",
-     "urlName": "bronco_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "2X Forma Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Sicarus Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "sicarus_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Rhino Prime Systems Blueprint",
-     "rarity": "Common",
-     "urlName": "rhino_prime_systems_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Boltor Prime Receiver",
-     "rarity": "Uncommon",
-     "urlName": "boltor_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "Glaive Prime Blueprint",
-     "rarity": "Rare",
-     "urlName": "glaive_prime_blueprint",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
   "axi_c14_relic": {
    "name": "Axi C14",
    "tier": "Axi",
@@ -52408,288 +52852,6 @@
      "name": "Perigale Prime Receiver",
      "rarity": "Uncommon",
      "urlName": "perigale_prime_receiver",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "axi_b13_relic": {
-   "name": "Axi B13",
-   "tier": "Axi",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "2X Forma Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Boar Prime Stock",
-     "rarity": "Rare",
-     "urlName": "boar_prime_stock",
-     "zh": null
-    },
-    {
-     "name": "Frost Prime Systems Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "frost_prime_systems_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Mesa Prime Chassis Blueprint",
-     "rarity": "Common",
-     "urlName": "mesa_prime_chassis_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Carrier Prime",
-     "rarity": "Common",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Vectis Prime Barrel",
-     "rarity": "Common",
-     "urlName": "vectis_prime_barrel",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "lith_o8_relic": {
-   "name": "Lith O8",
-   "tier": "Lith",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "2X Forma Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Odonata Prime Wings Blueprint",
-     "rarity": "Rare",
-     "urlName": "odonata_prime_wings_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Latron Prime Receiver",
-     "rarity": "Common",
-     "urlName": "latron_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "Mesa Prime Systems Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "mesa_prime_systems_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Redeemer Prime Blade",
-     "rarity": "Common",
-     "urlName": "redeemer_prime_blade",
-     "zh": null
-    },
-    {
-     "name": "Loki Prime Neuroptics Blueprint",
-     "rarity": "Common",
-     "urlName": "loki_prime_neuroptics_blueprint",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "lith_v20_relic": {
-   "name": "Lith V20",
-   "tier": "Lith",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "2X Forma Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Mag Prime Neuroptics Blueprint",
-     "rarity": "Common",
-     "urlName": "mag_prime_neuroptics_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Volt Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "volt_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Latron Prime Stock",
-     "rarity": "Common",
-     "urlName": "latron_prime_stock",
-     "zh": null
-    },
-    {
-     "name": "Vectis Prime Receiver",
-     "rarity": "Rare",
-     "urlName": "vectis_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "Wyrm Prime Systems",
-     "rarity": "Uncommon",
-     "urlName": "wyrm_prime_systems",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "meso_s23_relic": {
-   "name": "Meso S23",
-   "tier": "Meso",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "2X Forma Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Carrier Prime Systems",
-     "rarity": "Common",
-     "urlName": "carrier_prime_systems",
-     "zh": null
-    },
-    {
-     "name": "Boar Prime Barrel",
-     "rarity": "Uncommon",
-     "urlName": "boar_prime_barrel",
-     "zh": null
-    },
-    {
-     "name": "Hikou Prime Pouch",
-     "rarity": "Common",
-     "urlName": "hikou_prime_pouch",
-     "zh": null
-    },
-    {
-     "name": "Soma Prime Stock",
-     "rarity": "Rare",
-     "urlName": "soma_prime_stock",
-     "zh": null
-    },
-    {
-     "name": "Nova Prime Systems Blueprint",
-     "rarity": "Common",
-     "urlName": "nova_prime_systems_blueprint",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "neo_a26_relic": {
-   "name": "Neo A26",
-   "tier": "Neo",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "2X Forma Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Ash Prime Systems Blueprint",
-     "rarity": "Rare",
-     "urlName": "ash_prime_systems_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Boar Prime Receiver",
-     "rarity": "Common",
-     "urlName": "boar_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "Loki Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "loki_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Frost Prime Chassis Blueprint",
-     "rarity": "Common",
-     "urlName": "frost_prime_chassis_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Soma Prime Receiver",
-     "rarity": "Uncommon",
-     "urlName": "soma_prime_receiver",
-     "zh": null
-    }
-   ],
-   "varzia": false,
-   "varziaSet": null
-  },
-  "neo_r8_relic": {
-   "name": "Neo R8",
-   "tier": "Neo",
-   "isBaro": false,
-   "status": "active",
-   "events": [],
-   "rewards": [
-    {
-     "name": "2X Forma Blueprint",
-     "rarity": "Uncommon",
-     "urlName": "",
-     "zh": null
-    },
-    {
-     "name": "Glaive Prime Blade",
-     "rarity": "Uncommon",
-     "urlName": "glaive_prime_blade",
-     "zh": null
-    },
-    {
-     "name": "Rhino Prime Blueprint",
-     "rarity": "Rare",
-     "urlName": "rhino_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Boltor Prime Stock",
-     "rarity": "Common",
-     "urlName": "boltor_prime_stock",
-     "zh": null
-    },
-    {
-     "name": "Sicarus Prime Barrel",
-     "rarity": "Common",
-     "urlName": "sicarus_prime_barrel",
-     "zh": null
-    },
-    {
-     "name": "Ankyros Prime Gauntlet",
-     "rarity": "Common",
-     "urlName": "ankyros_prime_gauntlet",
      "zh": null
     }
    ],
