@@ -51,6 +51,7 @@ REVIEWED_TAU_ROTATION_RELICS = {
 
 # https://forums.warframe.com/topic/1535935-tau-hotfix-4502/
 TAU_HOTFIX_RETIRED_RELIC = ("meso_v20_relic", "Meso V20")
+TAU_HOTFIX_REPLACEMENT_RELIC = ("meso_v21_relic", "Meso V21")
 TAU_HOTFIX_RETIREMENT_EVIDENCE = "de-pc-tau-hotfix-45-0-2"
 
 
@@ -59,6 +60,10 @@ def verified_tau_rotation_status(key: str, relic: dict) -> str | None:
             and relic.get("dropRotationEvidence") == TAU_HOTFIX_RETIREMENT_EVIDENCE
             and relic.get("vaulted") is True):
         return "vaulted"
+    if ((key, relic.get("name")) == TAU_HOTFIX_REPLACEMENT_RELIC
+            and relic.get("dropRotationEvidence") == TAU_HOTFIX_RETIREMENT_EVIDENCE
+            and relic.get("vaulted") is False):
+        return "active"
     if (key in REVIEWED_TAU_ROTATION_RELICS
             and relic.get("name") == REVIEWED_TAU_ROTATION_RELICS[key]
             and relic.get("dropRotationEvidence") == TAU_ROTATION_EVIDENCE
@@ -384,13 +389,14 @@ def migrate_approved_lifecycle_keys(
                 + ", ".join(updated)
             )
     changed |= _sync_reviewed_tau_rotation_status(relics, full_rows, summary_rows)
+    changed |= _sync_tau_hotfix_lifecycle_events(relics, full_rows, summary_rows)
     validate_lifecycle_release(relics, full, summary)
     return changed
 
 
 def _sync_reviewed_tau_rotation_status(relics: dict, full_rows: dict, summary_rows: dict) -> bool:
     changed = False
-    reviewed = REVIEWED_TAU_ROTATION_RELICS.keys() | {TAU_HOTFIX_RETIRED_RELIC[0]}
+    reviewed = REVIEWED_TAU_ROTATION_RELICS.keys() | {TAU_HOTFIX_RETIRED_RELIC[0], TAU_HOTFIX_REPLACEMENT_RELIC[0]}
     for key in reviewed & full_rows.keys() & summary_rows.keys():
         status = verified_tau_rotation_status(key, relics.get(key, {}))
         row, summary = full_rows[key], summary_rows[key]
@@ -399,6 +405,39 @@ def _sync_reviewed_tau_rotation_status(relics: dict, full_rows: dict, summary_ro
         if row.get("status") != status or summary.get("status") != status:
             row["status"] = summary["status"] = status
             changed = True
+    return changed
+
+
+def _lifecycle_event_dates(events: list[dict]) -> dict:
+    released = next((event for event in events if event.get("type") == "released"), {})
+    vaulted = next((event for event in reversed(events) if event.get("type") == "vaulted"), {})
+    return {
+        "released": released.get("gameDate"),
+        "releasedTZ": released.get("gameDateTZ"),
+        "vaultedAt": vaulted.get("gameDate"),
+        "vaultedTZ": vaulted.get("gameDateTZ"),
+        "lastChange": events[-1].get("gameDate") if events else None,
+    }
+
+
+def _sync_tau_hotfix_lifecycle_events(relics: dict, full_rows: dict, summary_rows: dict) -> bool:
+    changed = False
+    for (key, name), event_type in (
+        (TAU_HOTFIX_RETIRED_RELIC, "vaulted"),
+        (TAU_HOTFIX_REPLACEMENT_RELIC, "released"),
+    ):
+        if relics.get(key, {}).get("name") != name or key not in full_rows or key not in summary_rows:
+            continue
+        events = full_rows[key]["events"]
+        if any(event.get("type") == event_type and event.get("version") == "45.0.2" for event in events):
+            continue
+        events.append({
+            "type": event_type, "version": "45.0.2", "gameDate": "2026-12-10",
+            "gameDateTZ": "US-ET", "ts": None, "source": "de-pc-patch-notes",
+        })
+        events.sort(key=lambda event: (event.get("gameDate") or "9999-12-31", event.get("type") != "released"))
+        summary_rows[key].update(_lifecycle_event_dates(events))
+        changed = True
     return changed
 
 
@@ -528,16 +567,9 @@ def validate_lifecycle_release(relics: dict, full: dict, summary: dict) -> int:
                 if event.get("gameDateTZ") != "UTC+8" or event.get("gameDate") != beijing:
                     raise RuntimeError(f"Lifecycle timestamp/date mismatch: {key}")
 
-        released = next((event for event in events if event.get("type") == "released"), None)
-        vaults = [event for event in events if event.get("type") == "vaulted"]
-        last = events[-1] if events else None
         summary_expected = {
             "status": row.get("status"),
-            "released": released.get("gameDate") if released else None,
-            "releasedTZ": released.get("gameDateTZ") if released else None,
-            "vaultedAt": vaults[-1].get("gameDate") if vaults else None,
-            "vaultedTZ": vaults[-1].get("gameDateTZ") if vaults else None,
-            "lastChange": last.get("gameDate") if last else None,
+            **_lifecycle_event_dates(events),
             "varzia": row.get("varzia"),
             "varziaSet": row.get("varziaSet"),
         }
@@ -584,6 +616,7 @@ def _same_generated_content(previous, current: dict) -> bool:
 
 def write_lifecycle_outputs(data_dir: Path, relics: dict, full: dict, summary: dict, cache: dict) -> None:
     """Validate new data, retaining the exact old bytes for semantic no-ops."""
+    _sync_tau_hotfix_lifecycle_events(relics, full["relics"], summary["items"])
     validate_lifecycle_release(relics, full, summary)
     full_path = data_dir / "relic-deep-date.json"
     summary_path = data_dir / "relic-deep-date-summary.json"

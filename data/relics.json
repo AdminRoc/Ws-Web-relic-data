@@ -61408,5 +61408,80 @@
         }
       }
     ]
+  },
+  "meso_v21_relic": {
+    "name": "Meso V21",
+    "tier": "Meso",
+    "vaulted": false,
+    "rewards": [
+      {
+        "name": "Vitrica Prime Handle",
+        "urlName": "vitrica_prime_handle",
+        "rarity": "Rare",
+        "chances": {
+          "Intact": 2.0,
+          "Exceptional": 4.0,
+          "Flawless": 6.0,
+          "Radiant": 10.0
+        }
+      },
+      {
+        "name": "Kompressa Prime Receiver",
+        "urlName": "kompressa_prime_receiver",
+        "rarity": "Uncommon",
+        "chances": {
+          "Intact": 11.0,
+          "Exceptional": 13.0,
+          "Flawless": 17.0,
+          "Radiant": 20.0
+        }
+      },
+      {
+        "name": "2X Forma Blueprint",
+        "urlName": "",
+        "rarity": "Uncommon",
+        "chances": {
+          "Intact": 11.0,
+          "Exceptional": 13.0,
+          "Flawless": 17.0,
+          "Radiant": 20.0
+        }
+      },
+      {
+        "name": "Kestrel Prime Blade",
+        "urlName": "kestrel_prime_blade",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Paris Prime Upper Limb",
+        "urlName": "paris_prime_upper_limb",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Lex Prime Blueprint",
+        "urlName": "lex_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      }
+    ],
+    "dropRotationEvidence": "de-pc-tau-hotfix-45-0-2",
+    "openingRewardEvidence": "de-public-export-standard-refinement"
   }
 }

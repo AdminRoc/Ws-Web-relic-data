@@ -18,7 +18,9 @@ import urllib.request
 from copy import deepcopy
 
 from relic_release import (
+    OFFICIAL_CHANCE_RARITY,
     REVIEWED_TAU_ROTATION_RELICS,
+    TAU_HOTFIX_REPLACEMENT_RELIC,
     TAU_HOTFIX_RETIRED_RELIC,
     TAU_HOTFIX_RETIREMENT_EVIDENCE,
     TAU_ROTATION_EVIDENCE,
@@ -341,6 +343,46 @@ def apply_reviewed_tau_hotfix_retirement(relics, previous_relics, official_keys)
     relics[key] = {**deepcopy(retained), "vaulted": True, "dropRotationEvidence": TAU_HOTFIX_RETIREMENT_EVIDENCE}
 
 
+def apply_reviewed_tau_hotfix_replacement(relics, previous_relics, official_keys):
+    key, name = TAU_HOTFIX_REPLACEMENT_RELIC
+    if key in official_keys:
+        return
+    if key in previous_relics:
+        relics[key] = deepcopy(previous_relics[key])
+        return
+    retired_key = TAU_HOTFIX_RETIRED_RELIC[0]
+    if verified_tau_rotation_status(retired_key, relics.get(retired_key, {})) != "vaulted":
+        return
+
+    # DE Public Export, ExportRelicArcane_en.json!00_GmQHBMArBK+7v1PAaF8kIw.
+    # All four T2VoidProjectionKullervoPrimeE variants have these six slots.
+    # The export provides their rarities and counts. Use standard refinement odds.
+    slots = (
+        ("Vitrica Prime Handle", "vitrica_prime_handle", "Rare"),
+        ("Kompressa Prime Receiver", "kompressa_prime_receiver", "Uncommon"),
+        ("2X Forma Blueprint", "", "Uncommon"),
+        ("Kestrel Prime Blade", "kestrel_prime_blade", "Common"),
+        ("Paris Prime Upper Limb", "paris_prime_upper_limb", "Common"),
+        ("Lex Prime Blueprint", "lex_prime_blueprint", "Common"),
+    )
+    chances_by_rarity = {
+        rarity: {
+            refinement: next(chance for chance, label in weights.items() if label == rarity)
+            for refinement, weights in OFFICIAL_CHANCE_RARITY.items()
+        }
+        for rarity in ("Common", "Uncommon", "Rare")
+    }
+    relics[key] = {
+        "name": name, "tier": "Meso", "vaulted": False,
+        "rewards": [
+            {"name": reward, "urlName": slug, "rarity": rarity, "chances": chances_by_rarity[rarity].copy()}
+            for reward, slug, rarity in slots
+        ],
+        "dropRotationEvidence": TAU_HOTFIX_RETIREMENT_EVIDENCE,
+        "openingRewardEvidence": "de-public-export-standard-refinement",
+    }
+
+
 def apply_reviewed_relic_acquisition(relics, drops, market_items, official_keys):
     """Carry the shared exchange note only for the same active official relic."""
     market_by_slug = {}
@@ -442,6 +484,7 @@ def build():
     official_keys = merge_official_relics(relics, drops, market_items)
     apply_reviewed_tau_rotation_status(relics, previous_relics, drops, official_keys)
     apply_reviewed_tau_hotfix_retirement(relics, previous_relics, official_keys)
+    apply_reviewed_tau_hotfix_replacement(relics, previous_relics, official_keys)
     apply_reviewed_relic_acquisition(relics, drops, market_items, official_keys)
     reward_set = {}
     rarity_rank = {"Common": 0, "Uncommon": 1, "Rare": 2}

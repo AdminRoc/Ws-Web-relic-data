@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T04:54:04Z",
+ "generated": "2026-12-11T14:23:31Z",
  "note": "gameDate = 显示日期：gameDateTZ=UTC+8 时为精确北京时间（来自 patchlogs UTC 时间戳），gameDateTZ=US-ET 时为美国游戏日期（Wiki 或 DE 官方 PC 公告，无法精确转换北京时间）。安魂遗物已排除",
  "relics": {
   "axi_a1_relic": {
@@ -38438,6 +38438,14 @@
      "gameDateTZ": "US-ET",
      "ts": null,
      "source": "de-pc-patch-notes"
+    },
+    {
+     "type": "vaulted",
+     "version": "45.0.2",
+     "gameDate": "2026-12-10",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
     }
    ],
    "rewards": [
@@ -52852,6 +52860,62 @@
      "name": "Perigale Prime Receiver",
      "rarity": "Uncommon",
      "urlName": "perigale_prime_receiver",
+     "zh": null
+    }
+   ],
+   "varzia": false,
+   "varziaSet": null
+  },
+  "meso_v21_relic": {
+   "name": "Meso V21",
+   "tier": "Meso",
+   "isBaro": false,
+   "status": "active",
+   "events": [
+    {
+     "type": "released",
+     "version": "45.0.2",
+     "gameDate": "2026-12-10",
+     "gameDateTZ": "US-ET",
+     "ts": null,
+     "source": "de-pc-patch-notes"
+    }
+   ],
+   "rewards": [
+    {
+     "name": "Vitrica Prime Handle",
+     "rarity": "Rare",
+     "urlName": "vitrica_prime_handle",
+     "zh": null
+    },
+    {
+     "name": "Kompressa Prime Receiver",
+     "rarity": "Uncommon",
+     "urlName": "kompressa_prime_receiver",
+     "zh": null
+    },
+    {
+     "name": "2X Forma Blueprint",
+     "rarity": "Uncommon",
+     "urlName": "",
+     "zh": null
+    },
+    {
+     "name": "Kestrel Prime Blade",
+     "rarity": "Common",
+     "urlName": "kestrel_prime_blade",
+     "zh": null
+    },
+    {
+     "name": "Paris Prime Upper Limb",
+     "rarity": "Common",
+     "urlName": "paris_prime_upper_limb",
+     "zh": null
+    },
+    {
+     "name": "Lex Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "lex_prime_blueprint",
      "zh": null
     }
    ],

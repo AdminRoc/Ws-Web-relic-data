@@ -6,6 +6,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from relic_release import (  # noqa: E402
+    TAU_HOTFIX_RETIREMENT_EVIDENCE,
     TAU_ROTATION_EVIDENCE,
     migrate_approved_lifecycle_keys,
     resolve_local_relic_key,
@@ -81,6 +82,33 @@ def canonical_relic_key(name, tier):
 
 
 class RelicReleaseTests(unittest.TestCase):
+    def test_tau_hotfix_records_both_events_without_rewriting_v20_history(self):
+        base = make_axi_y2_relic()
+        old_key, new_key = "meso_v20_relic", "meso_v21_relic"
+        old = dict(base, name="Meso V20", tier="Meso", dropRotationEvidence=TAU_HOTFIX_RETIREMENT_EVIDENCE)
+        new = dict(base, name="Meso V21", tier="Meso", vaulted=False, dropRotationEvidence=TAU_HOTFIX_RETIREMENT_EVIDENCE)
+        relics = {"axi_y2_relic": base, old_key: old, new_key: new}
+        original = {"type": "released", "version": "45.0", "gameDate": "2026-12-09",
+                    "gameDateTZ": "US-ET", "ts": None, "source": "de-pc-patch-notes"}
+        old_row, old_summary = make_lifecycle_record(old)
+        old_row["events"] = [dict(original)]
+        old_summary.update(released="2026-12-09", vaultedAt=None, vaultedTZ=None, lastChange="2026-12-09")
+        other_row, other_summary = make_lifecycle_record(base)
+        full = {"generated": "2026-12-10T04:54:04Z", "relics": {"axi_y2_relic": other_row, old_key: old_row},
+                "varziaRelics": []}
+        summary = {"generated": full["generated"], "items": {"axi_y2_relic": other_summary, old_key: old_summary},
+                   "varziaRelics": []}
+        previous = {"axi_y2_relic": base, old_key: old}
+
+        self.assertTrue(migrate_approved_lifecycle_keys(relics, full, summary, True, previous))
+        self.assertEqual(old_row["events"][0], original)
+        self.assertEqual(old_row["events"][-1]["type"], "vaulted")
+        self.assertEqual(summary["items"][old_key]["vaultedAt"], "2026-12-10")
+        self.assertEqual(full["relics"][new_key]["events"][0]["type"], "released")
+        self.assertEqual(summary["items"][new_key]["released"], "2026-12-10")
+        self.assertIsNone(summary["items"][new_key]["vaultedAt"])
+        self.assertFalse(migrate_approved_lifecycle_keys(relics, full, summary, True, previous))
+
     def test_exact_axi_y2_key_correction_is_accepted(self):
         relic = make_axi_y2_relic()
         mapping = validate_relic_key_continuity(

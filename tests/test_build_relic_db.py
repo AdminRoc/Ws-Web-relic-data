@@ -9,6 +9,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from build_relic_db import (  # noqa: E402
+    apply_reviewed_tau_hotfix_replacement,
     apply_reviewed_tau_hotfix_retirement,
     apply_reviewed_tau_rotation_status,
     build_names_zh,
@@ -286,6 +287,40 @@ class TauHotfixRetirementTests(unittest.TestCase):
         wrong["rewards"][0]["rarity"] = "Rare"
         with self.assertRaisesRegex(RuntimeError, "V20.*opening"):
             apply_reviewed_tau_hotfix_retirement(working, {self.key: wrong}, set())
+
+    def test_publishes_distinct_v21_rewards_and_preserves_v20(self):
+        old = self.fixture()
+        working = {}
+        apply_reviewed_tau_hotfix_retirement(working, {self.key: old}, set())
+        apply_reviewed_tau_hotfix_replacement(working, {self.key: old}, set())
+
+        new_key = "meso_v21_relic"
+        rewards = {row["name"]: row for row in working[new_key]["rewards"]}
+        self.assertEqual(set(rewards), {
+            "Vitrica Prime Handle", "Kompressa Prime Receiver", "2X Forma Blueprint",
+            "Kestrel Prime Blade", "Paris Prime Upper Limb", "Lex Prime Blueprint",
+        })
+        self.assertEqual(rewards["Lex Prime Blueprint"]["urlName"], "lex_prime_blueprint")
+        self.assertEqual(rewards["Lex Prime Blueprint"]["chances"], {
+            "Intact": 25.33, "Exceptional": 23.33, "Flawless": 20.0, "Radiant": 16.67,
+        })
+        self.assertEqual(rewards["2X Forma Blueprint"]["chances"]["Intact"], 11.0)
+        self.assertEqual(rewards["Vitrica Prime Handle"]["chances"]["Radiant"], 10.0)
+        self.assertEqual(verified_tau_rotation_status(new_key, working[new_key]), "active")
+        self.assertEqual(working[self.key]["rewards"], old["rewards"])
+
+    def test_v21_fallback_preserves_the_last_release_and_defers_to_official_rows(self):
+        key = "meso_v21_relic"
+        previous = {key: {"name": "Meso V21", "tier": "Meso", "vaulted": True, "rewards": []}}
+        working = {}
+        apply_reviewed_tau_hotfix_replacement(working, previous, set())
+        self.assertEqual(working, previous)
+        self.assertIsNot(working[key], previous[key])
+
+        official = dict(previous[key], vaulted=False)
+        working[key] = official
+        apply_reviewed_tau_hotfix_replacement(working, previous, {key})
+        self.assertIs(working[key], official)
 
 
 class RelicAcquisitionTests(unittest.TestCase):
