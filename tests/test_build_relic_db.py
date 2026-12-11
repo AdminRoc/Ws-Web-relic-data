@@ -288,5 +288,34 @@ class TauHotfixRetirementTests(unittest.TestCase):
             apply_reviewed_tau_hotfix_retirement(working, {self.key: wrong}, set())
 
 
+class RelicAcquisitionTests(unittest.TestCase):
+    def test_copies_standing_exchange_to_the_verified_active_relic_only(self):
+        from build_relic_db import apply_reviewed_relic_acquisition
+
+        key = "axi_b13_relic"
+        name = "Axi B13"
+        market_id = "6b198a22093df71c914b3eac"
+        note = {"kind": "standing-exchange", "label": "声望兑换", "text": "找卡图拉斯特",
+                "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0", "marketId": market_id}
+        drops = {name + " Relic": {"acquisition": note}}
+        market = [{"id": market_id, "slug": key, "en": name + " Relic"}]
+        rewards = [{"name": "Carrier Prime Blueprint"}]
+        relics = {key: {"name": name, "vaulted": False, "rewards": rewards},
+                  "axi_b14_relic": {"name": "Axi B14", "vaulted": False, "rewards": []}}
+        apply_reviewed_relic_acquisition(relics, drops, market, {key})
+        self.assertEqual(relics[key]["acquisition"], note)
+        self.assertEqual(relics[key]["rewards"], rewards)
+        self.assertNotIn("acquisition", relics["axi_b14_relic"])
+        for confirmed, vaulted, records in [
+            (set(), False, market),
+            ({key}, True, market),
+            ({key}, False, [{**market[0], "id": "other"}]),
+            ({key}, False, [market[0], market[0]]),
+        ]:
+            candidate = {key: {"name": name, "vaulted": vaulted, "rewards": rewards}}
+            apply_reviewed_relic_acquisition(candidate, drops, records, confirmed)
+            self.assertNotIn("acquisition", candidate[key])
+
+
 if __name__ == "__main__":
     unittest.main()

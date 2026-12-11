@@ -341,6 +341,33 @@ def apply_reviewed_tau_hotfix_retirement(relics, previous_relics, official_keys)
     relics[key] = {**deepcopy(retained), "vaulted": True, "dropRotationEvidence": TAU_HOTFIX_RETIREMENT_EVIDENCE}
 
 
+def apply_reviewed_relic_acquisition(relics, drops, market_items, official_keys):
+    """Carry the shared exchange note only for the same active official relic."""
+    market_by_slug = {}
+    duplicate_slugs = set()
+    market_ids = {}
+    for item in market_items:
+        slug, market_id = item.get("slug"), item.get("id")
+        if slug in market_by_slug:
+            duplicate_slugs.add(slug)
+        market_by_slug[slug] = item
+        market_ids[market_id] = market_ids.get(market_id, 0) + 1
+
+    for key in official_keys:
+        relic = relics[key]
+        if relic.get("vaulted") is not False or key in duplicate_slugs:
+            continue
+        name = f'{relic["name"]} Relic'
+        note = drops.get(name, {}).get("acquisition")
+        if not isinstance(note, dict) or note.get("kind") != "standing-exchange":
+            continue
+        market_entry = market_by_slug.get(key, {})
+        market_id = market_entry.get("id")
+        if (market_id and market_ids[market_id] == 1 and market_entry.get("en") == name
+                and note.get("marketId") == market_id):
+            relic["acquisition"] = note.copy()
+
+
 def build():
     os.makedirs(DATA_DIR, exist_ok=True)
 
@@ -415,6 +442,7 @@ def build():
     official_keys = merge_official_relics(relics, drops, market_items)
     apply_reviewed_tau_rotation_status(relics, previous_relics, drops, official_keys)
     apply_reviewed_tau_hotfix_retirement(relics, previous_relics, official_keys)
+    apply_reviewed_relic_acquisition(relics, drops, market_items, official_keys)
     reward_set = {}
     rarity_rank = {"Common": 0, "Uncommon": 1, "Rare": 2}
     for relic in relics.values():

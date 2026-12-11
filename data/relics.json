@@ -58485,7 +58485,14 @@
           "Radiant": 16.67
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b1989d1093df71c914b3eaa"
+    }
   },
   "axi_f6_relic": {
     "name": "Axi F6",
@@ -58558,7 +58565,14 @@
           "Intact": 11.0
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198a3e093df71c914b3eae"
+    }
   },
   "axi_n26_relic": {
     "name": "Axi N26",
@@ -58631,7 +58645,14 @@
           "Radiant": 16.67
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198a8e093df71c914b3eb0"
+    }
   },
   "axi_s22_relic": {
     "name": "Axi S22",
@@ -58704,7 +58725,14 @@
           "Intact": 11.0
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198bda093df71c914b3eb2"
+    }
   },
   "lith_a14_relic": {
     "name": "Lith A14",
@@ -58850,7 +58878,14 @@
           "Intact": 2.0
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198c7a093df71c914b3eb6"
+    }
   },
   "lith_m12_relic": {
     "name": "Lith M12",
@@ -58923,7 +58958,14 @@
           "Intact": 11.0
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198c8e093df71c914b3eb8"
+    }
   },
   "lith_n27_relic": {
     "name": "Lith N27",
@@ -58996,7 +59038,14 @@
           "Intact": 2.0
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198ca1093df71c914b3eba"
+    }
   },
   "lith_p10_relic": {
     "name": "Lith P10",
@@ -59142,7 +59191,14 @@
           "Intact": 11.0
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198cf3093df71c914b3ec2"
+    }
   },
   "meso_d10_relic": {
     "name": "Meso D10",
@@ -59288,7 +59344,14 @@
           "Intact": 11.0
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198d4e093df71c914b3ec6"
+    }
   },
   "meso_s24_relic": {
     "name": "Meso S24",
@@ -59361,7 +59424,14 @@
           "Radiant": 16.67
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198cdc093df71c914b3ec0"
+    }
   },
   "neo_c12_relic": {
     "name": "Neo C12",
@@ -59507,7 +59577,14 @@
           "Intact": 11.0
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198daa093df71c914b3ece"
+    }
   },
   "neo_l9_relic": {
     "name": "Neo L9",
@@ -59580,7 +59657,14 @@
           "Radiant": 16.67
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198dbb093df71c914b3ed0"
+    }
   },
   "neo_r7_relic": {
     "name": "Neo R7",
@@ -59653,7 +59737,14 @@
           "Radiant": 16.67
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198dcb093df71c914b3ed2"
+    }
   },
   "lith_g15_relic": {
     "name": "Lith G15",
@@ -60237,7 +60328,14 @@
           "Intact": 2.0
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198c67093df71c914b3eb4"
+    }
   },
   "axi_a24_relic": {
     "name": "Axi A24",
@@ -60676,7 +60774,14 @@
           "Radiant": 16.67
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198a22093df71c914b3eac"
+    }
   },
   "lith_o8_relic": {
     "name": "Lith O8",
@@ -60749,7 +60854,14 @@
           "Radiant": 16.67
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198cb8093df71c914b3ebc"
+    }
   },
   "lith_v20_relic": {
     "name": "Lith V20",
@@ -60895,7 +61007,14 @@
           "Radiant": 16.67
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198d2f093df71c914b3ec4"
+    }
   },
   "meso_s23_relic": {
     "name": "Meso S23",
@@ -60968,7 +61087,14 @@
           "Radiant": 16.67
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198d68093df71c914b3ec8"
+    }
   },
   "meso_v19_relic": {
     "name": "Meso V19",
@@ -61041,7 +61167,14 @@
           "Radiant": 16.67
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198d7a093df71c914b3eca"
+    }
   },
   "neo_a26_relic": {
     "name": "Neo A26",
@@ -61114,7 +61247,14 @@
           "Intact": 11.0
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198d91093df71c914b3ecc"
+    }
   },
   "neo_r8_relic": {
     "name": "Neo R8",
@@ -61187,7 +61327,14 @@
           "Radiant": 16.67
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198de9093df71c914b3ed4"
+    }
   },
   "meso_s16_relic": {
     "name": "Meso S16",
