@@ -3,11 +3,13 @@
 import hashlib
 import io
 import json
+import subprocess
 import sys
 import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
+from urllib.error import HTTPError
 from urllib.parse import urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
@@ -18,7 +20,7 @@ class FixedAssetInputTests(unittest.TestCase):
     sha = "a" * 40
     paths = {"wm-items": "data/item/wm-items.json", "drops-index": "data/item/drops-index.json"}
 
-    def build(self, *, stale_market=False, raw_market_failed=False, wrong_path=False):
+    def build(self, *, stale_market=False, raw_market_failed=False, wrong_path=False, wrong_ref=False):
         payloads = {
             "wm-items": json.dumps({"items": [{"en": str(i), "slug": str(i)} for i in range(1500)]}).encode(),
             "drops-index": json.dumps({"items": {str(i): {"sources": []} for i in range(2000)}}).encode(),
@@ -42,7 +44,7 @@ class FixedAssetInputTests(unittest.TestCase):
             if endpoint == "Relics.json":
                 return io.BytesIO(b"[]")
             if urlsplit(url).netloc == "api.github.com":
-                return io.BytesIO(json.dumps({"sha": self.sha, "object": {"sha": self.sha}}).encode())
+                raise HTTPError(url, 403, "rate limit exceeded", hdrs=None, fp=None)
             if endpoint == "item-release.json":
                 return io.BytesIO(manifest)
             for key, relative in self.paths.items():
@@ -56,22 +58,28 @@ class FixedAssetInputTests(unittest.TestCase):
 
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
+            ref = "refs/heads/staging" if wrong_ref else "refs/heads/main"
             with (
                 patch.multiple(builder, DATA_DIR=folder, LOCAL_RELIC_PATH=str(root / "absent.json")),
                 patch.object(builder.urllib.request, "urlopen", side_effect=response),
+                patch.object(subprocess, "check_output", return_value=f"{self.sha}\t{ref}\n") as resolve_ref,
             ):
-                if stale_market or wrong_path:
+                if stale_market or wrong_path or wrong_ref:
                     with self.assertRaises(RuntimeError):
                         builder.build()
                     self.assertEqual(list(root.iterdir()), [])
                 else:
                     builder.build()
                     self.assertTrue((root / "relics.json").is_file())
+            resolve_ref.assert_called_once_with(
+                ["git", "ls-remote", "--exit-code", "https://github.com/AdminRoc/Ws-Web-assets.git", "refs/heads/main"],
+                text=True, timeout=30,
+            )
         return seen
 
     def test_one_assets_revision_binds_manifest_and_both_payloads(self):
         urls = self.build()
-        self.assertEqual(sum(urlsplit(url).netloc == "api.github.com" for url in urls), 1)
+        self.assertFalse(any(urlsplit(url).netloc == "api.github.com" for url in urls))
         assets = [url for url in urls if "Ws-Web-assets" in url and "/data/item/" in url]
         self.assertEqual(len(assets), 3)
         self.assertTrue(all(self.sha in url for url in assets))
@@ -87,3 +95,7 @@ class FixedAssetInputTests(unittest.TestCase):
 
     def test_unexpected_manifest_path_stops_before_writing(self):
         self.build(wrong_path=True)
+
+    def test_unexpected_remote_ref_stops_before_writing(self):
+        urls = self.build(wrong_ref=True)
+        self.assertFalse(any("Ws-Web-assets" in url for url in urls))

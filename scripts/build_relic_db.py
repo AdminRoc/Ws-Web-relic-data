@@ -14,6 +14,7 @@ import json
 import os
 import re
 import sys
+import subprocess
 import urllib.request
 from copy import deepcopy
 from datetime import datetime, timezone
@@ -151,10 +152,15 @@ def fetch_asset(urls, descriptor, item_type, minimum):
 
 
 def fetch_shared_assets():
-    revision = fetch_json(f"https://api.github.com/repos/{ASSETS_REPOSITORY}/commits/main")
-    commit = revision.get("sha") if isinstance(revision, dict) else None
-    if not isinstance(commit, str) or not re.fullmatch(r"[a-f0-9]{40}", commit):
+    ref = "refs/heads/main"
+    revision = subprocess.check_output(
+        ["git", "ls-remote", "--exit-code", f"https://github.com/{ASSETS_REPOSITORY}.git", ref],
+        text=True, timeout=30,
+    )
+    resolved = re.fullmatch(r"([a-f0-9]{40})\trefs/heads/main", revision.rstrip("\r\n"))
+    if resolved is None:
         raise RuntimeError("Could not resolve the authoritative Assets revision")
+    commit = resolved[1]
 
     raw_base = f"https://raw.githubusercontent.com/{ASSETS_REPOSITORY}/{commit}"
     cdn_base = f"https://cdn.jsdelivr.net/gh/{ASSETS_REPOSITORY}@{commit}"
