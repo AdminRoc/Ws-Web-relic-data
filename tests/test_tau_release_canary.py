@@ -11,7 +11,7 @@ import verify_tau_release_canary as canary
 
 
 def documents():
-    market, drops, catalog, history, summary, rewards = [], {}, {}, {}, {}, []
+    market, drops, catalog, history, summary, rewards, names = [], {}, {}, {}, {}, [], {}
     for name, relic_id, reward, reward_id, mission, rotation, chance, intact in canary.CASES:
         full_name = name + " Relic"
         key, slug = full_name.lower().replace(" ", "_"), reward.lower().replace(" ", "_")
@@ -26,6 +26,7 @@ def documents():
         history[key] = dict(name=name, status="active", rewards=[reward_row.copy()], events=[])
         summary[key] = dict(name=name, status="active")
         rewards.append(reward_row)
+        names[slug] = dict(id=reward_id, en=reward)
     old = "axi_a22_relic"
     catalog[old] = dict(name="Axi A22", vaulted=True)
     history[old] = dict(name="Axi A22", status="vaulted",
@@ -33,7 +34,8 @@ def documents():
     summary[old] = dict(name="Axi A22", status="vaulted", released="2026-06-17")
     return ({"drops-index.json": {"items": drops}, "wm-items.json": {"items": market}},
             {"relics.json": catalog, "relic-deep-date.json": {"relics": history},
-             "relic-deep-date-summary.json": {"items": summary}, "reward-items.json": rewards})
+             "relic-deep-date-summary.json": {"items": summary}, "reward-items.json": rewards,
+             "item-names-zh.json": names})
 
 
 class SemanticChecks(unittest.TestCase):
@@ -43,6 +45,18 @@ class SemanticChecks(unittest.TestCase):
     def test_reviewed_launch_pair(self):
         self.item["drops-index.json"]["items"]["Lith M11 Relic"]["sources"][0]["source"] = "Perita/Coral  (Defense)"
         canary.verify_links(self.item, self.relic, True)
+
+    def test_names_with_missing_unknown_duplicate_or_swapped_ids_fail(self):
+        names = self.relic["item-names-zh.json"]
+        left, right = names
+        first, second = names[left]["id"], names[right]["id"]
+        for replacement in ({right: names[right]}, *[
+            {left: dict(names[left], id=bad), right: dict(names[right], id=other)}
+            for bad, other in (("f" * 24, second), (second, second), (second, first))
+        ]):
+            self.relic["item-names-zh.json"] = replacement
+            with self.assertRaisesRegex(ValueError, "[Mm]arket"):
+                canary.verify_links(self.item, self.relic, True)
 
     def test_correct_catalog_but_wrong_public_edges(self):
         self.item["drops-index.json"]["items"]["Mag Prime Blueprint"]["sources"][0]["source"] = "Lith M1 Relic (Intact)"

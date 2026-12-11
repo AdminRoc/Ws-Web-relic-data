@@ -102,9 +102,14 @@ jobs:
           # Legacy read-only compatibility until the one-time plaintext migration finishes.
           PRICE_DATA_SECRET: ${{ secrets.PRICE_DATA_SECRET }}
 
-      - name: Note retained prices after WM order outage
+      - name: Restore verified prior prices after an incomplete refresh
         if: ${{ github.event.inputs.publish_only != 'true' && steps.price.outcome == 'failure' }}
-        run: echo '::warning::Price refresh failed; publishing relic definitions with previous price artifacts.'
+        run: |
+          python scripts/build_price_db.py --restore-committed
+          echo '::warning::Price refresh failed. Previous quote body, summary and classification were restored.'
+
+      - name: Validate the complete quote group
+        run: python scripts/build_price_db.py --verify
 
       - name: Validate relic and lifecycle cross-artifact consistency
         run: python scripts/relic_release.py
@@ -165,6 +170,7 @@ jobs:
           else
             git commit -m "data: update relic & price database [skip ci]"
             git pull --rebase origin main
+            python3 scripts/build_release_manifest.py --verify
             git push origin main
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi

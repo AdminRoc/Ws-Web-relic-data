@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+from relic_release import validate_reward_names
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -12,6 +13,12 @@ MANIFEST = DATA / "release-manifest.json"
 
 
 def expected_outputs():
+    if (DATA / ".quote-group-pending").exists():
+        raise ValueError("A relic quote group transaction is still pending")
+    validate_reward_names(
+        json.loads((DATA / "reward-items.json").read_bytes()),
+        json.loads((DATA / "item-names-zh.json").read_bytes()),
+    )
     files = {}
     for path in sorted(DATA.rglob("*.json")):
         if path == MANIFEST:

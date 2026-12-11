@@ -15,14 +15,18 @@ Outputs:
 """
 
 import json
+from hashlib import sha256
 import math
 import os
 import sys
+import subprocess
 import time
 import urllib.error
 import urllib.request
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
+from pathlib import Path
+from tempfile import TemporaryDirectory
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT = os.path.dirname(SCRIPT_DIR)
@@ -34,6 +38,8 @@ REQUEST_DELAY = 0.35  # seconds between API calls (~2.8 req/s under the 3/s limi
 MAX_FETCH_RETRIES = 4  # attempts per API request, including the initial attempt
 MAX_BACKOFF_SECONDS = 30
 MAX_ITEMS_PER_RUN = 0  # 0 = all items
+QUOTE_FILES = ("prices.json", "prices-summary.json", "item-categories.json")
+QUOTE_PENDING = ".quote-group-pending"
 
 # Item name -> category classification patterns
 # Based on known Warframe item naming and WM tags
@@ -244,6 +250,151 @@ def is_expired(ts_str):
         return True
 
 
+def summarize_quotes(prices):
+    fields = ("recent_avg", "three_day_avg", "sampledAt", "sampleState")
+    items = {
+        slug: {"name": item.get("name") or slug, **{key: item[key] for key in fields if key in item}}
+        for slug, item in prices["items"].items()
+    }
+    return {"generated": prices["generated"], "items": items,
+            **{key: prices[key] for key in ("observations", "categoriesSha256") if key in prices}}
+
+
+def category_digest(categories):
+    encoded = json.dumps(categories, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode()
+    return sha256(encoded).hexdigest()
+
+
+def validate_quotes(prices, summary, categories):
+    if not all(isinstance(doc, dict) for doc in (prices, summary, categories)) or (
+        not isinstance(prices.get("items"), dict) or not isinstance(prices.get("generated"), str) or
+        any(not isinstance(category, str) or not category for category in categories.values()) or
+        not prices["items"].keys() <= categories.keys()
+    ):
+        raise RuntimeError("Invalid relic quote group coverage")
+    if summary != summarize_quotes(prices):
+        raise RuntimeError("Relic quote body and summary differ")
+    observations = prices.get("observations")
+    if observations is not None or "categoriesSha256" in prices:
+        if prices.get("categoriesSha256") != category_digest(categories) or not isinstance(observations, dict):
+            raise RuntimeError("Relic quote classification differs from the sampled batch")
+        for slug, observation in observations.items():
+            if (slug not in categories or not isinstance(observation, dict)
+                    or observation.get("state") not in ("sampled", "insufficient-orders", "error")
+                    or not isinstance(observation.get("observedAt"), str)):
+                raise RuntimeError(f"Invalid quote observation for {slug}")
+    for slug, item in prices["items"].items():
+        history = item.get("history")
+        if not isinstance(history, list) or not history:
+            raise RuntimeError(f"Quote history missing for {slug}")
+        for sample in history:
+            if not isinstance(sample, dict) or not isinstance(sample.get("time"), str) or (
+                type(sample.get("price")) not in (int, float) or
+                not math.isfinite(sample["price"]) or sample["price"] <= 0
+            ):
+                raise RuntimeError(f"Invalid quote sample for {slug}")
+        if item.get("recent_avg") != history[-1]["price"] or (
+            "sampledAt" in item and item["sampledAt"] != history[-1]["time"]
+        ):
+            raise RuntimeError(f"Recent quote does not match its sample for {slug}")
+
+
+def read_group(root):
+    if not any((root / name).exists() for name in QUOTE_FILES):
+        return None
+    previous = tuple(json.loads((root / name).read_bytes()) for name in QUOTE_FILES)
+    if previous[0].get("ct") and os.environ.get("PRICE_DATA_SECRET"):
+        import crypto_price
+        previous = (crypto_price.load_json(str(root / QUOTE_FILES[0])), *previous[1:])
+    validate_quotes(*previous)
+    return previous
+
+
+def write_group(root, docs, *, previous_raw=None):
+    validate_quotes(*docs)
+    marker = root / QUOTE_PENDING
+    if marker.exists() and previous_raw is None:
+        raise RuntimeError("An interrupted quote write must be recovered before a new build")
+    replaced = []
+    before = {name: (root / name).read_bytes() if (root / name).exists() else None for name in QUOTE_FILES}
+    def digest(raw):
+        return sha256(raw).hexdigest() if raw is not None else None
+
+    if marker.exists():
+        journal = json.loads(marker.read_bytes())
+        if (journal.get("schema") != 1 or any(
+            digest(before[name]) not in (digest(previous_raw[name]), journal["before"][name], journal["after"][name])
+            for name in QUOTE_FILES
+        )):
+            raise RuntimeError("The interrupted quote group has external edits")
+    with TemporaryDirectory(dir=root, prefix=".relic-quotes-") as folder:
+        stage = Path(folder)
+        for name, document in zip(QUOTE_FILES, docs):
+            if previous_raw is None:
+                with open(stage / name, "w", encoding="utf-8", newline="\n") as handle:
+                    json.dump(document, handle, ensure_ascii=False, indent=2)
+                    handle.flush()
+                    os.fsync(handle.fileno())
+            else:
+                (stage / name).write_bytes(previous_raw[name])
+        validate_quotes(*(json.loads((stage / name).read_bytes()) for name in QUOTE_FILES))
+        candidates = {name: (stage / name).read_bytes() for name in QUOTE_FILES}
+        if not marker.exists():
+            with marker.open("x", encoding="utf-8") as handle:
+                json.dump({"schema": 1,
+                           "before": {name: digest(raw) for name, raw in before.items()},
+                           "after": {name: digest(raw) for name, raw in candidates.items()}}, handle)
+                handle.flush()
+                os.fsync(handle.fileno())
+        try:
+            for name in QUOTE_FILES:
+                target = root / name
+                if (target.read_bytes() if target.exists() else None) != before[name]:
+                    raise RuntimeError(f"Quote target changed: {name}")
+                if before[name] != candidates[name]:
+                    os.replace(stage / name, target)
+                    replaced.append(name)
+            if any((root / name).read_bytes() != candidates[name] for name in QUOTE_FILES):
+                raise RuntimeError("Quote group readback changed during installation")
+        except BaseException:
+            for name in reversed(replaced):
+                target = root / name
+                if target.read_bytes() != candidates[name]:
+                    raise RuntimeError(f"Quote recovery needs review: {name}")
+                if before[name] is None:
+                    target.unlink()
+                else:
+                    original = stage / (name + ".backup")
+                    original.write_bytes(before[name])
+                    os.replace(original, target)
+            if previous_raw is None:
+                marker.unlink()
+            raise
+        marker.unlink()
+
+
+def restore_committed_quotes():
+    """Use the previous Git release verified by its manifest after a failed refresh."""
+    def committed(name):
+        return subprocess.check_output(["git", "show", f"HEAD:data/{name}"], cwd=REPO_ROOT)
+
+    manifest = json.loads(committed("release-manifest.json"))
+    if manifest.get("schema_version") != 1 or manifest.get("repository") != "AdminRoc/Ws-Web-relic-data":
+        raise RuntimeError("Invalid previous relic release manifest")
+    blobs = {name: committed(name) for name in QUOTE_FILES}
+    for name, raw in blobs.items():
+        if manifest.get("files", {}).get(name) != {"sha256": sha256(raw).hexdigest(), "bytes": len(raw)}:
+            raise RuntimeError(f"Previous relic quote is not the committed manifest member: {name}")
+    root = Path(DATA_DIR)
+    docs = tuple(json.loads(blobs[name]) for name in QUOTE_FILES)
+    validate_quotes(*docs)
+    if (root / QUOTE_PENDING).exists():
+        write_group(root, docs, previous_raw=blobs)
+    elif any((root / name).read_bytes() != raw for name, raw in blobs.items()):
+        raise RuntimeError("Quotes differ from the committed release without a matching recovery journal")
+    print("Retained previous verified quote body, summary and classification.")
+
+
 def build():
     os.makedirs(DATA_DIR, exist_ok=True)
 
@@ -258,32 +409,8 @@ def build():
     print(f"Loaded {len(reward_items)} reward items")
 
     # 迁移期间可读取旧密文；正常生产始终写明文。
-    prices_path = os.path.join(DATA_DIR, "prices.json")
-    prices_data = {}
-    if os.path.exists(prices_path):
-        try:
-            if os.environ.get("PRICE_DATA_SECRET"):
-                import crypto_price as _cp
-                v = _cp.load_json(prices_path)
-                if v is not None:
-                    prices_data = v
-                    print(f"Loaded existing prices(解密) for {len(prices_data.get('items', {}))} items")
-                else:
-                    raise ValueError("decrypt load fail")
-            else:
-                with open(prices_path, "r", encoding="utf-8-sig") as f:
-                    prices_data = json.load(f)
-                print(f"Loaded existing prices for {len(prices_data.get('items', {}))} items")
-        except Exception as e:
-            # 回退明文
-            try:
-                with open(prices_path, "r", encoding="utf-8-sig") as f:
-                    prices_data = json.load(f)
-                print(f"Loaded existing prices(fallback) for {len(prices_data.get('items', {}))} items ({e})")
-            except Exception:
-                prices_data = {"generated": now_iso(), "items": {}}
-    else:
-        prices_data = {"generated": now_iso(), "items": {}}
+    previous = read_group(Path(DATA_DIR))
+    prices_data = previous[0] if previous else {"generated": now_iso(), "items": {}}
 
     # Filter to items with valid urlName (tradable)
     tradable_items = [it for it in reward_items if it.get("urlName")]
@@ -297,6 +424,7 @@ def build():
     items_data = prices_data.get("items", {})
     purged = 0
     for url_name, item_data in list(items_data.items()):
+        item_data["sampleState"] = "retained"
         history = item_data.get("history", [])
         valid_history = [h for h in history if not is_expired(h.get("time", ""))]
         if len(valid_history) != len(history):
@@ -325,6 +453,7 @@ def build():
     # serialized <=3 requests/second budget as the per-item loop.
     time.sleep(REQUEST_DELAY)
 
+    observations = {}
     for i, item in enumerate(tradable_items):
         url_name = item["urlName"]
         item_name = item["name"]
@@ -337,25 +466,39 @@ def build():
         try:
             api_url = f"{WM_API}/v2/orders/item/{url_name}/top"
             data = fetch_json(api_url)
-            sell_orders = data.get("data", {}).get("sell", []) if "data" in data else data.get("sell", [])
+            payload = data.get("data", data) if isinstance(data, dict) else None
+            sell_orders = payload.get("sell") if isinstance(payload, dict) else None
+            if not isinstance(sell_orders, list) or any(
+                not isinstance(order, dict) or type(order.get("platinum")) is not int or order["platinum"] <= 0
+                for order in sell_orders
+            ):
+                raise ValueError("Market top orders response has an invalid sell array")
         except Exception as e:
             print(f"  [{i+1}/{len(tradable_items)}] ERROR {url_name}: {e}")
             errors += 1
+            observations[url_name] = {"state": "error", "observedAt": now_iso()}
+            if url_name in items_data:
+                items_data[url_name]["sampleState"] = "error-retained"
             time.sleep(REQUEST_DELAY)
             continue
 
         price = compute_price_snapshot(sell_orders)
         if price is None:
             skipped += 1
+            observations[url_name] = {"state": "insufficient-orders", "observedAt": now_iso()}
+            if url_name in items_data:
+                items_data[url_name]["sampleState"] = "insufficient-orders"
             time.sleep(REQUEST_DELAY)
             continue
 
         # Store in history
         snapshot = {"price": price, "time": now_iso()}
+        observations[url_name] = {"state": "sampled", "observedAt": snapshot["time"]}
         if url_name not in items_data:
             items_data[url_name] = {"name": item_name, "history": []}
         items_data[url_name]["name"] = item_name
         items_data[url_name]["history"].append(snapshot)
+        items_data[url_name]["sampleState"] = "sampled"
         new_snapshots += 1
 
         if (i + 1) % 20 == 0:
@@ -376,6 +519,7 @@ def build():
 
         if valid_history:
             item_data["recent_avg"] = valid_history[-1]["price"]
+            item_data["sampledAt"] = valid_history[-1]["time"]
             item_data["three_day_avg"] = round(
                 sum(h["price"] for h in valid_history) / len(valid_history), 2
             )
@@ -391,33 +535,21 @@ def build():
     prices_data["generated"] = now_iso()
     prices_data["items"] = items_data
 
-    with open(prices_path, "w", encoding="utf-8") as f:
-        json.dump(prices_data, f, ensure_ascii=False, indent=2)
-    print(f"  Wrote {prices_path} ({len(items_data)} items)")
-
-    # 摘要版（供 EdgeOne KV 存储，KV 单请求体有限制）：只保留页面实际用到的字段
-    summary_items = {}
-    for url_name, item_data in items_data.items():
-        s = {"name": item_data.get("name") or url_name}
-        if "recent_avg" in item_data:
-            s["recent_avg"] = item_data["recent_avg"]
-        if "three_day_avg" in item_data:
-            s["three_day_avg"] = item_data["three_day_avg"]
-        summary_items[url_name] = s
-    summary = {"generated": prices_data["generated"], "items": summary_items}
-    summary_path = os.path.join(DATA_DIR, "prices-summary.json")
-    with open(summary_path, "w", encoding="utf-8") as f:
-        json.dump(summary, f, ensure_ascii=False, indent=2)
-    print(f"  Wrote {summary_path} ({len(summary_items)} items)")
-
-    # Write categories
-    cat_path = os.path.join(DATA_DIR, "item-categories.json")
-    with open(cat_path, "w", encoding="utf-8") as f:
-        json.dump(categories, f, ensure_ascii=False, indent=2)
-    print(f"  Wrote {cat_path}")
-
+    if previous:
+        for slug in set(items_data).difference(categories):
+            categories[slug] = previous[2][slug]
+    prices_data["observations"] = observations
+    prices_data["categoriesSha256"] = category_digest(categories)
+    write_group(Path(DATA_DIR), (prices_data, summarize_quotes(prices_data), categories))
+    print(f"  Installed the verified quote group ({len(items_data)} items)")
     print("Done.")
 
 
 if __name__ == "__main__":
-    build()
+    if sys.argv[1:] == ["--restore-committed"]:
+        restore_committed_quotes()
+    elif sys.argv[1:] == ["--verify"]:
+        if (Path(DATA_DIR) / QUOTE_PENDING).exists() or read_group(Path(DATA_DIR)) is None:
+            raise SystemExit("No complete relic quote group can be verified")
+    else:
+        build()

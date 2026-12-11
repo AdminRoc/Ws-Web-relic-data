@@ -78,6 +78,15 @@ class VarziaRelicMappingTests(unittest.TestCase):
             result = fetch_varzia_relics()
         self.assertEqual(result, [])
 
+    def test_an_unmapped_member_invalidates_the_whole_observation(self):
+        inventory = [
+            {"uniqueName": "/Lotus/T4VoidProjectionOneBronze", "credits": 1, "ducats": None},
+            {"uniqueName": "/Lotus/T4VoidProjectionTwoBronze", "credits": 1, "ducats": None},
+        ]
+        wfcd = [{"uniqueName": inventory[0]["uniqueName"], "marketInfo": {"urlName": "axi_b10_relic"}}]
+        with patch("build_deep_date_db.fetch_json", side_effect=[{"vaultTrader": {"inventory": inventory}}, wfcd]):
+            self.assertEqual(fetch_varzia_relics(), [])
+
 
 if __name__ == "__main__":
     unittest.main()

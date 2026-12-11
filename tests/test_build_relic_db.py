@@ -23,8 +23,8 @@ from relic_release import REVIEWED_TAU_ROTATION_RELICS, verified_tau_rotation_st
 
 class BuildRelicDbIdentityTests(unittest.TestCase):
     def test_reward_names_publish_unique_market_ids_before_replacing_output(self):
-        reward = {'one': {'urlName': 'first'}, 'two': {'urlName': 'second'}}
-        first = {'slug': 'first', 'id': 'a' * 24, 'zh': '一'}
+        reward = {'one': {'urlName': 'first', 'name': 'One'}, 'two': {'urlName': 'second', 'name': 'Two'}}
+        first = {'slug': 'first', 'id': 'a' * 24, 'zh': '一', 'en': 'One'}
         second = {'slug': 'second', 'id': 'b' * 24, 'en': 'Two'}
         with tempfile.TemporaryDirectory() as directory, patch('build_relic_db.DATA_DIR', directory):
             build_names_zh(reward, [first, second])

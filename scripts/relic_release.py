@@ -78,6 +78,39 @@ def _require_object(value: Any, label: str) -> dict:
     return value
 
 
+def validate_reward_names(rewards, names, market=None):
+    slugs = {}
+    for reward in rewards:
+        slug, name = reward.get("urlName"), reward.get("name")
+        if not isinstance(slug, str) or not slug or slug in slugs or not isinstance(name, str) or not name.strip():
+            raise ValueError("Invalid or duplicate tradable relic reward")
+        slugs[slug] = name
+    if not isinstance(names, dict) or set(slugs) != set(names):
+        raise ValueError("Relic market names do not cover exactly the tradable rewards")
+
+    authority, id_owners = {}, {}
+    if market is not None:
+        for item in market:
+            slug, market_id = item.get("slug"), item.get("id")
+            if slug in slugs:
+                if slug in authority:
+                    raise ValueError("Several market identities use reward slug " + slug)
+                authority[slug] = market_id
+            id_owners.setdefault(market_id, []).append(slug)
+    seen = set()
+    for slug, name in slugs.items():
+        row = names[slug]
+        market_id = row.get("id") if isinstance(row, dict) else None
+        english = row.get("en") if isinstance(row, dict) else None
+        if (not isinstance(market_id, str) or not re.fullmatch(r"[a-f0-9]{24}", market_id) or market_id in seen
+                or not isinstance(english, str) or name.casefold() != english.casefold()):
+            raise ValueError("Invalid or duplicate market identity for reward " + slug)
+        if market is not None and (authority.get(slug) != market_id or id_owners.get(market_id) != [slug]):
+            raise ValueError("Market identity differs from the fixed catalog for reward " + slug)
+        seen.add(market_id)
+    return len(seen)
+
+
 def _relic_reward_signature(record: dict, label: str) -> tuple:
     rewards = record.get("rewards")
     if not isinstance(rewards, list) or len(rewards) != 6:
@@ -507,6 +540,17 @@ def seed_new_active_lifecycle_keys(
     return True
 
 
+def lifecycle_summary(row: dict) -> dict:
+    return {
+        "name": row["name"],
+        "tier": row["tier"],
+        "status": row.get("status"),
+        **_lifecycle_event_dates(row["events"]),
+        "varzia": row.get("varzia"),
+        "varziaSet": row.get("varziaSet"),
+    }
+
+
 def validate_lifecycle_release(relics: dict, full: dict, summary: dict) -> int:
     """Validate complete non-Requiem lifecycle coverage and reward consistency."""
     relics = _require_object(relics, "relics")
@@ -525,6 +569,8 @@ def validate_lifecycle_release(relics: dict, full: dict, summary: dict) -> int:
         )
     if full.get("generated") != summary.get("generated"):
         raise RuntimeError("Lifecycle full/summary generations differ")
+    if full.get("varziaObservation") != summary.get("varziaObservation"):
+        raise RuntimeError("Lifecycle full/summary Varzia observations differ")
 
     full_varzia = full.get("varziaRelics")
     summary_varzia = summary.get("varziaRelics")
@@ -567,13 +613,7 @@ def validate_lifecycle_release(relics: dict, full: dict, summary: dict) -> int:
                 if event.get("gameDateTZ") != "UTC+8" or event.get("gameDate") != beijing:
                     raise RuntimeError(f"Lifecycle timestamp/date mismatch: {key}")
 
-        summary_expected = {
-            "status": row.get("status"),
-            **_lifecycle_event_dates(events),
-            "varzia": row.get("varzia"),
-            "varziaSet": row.get("varziaSet"),
-        }
-        for field, value in summary_expected.items():
+        for field, value in lifecycle_summary(row).items():
             if item.get(field) != value:
                 raise RuntimeError(f"Lifecycle summary mismatch: {key}.{field}")
         if bool(row.get("varzia")) != (key in varzia_keys):
@@ -614,14 +654,71 @@ def _same_generated_content(previous, current: dict) -> bool:
     return content(previous) == content(current)
 
 
+def preserve_lifecycle_events(previous: dict, full: dict) -> None:
+    def index(events, key):
+        by_version = {}
+        for event in events:
+            kind, version = event.get("type"), event.get("version")
+            if kind not in ("released", "vaulted") or not isinstance(version, str) or not version:
+                raise RuntimeError(f"Invalid lifecycle event identity for {key}")
+            identity = (kind, version)
+            if identity in by_version:
+                raise RuntimeError(f"Repeated lifecycle event identity for {key}: {identity}")
+            by_version[identity] = event
+        return by_version
+
+    precision = {None: 0, "US-ET": 1, "UTC+8": 2}
+    rows = full["relics"]
+    for old_key, old_row in previous["relics"].items():
+        key = old_key
+        if key not in rows:
+            approved = APPROVED_KEY_RENAMES.get(old_key, {})
+            key = approved.get("target")
+            if key not in rows or any(old_row[field] != approved[field] for field in ("name", "tier")):
+                raise RuntimeError(f"Missing previous lifecycle identity {old_key}; manual review required")
+        row = rows[key]
+        if any(old_row[field] != row[field] for field in ("name", "tier")):
+            raise RuntimeError(f"Lifecycle identity changed for {key}; manual review required")
+        old_events = index(old_row["events"], key)
+        candidate = index(row["events"], key)
+        old_releases = {identity for identity, old in old_events.items() if identity[0] == "released" and old.get("gameDate")}
+        if old_releases and any(identity[0] == "released" and identity not in old_events for identity in candidate):
+            raise RuntimeError(f"Introduced version conflict for {key}; manual review required")
+        for identity, old in old_events.items():
+            new = candidate.get(identity)
+            old_precision = precision.get(old.get("gameDateTZ"), 0) if old.get("gameDate") else 0
+            new_precision = precision.get(new.get("gameDateTZ"), 0) if new and new.get("gameDate") else 0
+            if new is None or new_precision < old_precision:
+                candidate[identity] = old
+            elif old_precision and new_precision == old_precision:
+                dates = ("gameDate", "gameDateTZ", "ts")
+                if any(old.get(field) != new.get(field) for field in dates):
+                    raise RuntimeError(f"Conflicting lifecycle date for {key} {identity}; manual review required")
+                candidate[identity] = old
+        row["events"] = sorted(candidate.values(), key=lambda event: (
+            event.get("gameDate") or "9999-12-31", event["type"] != "released",
+        ))
+
+
 def write_lifecycle_outputs(data_dir: Path, relics: dict, full: dict, summary: dict, cache: dict) -> None:
     """Validate new data, retaining the exact old bytes for semantic no-ops."""
     _sync_tau_hotfix_lifecycle_events(relics, full["relics"], summary["items"])
     validate_lifecycle_release(relics, full, summary)
     full_path = data_dir / "relic-deep-date.json"
     summary_path = data_dir / "relic-deep-date-summary.json"
-    old_full = _read_previous_output(full_path)
-    old_summary = _read_previous_output(summary_path)
+    old_full = old_summary = None
+    if full_path.exists() or summary_path.exists():
+        try:
+            old_full = json.loads(full_path.read_bytes())
+            old_summary = json.loads(summary_path.read_bytes())
+            # Compare the old pair against its own identities. The current
+            # definitions can include new rewards and newly introduced relics.
+            validate_lifecycle_release(old_full["relics"], old_full, old_summary)
+        except (OSError, ValueError, TypeError, KeyError, RuntimeError) as exc:
+            raise RuntimeError("Cannot verify the previous lifecycle release; preserving existing files") from exc
+        preserve_lifecycle_events(old_full, full)
+        summary["items"] = {key: lifecycle_summary(row) for key, row in full["relics"].items()}
+        validate_lifecycle_release(relics, full, summary)
     if not (_same_generated_content(old_full, full)
             and _same_generated_content(old_summary, summary)
             and old_full["generated"] == old_summary["generated"]):

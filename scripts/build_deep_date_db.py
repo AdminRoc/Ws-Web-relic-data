@@ -39,7 +39,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from relic_release import resolve_local_relic_key, verified_tau_rotation_status, write_lifecycle_outputs
+from relic_release import lifecycle_summary, resolve_local_relic_key, verified_tau_rotation_status, write_lifecycle_outputs
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT = os.path.dirname(SCRIPT_DIR)
@@ -431,18 +431,21 @@ def fetch_varzia_relics():
         mkt = item.get("marketInfo") or {}
         url_name = mkt.get("urlName") or _market_relic_url_name(item.get("name", ""))
         if url_name:
-            uname_map[uname] = url_name
+            uname_map.setdefault(uname, set()).add(url_name)
 
     # 3) 映射 vaultTrader 遗物（去除路径中 /StoreItems/ 前缀差异）
     results = []
     for vi in vault_items:
         uname = vi.get("uniqueName", "")
         normalized = uname.replace("/StoreItems/", "/")
-        url_name = uname_map.get(normalized)
-        if url_name:
-            results.append((url_name, uname.split("/")[-1]))
+        matches = uname_map.get(normalized, set())
+        if len(matches) == 1:
+            results.append((next(iter(matches)), uname.split("/")[-1]))
         else:
             print("  WARN: unmapped vaultTrader relic: %s" % uname.split("/")[-1])
+    if len(results) != len(vault_items) or len({slug for slug, _ in results}) != len(results):
+        print("  WARN: incomplete or ambiguous Varzia observation; use the last verified list")
+        return []
     return results
 
 
@@ -537,16 +540,28 @@ def main():
 
     print("5/6 Loading Varzia/Aya relics from world state API ...")
     varzia_relics = fetch_varzia_relics()  # [(urlName, internalName), ...]
+    varzia_state = "observed"
+    varzia_observed_at = now_iso()
     varzia_relic_map = {url: name for url, name in varzia_relics}
     if not varzia_relic_map:
         # Empty-guard: transient worldstate failure must never wipe production.
         # Order: live fetch (above) -> previous on-disk -> pinned manual list.
         varzia_relic_map = _load_previous_varzia()
         if varzia_relic_map:
+            varzia_state = "retained"
+            varzia_observed_at = None
+            try:
+                with open(os.path.join(DATA_DIR, "relic-deep-date-summary.json"), encoding="utf-8") as handle:
+                    last = json.load(handle).get("varziaObservation") or {}
+                varzia_observed_at = last.get("observedAt")
+            except (OSError, ValueError):
+                pass
             print("  WARN: varzia fetch empty, carried over %d previous entries" % len(varzia_relic_map))
         else:
             varzia_relic_map = _load_pinned_varzia()
             if varzia_relic_map:
+                varzia_state = "manual"
+                varzia_observed_at = None
                 print("  WARN: varzia fetch empty and no previous data, using pinned list (%d entries)" % len(varzia_relic_map))
             else:
                 raise SystemExit("ERROR: varzia fetch empty and no previous/pinned data; aborting without overwrite")
@@ -696,27 +711,15 @@ def main():
                  "安魂遗物已排除"),
         "relics": relics_db,
         "varziaRelics": list(varzia_relic_map.keys()),
+        "varziaObservation": {"state": varzia_state, "observedAt": varzia_observed_at},
     }
     # 页面摘要（KV 友好）：每个遗物一行短数据
-    summary_items = {}
-    for key, r in relics_db.items():
-        released = next((e["gameDate"] for e in r["events"] if e["type"] == "released"), None)
-        released_tz = next((e["gameDateTZ"] for e in r["events"] if e["type"] == "released"), None)
-        vaults = [e for e in r["events"] if e["type"] == "vaulted"]
-        last = r["events"][-1] if r["events"] else None
-        summary_items[key] = {
-            "name": r["name"],
-            "tier": r["tier"],
-            "status": r["status"],
-            "released": released,
-            "releasedTZ": released_tz,
-            "vaultedAt": vaults[-1]["gameDate"] if vaults else None,
-            "vaultedTZ": vaults[-1]["gameDateTZ"] if vaults else None,
-            "lastChange": last["gameDate"] if last else None,
-            "varzia": r["varzia"],
-            "varziaSet": r.get("varziaSet"),
-        }
-    summary = {"generated": full["generated"], "items": summary_items, "varziaRelics": list(varzia_relic_map.keys())}
+    summary = {
+        "generated": full["generated"],
+        "items": {key: lifecycle_summary(row) for key, row in relics_db.items()},
+        "varziaRelics": full["varziaRelics"],
+        "varziaObservation": full["varziaObservation"],
+    }
     cache = {"generated": full["generated"], "majors": sorted(majors),
              "versions": version_map}
     write_lifecycle_outputs(Path(DATA_DIR), local_relics, full, summary, cache)

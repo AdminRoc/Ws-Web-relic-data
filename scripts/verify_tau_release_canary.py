@@ -16,6 +16,7 @@ from urllib.error import URLError
 from urllib.parse import urlencode
 
 from publish_release_pointer import read
+from relic_release import validate_reward_names
 
 
 ITEM_BASELINE = "c0f13d49f44e0c4e8357336d7a307ccb20e1c94d"
@@ -33,7 +34,8 @@ SITES = {
     "item": ("Ws-Web-assets", "data/item/", "assets_revision", "item-release.json", "item-artifact",
              ("wm-items.json", "drops-index.json")),
     "relic": ("Ws-Web-relic-data", "data/", "commit_sha", "release-manifest.json", "release-artifact",
-              ("relics.json", "relic-deep-date.json", "relic-deep-date-summary.json", "reward-items.json")),
+              ("relics.json", "relic-deep-date.json", "relic-deep-date-summary.json", "reward-items.json",
+               "item-names-zh.json")),
 }
 
 
@@ -149,6 +151,7 @@ def verify_links(item, relic, launch_pair):
             and short["released"] == "2026-06-17", "Axi A22: lost the U43.0 release history")
     if launch_pair:
         require(old["vaulted"] is True and full["status"] == "vaulted", "Axi A22: incorrect Tau launch vault state")
+    validate_reward_names(rewards, relic.get("item-names-zh.json"), market)
 
 
 def verify_live(item_revision=None, relic_revision=None):

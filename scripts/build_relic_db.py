@@ -16,6 +16,8 @@ import re
 import sys
 import urllib.request
 from copy import deepcopy
+from datetime import datetime, timezone
+from hashlib import sha256
 
 from relic_release import (
     OFFICIAL_CHANCE_RARITY,
@@ -25,6 +27,7 @@ from relic_release import (
     TAU_HOTFIX_RETIREMENT_EVIDENCE,
     TAU_ROTATION_EVIDENCE,
     validate_relic_key_continuity,
+    validate_reward_names,
     verified_tau_rotation_status,
 )
 
@@ -36,14 +39,12 @@ RELIC_SOURCE_URLS = [
     "https://raw.githubusercontent.com/WFCD/warframe-items/master/data/json/Relics.json",
     "https://cdn.jsdelivr.net/gh/WFCD/warframe-items@master/data/json/Relics.json",
 ]
-NAMES_SOURCE_URLS = [
-    "https://raw.githubusercontent.com/AdminRoc/Ws-Web-assets/main/data/item/wm-items.json",
-    "https://cdn.jsdelivr.net/gh/AdminRoc/Ws-Web-assets@main/data/item/wm-items.json",
-]
-DROPS_SOURCE_URLS = [
-    "https://raw.githubusercontent.com/AdminRoc/Ws-Web-assets/main/data/item/drops-index.json",
-    "https://cdn.jsdelivr.net/gh/AdminRoc/Ws-Web-assets@main/data/item/drops-index.json",
-]
+ASSETS_REPOSITORY = "AdminRoc/Ws-Web-assets"
+ASSETS_MANIFEST = "data/item/item-release.json"
+ASSETS_INPUTS = (
+    ("wm-items", "data/item/wm-items.json", list, 1500),
+    ("drops-index", "data/item/drops-index.json", dict, 2000),
+)
 # Local fallback for development
 LOCAL_RELIC_PATH = os.path.join(
     os.path.dirname(REPO_ROOT), "How-To-Design-The-UI", "warframe-items", "data", "json", "Relics.json"
@@ -64,26 +65,32 @@ OFFICIAL_MARKETLESS_PRIME_REWARDS = {
 }
 
 
+def fetch_bytes(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "Ws-Web-relic/1.0"})
+    with urllib.request.urlopen(req, timeout=60) as response:
+        return response.read()
+
+
 def fetch_json(url=None):
     if url is None:
         # Try local file first
         if os.path.exists(LOCAL_RELIC_PATH):
-            print(f"  Using local file: {LOCAL_RELIC_PATH}")
-            with open(LOCAL_RELIC_PATH, "r", encoding="utf-8") as f:
-                return json.load(f)
+            with open(LOCAL_RELIC_PATH, "rb") as handle:
+                data = handle.read()
+            print(f"  WFCD local {LOCAL_RELIC_PATH} sha256={sha256(data).hexdigest()} observed={datetime.now(timezone.utc).isoformat()}")
+            return json.loads(data)
         # Try URLs
         for u in RELIC_SOURCE_URLS:
             try:
                 print(f"  Fetching: {u}")
-                req = urllib.request.Request(u, headers={"User-Agent": "Ws-Web-relic/1.0"})
-                with urllib.request.urlopen(req, timeout=60) as resp:
-                    return json.loads(resp.read().decode("utf-8"))
+                data = fetch_bytes(u)
+                parsed = json.loads(data)
+                print(f"  WFCD sha256={sha256(data).hexdigest()} observed={datetime.now(timezone.utc).isoformat()}")
+                return parsed
             except Exception as e:
                 print(f"  Failed: {e}")
         raise RuntimeError("Could not load Relics.json from any source")
-    req = urllib.request.Request(url, headers={"User-Agent": "Ws-Web-relic/1.0"})
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    return json.loads(fetch_bytes(url))
 
 
 def base_relic_name(name):
@@ -127,17 +134,47 @@ def preserve_marketless_requiem_records(relics, previous_relics, source_names):
         relics[key] = deepcopy(previous)
 
 
-def fetch_asset(urls, item_type, minimum):
-    """Require a complete shared artifact before replacing published relic data."""
+def fetch_asset(urls, descriptor, item_type, minimum):
+    """Read the exact bytes declared for one artifact of a fixed Assets commit."""
     for url in urls:
         try:
-            data = fetch_json(url)
-            if isinstance(data, dict) and isinstance(data.get("items"), item_type) and len(data["items"]) >= minimum:
-                return data["items"]
-            print(f"  Incomplete artifact: {url}")
-        except Exception as exc:
+            raw = fetch_bytes(url)
+            if len(raw) != descriptor["bytes"] or sha256(raw).hexdigest() != descriptor["sha256"]:
+                raise ValueError("length or SHA-256 differs from the fixed manifest")
+            data = json.loads(raw)
+            if not isinstance(data, dict) or not isinstance(data.get("items"), item_type) or len(data["items"]) < minimum:
+                raise ValueError("artifact envelope or coverage invalid")
+            return data["items"]
+        except (OSError, ValueError) as exc:
             print(f"  Failed: {url}: {exc}")
-    raise RuntimeError("Could not load complete shared item artifacts")
+    raise RuntimeError(f"Could not verify fixed Assets artifact {descriptor['path']}")
+
+
+def fetch_shared_assets():
+    revision = fetch_json(f"https://api.github.com/repos/{ASSETS_REPOSITORY}/commits/main")
+    commit = revision.get("sha") if isinstance(revision, dict) else None
+    if not isinstance(commit, str) or not re.fullmatch(r"[a-f0-9]{40}", commit):
+        raise RuntimeError("Could not resolve the authoritative Assets revision")
+
+    raw_base = f"https://raw.githubusercontent.com/{ASSETS_REPOSITORY}/{commit}"
+    cdn_base = f"https://cdn.jsdelivr.net/gh/{ASSETS_REPOSITORY}@{commit}"
+    manifest = fetch_json(f"{raw_base}/{ASSETS_MANIFEST}")
+    if not isinstance(manifest, dict) or type(manifest.get("schema_version")) is not int or (
+        manifest["schema_version"] != 1 or manifest.get("source_repository") != "Ws-Web" or
+        manifest.get("assets_release_path") != ASSETS_MANIFEST or not isinstance(manifest.get("artifacts"), dict) or
+        not isinstance(manifest.get("release_id"), str) or not re.fullmatch(r"[a-f0-9]{40}", manifest["release_id"])
+    ):
+        raise RuntimeError("Invalid fixed Assets manifest")
+
+    for name, path, _, _ in ASSETS_INPUTS:
+        entry = manifest["artifacts"].get(name)
+        if not isinstance(entry, dict) or entry.get("path") != path or type(entry.get("bytes")) is not int or (
+            entry["bytes"] <= 0 or not isinstance(entry.get("sha256"), str) or not re.fullmatch(r"[a-f0-9]{64}", entry["sha256"])
+        ):
+            raise RuntimeError(f"Invalid fixed Assets descriptor for {name}")
+    print(f"  Assets git={commit} release_id={manifest['release_id']}")
+    return tuple(fetch_asset((f"{raw_base}/{path}", f"{cdn_base}/{path}"), manifest["artifacts"][name], kind, minimum)
+                 for name, path, kind, minimum in ASSETS_INPUTS)
 
 
 def merge_official_relics(relics, drops, market_items):
@@ -479,8 +516,7 @@ def build():
     preserve_marketless_requiem_records(relics, previous_relics, marketless_requiem_names)
 
     print("Loading shared market names and official drop-table index...")
-    market_items = fetch_asset(NAMES_SOURCE_URLS, list, 1500)
-    drops = fetch_asset(DROPS_SOURCE_URLS, dict, 2000)
+    market_items, drops = fetch_shared_assets()
     official_keys = merge_official_relics(relics, drops, market_items)
     apply_reviewed_tau_rotation_status(relics, previous_relics, drops, official_keys)
     apply_reviewed_tau_hotfix_retirement(relics, previous_relics, official_keys)
@@ -533,28 +569,12 @@ def build_names_zh(reward_set, market_items):
 
     Writes data/item-names-zh.json: { urlName: { id, zh, en } }
     """
-    names = {}
-    all_map = {}
-    reward_slugs = {reward["urlName"] for reward in reward_set.values() if reward.get("urlName")}
-    seen_ids = set()
-    for it in market_items:
-        slug = it.get("slug")
-        if slug in reward_slugs:
-            market_id = it.get("id") or ""
-            if not re.fullmatch(r"[a-f0-9]{24}", market_id) or market_id in seen_ids or slug in all_map:
-                raise ValueError(f"Invalid or ambiguous market identity for reward {slug}")
-            seen_ids.add(market_id)
-            all_map[slug] = {
-                "id": market_id,
-                "zh": it.get("zh") or "",
-                "en": it.get("en") or "",
-            }
-    if reward_slugs.difference(all_map):
-        raise ValueError(f"Missing market identities: {sorted(reward_slugs.difference(all_map))}")
-    for r in reward_set.values():
-        u = r.get("urlName")
-        if u and u in all_map:
-            names[u] = all_map[u]
+    reward_slugs = {reward["urlName"] for reward in reward_set.values()}
+    names = {
+        item["slug"]: {"id": item.get("id"), "zh": item.get("zh") or "", "en": item.get("en") or ""}
+        for item in market_items if item.get("slug") in reward_slugs
+    }
+    validate_reward_names(reward_set.values(), names, market_items)
     print(f"  Matched {len(names)}/{len(reward_set)} names")
 
     out = os.path.join(DATA_DIR, "item-names-zh.json")
