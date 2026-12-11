@@ -9,6 +9,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from build_relic_db import (  # noqa: E402
+    apply_reviewed_tau_hotfix_retirement,
     apply_reviewed_tau_rotation_status,
     build_names_zh,
     is_regular_official_acquisition,
@@ -253,6 +254,38 @@ class ReviewedTauRotationTests(unittest.TestCase):
                     self.assertFalse(is_regular_official_acquisition(
                         {"section": section, "source": source, "rotation": rotation, "chance": chance}
                     ))
+
+
+class TauHotfixRetirementTests(unittest.TestCase):
+    key = "meso_v20_relic"
+
+    def fixture(self):
+        grades = {"Intact": 25.33, "Exceptional": 23.33, "Flawless": 20, "Radiant": 16.67}
+        legacy = {"name": "Vadarya Prime Blueprint", "urlName": "vadarya_prime_blueprint",
+                  "rarity": "Common", "chances": grades}
+        return {"name": "Meso V20", "tier": "Meso", "vaulted": False,
+                "rewards": [legacy, *({"name": f"other reward {n}"} for n in range(5))]}
+
+    def test_preserves_v20_opening_table_during_and_after_acquisition_removal(self):
+        old = self.fixture()
+        for working, official in (({self.key: old}, {self.key}), ({}, set())):
+            with self.subTest(official=official):
+                replacement = {"name": "Meso V21", "tier": "Meso", "vaulted": False, "rewards": []}
+                working["meso_v21_relic"] = replacement
+                apply_reviewed_tau_hotfix_retirement(working, {self.key: old}, official)
+                self.assertEqual(verified_tau_rotation_status(self.key, working[self.key]), "vaulted")
+                self.assertEqual(working[self.key]["rewards"], old["rewards"])
+                self.assertFalse(old["vaulted"])
+                self.assertIs(working["meso_v21_relic"], replacement)
+
+    def test_missing_or_mismatched_history_does_not_create_rewards(self):
+        working = {}
+        apply_reviewed_tau_hotfix_retirement(working, {}, set())
+        self.assertEqual(working, {})
+        wrong = self.fixture()
+        wrong["rewards"][0]["rarity"] = "Rare"
+        with self.assertRaisesRegex(RuntimeError, "V20.*opening"):
+            apply_reviewed_tau_hotfix_retirement(working, {self.key: wrong}, set())
 
 
 if __name__ == "__main__":

@@ -60315,7 +60315,7 @@
   "meso_v20_relic": {
     "name": "Meso V20",
     "tier": "Meso",
-    "vaulted": false,
+    "vaulted": true,
     "rewards": [
       {
         "name": "Kompressa Prime Receiver",
@@ -60383,7 +60383,8 @@
           "Intact": 2.0
         }
       }
-    ]
+    ],
+    "dropRotationEvidence": "de-pc-tau-hotfix-45-0-2"
   },
   "neo_a17_relic": {
     "name": "Neo A17",
@@ -60654,8 +60655,8 @@
         }
       },
       {
-        "name": "Carrier Prime",
-        "urlName": "",
+        "name": "Vectis Prime Barrel",
+        "urlName": "vectis_prime_barrel",
         "rarity": "Common",
         "chances": {
           "Intact": 25.33,
@@ -60665,8 +60666,8 @@
         }
       },
       {
-        "name": "Vectis Prime Barrel",
-        "urlName": "vectis_prime_barrel",
+        "name": "Carrier Prime Blueprint",
+        "urlName": "carrier_prime_blueprint",
         "rarity": "Common",
         "chances": {
           "Intact": 25.33,
@@ -60997,6 +60998,17 @@
         }
       },
       {
+        "name": "Wyrm Prime Blueprint",
+        "urlName": "wyrm_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
         "name": "Volt Prime Neuroptics Blueprint",
         "urlName": "volt_prime_neuroptics_blueprint",
         "rarity": "Rare",
@@ -61021,17 +61033,6 @@
       {
         "name": "Dakra Prime Handle",
         "urlName": "dakra_prime_handle",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Wyrm Prime",
-        "urlName": "",
         "rarity": "Common",
         "chances": {
           "Intact": 25.33,

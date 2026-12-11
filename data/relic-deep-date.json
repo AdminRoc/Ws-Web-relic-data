@@ -2251,15 +2251,15 @@
      "zh": null
     },
     {
-     "name": "Carrier Prime",
-     "rarity": "Common",
-     "urlName": "",
-     "zh": null
-    },
-    {
      "name": "Vectis Prime Barrel",
      "rarity": "Common",
      "urlName": "vectis_prime_barrel",
+     "zh": null
+    },
+    {
+     "name": "Carrier Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "carrier_prime_blueprint",
      "zh": null
     }
    ],
@@ -38398,6 +38398,12 @@
      "zh": null
     },
     {
+     "name": "Wyrm Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "wyrm_prime_blueprint",
+     "zh": null
+    },
+    {
      "name": "Volt Prime Neuroptics Blueprint",
      "rarity": "Rare",
      "urlName": "volt_prime_neuroptics_blueprint",
@@ -38414,12 +38420,6 @@
      "rarity": "Common",
      "urlName": "dakra_prime_handle",
      "zh": null
-    },
-    {
-     "name": "Wyrm Prime",
-     "rarity": "Common",
-     "urlName": "",
-     "zh": null
     }
    ],
    "varzia": false,
@@ -38429,7 +38429,7 @@
    "name": "Meso V20",
    "tier": "Meso",
    "isBaro": false,
-   "status": "active",
+   "status": "vaulted",
    "events": [
     {
      "type": "released",

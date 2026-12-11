@@ -49,7 +49,16 @@ REVIEWED_TAU_ROTATION_RELICS = {
 }
 
 
+# https://forums.warframe.com/topic/1535935-tau-hotfix-4502/
+TAU_HOTFIX_RETIRED_RELIC = ("meso_v20_relic", "Meso V20")
+TAU_HOTFIX_RETIREMENT_EVIDENCE = "de-pc-tau-hotfix-45-0-2"
+
+
 def verified_tau_rotation_status(key: str, relic: dict) -> str | None:
+    if ((key, relic.get("name")) == TAU_HOTFIX_RETIRED_RELIC
+            and relic.get("dropRotationEvidence") == TAU_HOTFIX_RETIREMENT_EVIDENCE
+            and relic.get("vaulted") is True):
+        return "vaulted"
     if (key in REVIEWED_TAU_ROTATION_RELICS
             and relic.get("name") == REVIEWED_TAU_ROTATION_RELICS[key]
             and relic.get("dropRotationEvidence") == TAU_ROTATION_EVIDENCE
@@ -381,7 +390,8 @@ def migrate_approved_lifecycle_keys(
 
 def _sync_reviewed_tau_rotation_status(relics: dict, full_rows: dict, summary_rows: dict) -> bool:
     changed = False
-    for key in REVIEWED_TAU_ROTATION_RELICS.keys() & full_rows.keys() & summary_rows.keys():
+    reviewed = REVIEWED_TAU_ROTATION_RELICS.keys() | {TAU_HOTFIX_RETIRED_RELIC[0]}
+    for key in reviewed & full_rows.keys() & summary_rows.keys():
         status = verified_tau_rotation_status(key, relics.get(key, {}))
         row, summary = full_rows[key], summary_rows[key]
         if status is None or row.get("status") == "baro":

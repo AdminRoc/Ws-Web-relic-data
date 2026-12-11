@@ -19,6 +19,8 @@ from copy import deepcopy
 
 from relic_release import (
     REVIEWED_TAU_ROTATION_RELICS,
+    TAU_HOTFIX_RETIRED_RELIC,
+    TAU_HOTFIX_RETIREMENT_EVIDENCE,
     TAU_ROTATION_EVIDENCE,
     validate_relic_key_continuity,
     verified_tau_rotation_status,
@@ -317,6 +319,28 @@ def apply_reviewed_tau_rotation_status(relics, previous_relics, drops, official_
             relic["dropRotationEvidence"] = TAU_ROTATION_EVIDENCE
 
 
+def apply_reviewed_tau_hotfix_retirement(relics, previous_relics, official_keys):
+    key, name = TAU_HOTFIX_RETIRED_RELIC
+    # The hotfix removed acquisition but explicitly preserved existing V20s.
+    # Keep the validated launch-era reward table if the current feed omits it.
+    retained = previous_relics.get(key)
+    if key not in relics and retained is None:
+        return
+    if retained is None and key in official_keys:
+        retained = relics[key]
+    rewards = retained.get("rewards", []) if retained else []
+    vadarya = [row for row in rewards if row.get("name") == "Vadarya Prime Blueprint"]
+    if (retained is None or retained.get("name") != name or retained.get("tier") != "Meso"
+            or len(rewards) != 6 or len(vadarya) != 1
+            or vadarya[0].get("urlName") != "vadarya_prime_blueprint"
+            or vadarya[0].get("rarity") != "Common"
+            or vadarya[0].get("chances") != {
+                "Intact": 25.33, "Exceptional": 23.33, "Flawless": 20.0, "Radiant": 16.67,
+            }):
+        raise RuntimeError("Cannot verify the original Meso V20 opening rewards")
+    relics[key] = {**deepcopy(retained), "vaulted": True, "dropRotationEvidence": TAU_HOTFIX_RETIREMENT_EVIDENCE}
+
+
 def build():
     os.makedirs(DATA_DIR, exist_ok=True)
 
@@ -390,6 +414,7 @@ def build():
     drops = fetch_asset(DROPS_SOURCE_URLS, dict, 2000)
     official_keys = merge_official_relics(relics, drops, market_items)
     apply_reviewed_tau_rotation_status(relics, previous_relics, drops, official_keys)
+    apply_reviewed_tau_hotfix_retirement(relics, previous_relics, official_keys)
     reward_set = {}
     rarity_rank = {"Common": 0, "Uncommon": 1, "Rare": 2}
     for relic in relics.values():
