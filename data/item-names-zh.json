@@ -1,68 +1,578 @@
 {
-  "akstiletto_prime_barrel": {
-    "id": "573b804a0ec44a47787a6916",
-    "zh": "史提托双枪 Prime 枪管",
-    "en": "Akstiletto Prime Barrel"
+  "zephyr_prime_chassis_blueprint": {
+    "id": "5ab1570db2b6a8044d5137c3",
+    "zh": "Zephyr Prime 机体 蓝图",
+    "en": "Zephyr Prime Chassis Blueprint"
   },
-  "trinity_prime_systems_blueprint": {
-    "id": "561536a1b66f836f854b966a",
-    "zh": "Trinity Prime 系统 蓝图",
-    "en": "Trinity Prime Systems Blueprint"
+  "redeemer_prime_blade": {
+    "id": "5c196fad96037800ddadac14",
+    "zh": "救赎者 Prime 刀刃",
+    "en": "Redeemer Prime Blade"
   },
-  "fragor_prime_head": {
-    "id": "573b80280ec44a47787a6913",
-    "zh": "重击巨锤 Prime 锤头",
-    "en": "Fragor Prime Head"
+  "akjagara_prime_receiver": {
+    "id": "5c196fb096037800ddadac18",
+    "zh": "觉醒双枪 Prime 枪机",
+    "en": "Akjagara Prime Receiver"
   },
-  "dual_kamas_prime_handle": {
-    "id": "561536e4b66f836f8e15eb18",
-    "zh": "双短柄战镰 Prime 握柄",
-    "en": "Dual Kamas Prime Handle"
+  "zhuge_prime_grip": {
+    "id": "5d21ce43f4604c012d1e0c0e",
+    "zh": "诸葛连弩 Prime 弓身",
+    "en": "Zhuge Prime Grip"
   },
-  "braton_prime_stock": {
-    "id": "54a73e65e779893a797fff35",
-    "zh": "布莱顿 Prime 枪托",
-    "en": "Braton Prime Stock"
+  "wyrm_prime_blueprint": {
+    "id": "54ca431ce779891a1adb4901",
+    "zh": "蛟龙 Prime 蓝图",
+    "en": "Wyrm Prime Blueprint"
   },
-  "nikana_prime_blueprint": {
-    "id": "56c3bbee5d2f0202da32e940",
-    "zh": "侍刃 Prime 蓝图",
-    "en": "Nikana Prime Blueprint"
+  "orthos_prime_blade": {
+    "id": "54a73e65e779893a797fff50",
+    "zh": "欧特鲁斯 Prime 刀刃",
+    "en": "Orthos Prime Blade"
   },
-  "aksomati_prime_link": {
-    "id": "5df955131456970150510f24",
-    "zh": "轻灵月神双枪 Prime 连接器",
-    "en": "Aksomati Prime Link"
+  "loki_prime_systems_blueprint": {
+    "id": "54a73e65e779893a797fff74",
+    "zh": "Loki Prime 系统 蓝图",
+    "en": "Loki Prime Systems Blueprint"
+  },
+  "odonata_prime_harness_blueprint": {
+    "id": "5527a279e77989205639861f",
+    "zh": "陨蜓 Prime 外甲 蓝图",
+    "en": "Odonata Prime Harness Blueprint"
+  },
+  "odonata_prime_systems_blueprint": {
+    "id": "5527a288e77989205f31e525",
+    "zh": "陨蜓 Prime 系统 蓝图",
+    "en": "Odonata Prime Systems Blueprint"
+  },
+  "hikou_prime_pouch": {
+    "id": "54a73e65e779893a797fff47",
+    "zh": "飞扬 Prime 镖袋",
+    "en": "Hikou Prime Pouch"
+  },
+  "reaper_prime_blueprint": {
+    "id": "54a73e65e779893a797fff59",
+    "zh": "收割者 Prime 蓝图",
+    "en": "Reaper Prime Blueprint"
+  },
+  "rhino_prime_neuroptics_blueprint": {
+    "id": "54a73e65e779893a797fff6f",
+    "zh": "Rhino Prime 头部神经光元 蓝图",
+    "en": "Rhino Prime Neuroptics Blueprint"
+  },
+  "ballistica_prime_string": {
+    "id": "59a5cd4d5cd9938cfede7045",
+    "zh": "布里斯提卡 Prime 弓弦",
+    "en": "Ballistica Prime String"
+  },
+  "oberon_prime_neuroptics_blueprint": {
+    "id": "592dd262011e88f094afec7e",
+    "zh": "Oberon Prime 头部神经光元 蓝图",
+    "en": "Oberon Prime Neuroptics Blueprint"
+  },
+  "volt_prime_neuroptics_blueprint": {
+    "id": "55158cd0e7798915e9d64c1e",
+    "zh": "Volt Prime 头部神经光元 蓝图",
+    "en": "Volt Prime Neuroptics Blueprint"
+  },
+  "ballistica_prime_lower_limb": {
+    "id": "59a5cd4d5cd9938cfede7044",
+    "zh": "布里斯提卡 Prime 下弓臂",
+    "en": "Ballistica Prime Lower Limb"
+  },
+  "volt_prime_chassis_blueprint": {
+    "id": "55158cd9e7798915ee6bd13f",
+    "zh": "Volt Prime 机体 蓝图",
+    "en": "Volt Prime Chassis Blueprint"
+  },
+  "zhuge_prime_blueprint": {
+    "id": "5d21ce47f4604c012d1e0c15",
+    "zh": "诸葛连弩 Prime 蓝图",
+    "en": "Zhuge Prime Blueprint"
+  },
+  "ninkondi_prime_chain": {
+    "id": "5d21ce48f4604c012d1e0c16",
+    "zh": "降灵追猎者 Prime 链条",
+    "en": "Ninkondi Prime Chain"
+  },
+  "zhuge_prime_receiver": {
+    "id": "5d21ce48f4604c012d1e0c17",
+    "zh": "诸葛连弩 Prime 枪机",
+    "en": "Zhuge Prime Receiver"
+  },
+  "wukong_prime_neuroptics_blueprint": {
+    "id": "5d21ce4af4604c012d1e0c1a",
+    "zh": "Wukong Prime 头部神经光元 蓝图",
+    "en": "Wukong Prime Neuroptics Blueprint"
+  },
+  "ember_prime_neuroptics_blueprint": {
+    "id": "54a73e65e779893a797fff6d",
+    "zh": "Ember Prime 头部神经光元 蓝图",
+    "en": "Ember Prime Neuroptics Blueprint"
+  },
+  "nyx_prime_blueprint": {
+    "id": "54a73e65e779893a797fff72",
+    "zh": "Nyx Prime 蓝图",
+    "en": "Nyx Prime Blueprint"
+  },
+  "nyx_prime_systems_blueprint": {
+    "id": "54a73e65e779893a797fff76",
+    "zh": "Nyx Prime 系统 蓝图",
+    "en": "Nyx Prime Systems Blueprint"
+  },
+  "nyx_prime_neuroptics_blueprint": {
+    "id": "54a73e65e779893a797fff71",
+    "zh": "Nyx Prime 头部神经光元 蓝图",
+    "en": "Nyx Prime Neuroptics Blueprint"
+  },
+  "rhino_prime_blueprint": {
+    "id": "54a73e65e779893a797fff77",
+    "zh": "Rhino Prime 蓝图",
+    "en": "Rhino Prime Blueprint"
+  },
+  "tigris_prime_receiver": {
+    "id": "57bc9c84e506eb45ea251458",
+    "zh": "猛虎 Prime 枪机",
+    "en": "Tigris Prime Receiver"
+  },
+  "helios_prime_carapace": {
+    "id": "58b57068eb26db5c31192116",
+    "zh": "赫利俄斯 Prime 外壳",
+    "en": "Helios Prime Carapace"
+  },
+  "wyrm_prime_systems": {
+    "id": "54ca4337e779891a2e3fbc83",
+    "zh": "蛟龙 Prime 系统",
+    "en": "Wyrm Prime Systems"
+  },
+  "trinity_prime_neuroptics_blueprint": {
+    "id": "56153692b66f836f7d649936",
+    "zh": "Trinity Prime 头部神经光元 蓝图",
+    "en": "Trinity Prime Neuroptics Blueprint"
+  },
+  "fang_prime_handle": {
+    "id": "54a73e65e779893a797fff42",
+    "zh": "狼牙 Prime 握柄",
+    "en": "Fang Prime Handle"
+  },
+  "nyx_prime_chassis_blueprint": {
+    "id": "54a73e65e779893a797fff73",
+    "zh": "Nyx Prime 机体 蓝图",
+    "en": "Nyx Prime Chassis Blueprint"
+  },
+  "loki_prime_chassis_blueprint": {
+    "id": "54a73e65e779893a797fff75",
+    "zh": "Loki Prime 机体 蓝图",
+    "en": "Loki Prime Chassis Blueprint"
+  },
+  "mag_prime_chassis_blueprint": {
+    "id": "54a73e65e779893a797fff83",
+    "zh": "Mag Prime 机体 蓝图",
+    "en": "Mag Prime Chassis Blueprint"
+  },
+  "nami_skyla_prime_handle": {
+    "id": "59a5cd4d5cd9938cfede7042",
+    "zh": "海波斯库拉对剑 Prime 握柄",
+    "en": "Nami Skyla Prime Handle"
+  },
+  "pyrana_prime_blueprint": {
+    "id": "5b2985e1eb069f04ea65b0ea",
+    "zh": "食人鱼 Prime 蓝图",
+    "en": "Pyrana Prime Blueprint"
+  },
+  "pyrana_prime_receiver": {
+    "id": "5b2985e1eb069f04ea65b0ee",
+    "zh": "食人鱼 Prime 枪机",
+    "en": "Pyrana Prime Receiver"
+  },
+  "pyrana_prime_barrel": {
+    "id": "5b2985e1eb069f04ea65b0f3",
+    "zh": "食人鱼 Prime 枪管",
+    "en": "Pyrana Prime Barrel"
+  },
+  "loki_prime_neuroptics_blueprint": {
+    "id": "54a73e65e779893a797fff70",
+    "zh": "Loki Prime 头部神经光元 蓝图",
+    "en": "Loki Prime Neuroptics Blueprint"
+  },
+  "ankyros_prime_blade": {
+    "id": "54a73e65e779893a797fff24",
+    "zh": "甲龙双拳 Prime 刀刃",
+    "en": "Ankyros Prime Blade"
+  },
+  "ankyros_prime_gauntlet": {
+    "id": "54a73e65e779893a797fff26",
+    "zh": "甲龙双拳 Prime 拳套",
+    "en": "Ankyros Prime Gauntlet"
+  },
+  "bo_prime_blueprint": {
+    "id": "54a73e65e779893a797fff27",
+    "zh": "玻之武杖 Prime 蓝图",
+    "en": "Bo Prime Blueprint"
+  },
+  "silva_and_aegis_prime_guard": {
+    "id": "592dd262011e88f094afec88",
+    "zh": "席瓦 & 神盾 Prime 护手",
+    "en": "Silva & Aegis Prime Guard"
+  },
+  "tigris_prime_stock": {
+    "id": "57bc9c84e506eb45ea251456",
+    "zh": "猛虎 Prime 枪托",
+    "en": "Tigris Prime Stock"
+  },
+  "ash_prime_neuroptics_blueprint": {
+    "id": "559daab7e779897b3d86cb8f",
+    "zh": "Ash Prime 头部神经光元 蓝图",
+    "en": "Ash Prime Neuroptics Blueprint"
+  },
+  "vectis_prime_stock": {
+    "id": "559daaf7e779897b5f3f5480",
+    "zh": "守望者 Prime 枪托",
+    "en": "Vectis Prime Stock"
+  },
+  "bo_prime_handle": {
+    "id": "54a73e65e779893a797fff28",
+    "zh": "玻之武杖 Prime 握柄",
+    "en": "Bo Prime Handle"
+  },
+  "carrier_prime_blueprint": {
+    "id": "559daac1e779897b4253a85e",
+    "zh": "搬运者 Prime 蓝图",
+    "en": "Carrier Prime Blueprint"
+  },
+  "vectis_prime_barrel": {
+    "id": "559daae0e779897b5273b716",
+    "zh": "守望者 Prime 枪管",
+    "en": "Vectis Prime Barrel"
+  },
+  "soma_prime_blueprint": {
+    "id": "54a73e65e779893a797fff62",
+    "zh": "月神 Prime 蓝图",
+    "en": "Soma Prime Blueprint"
+  },
+  "vasto_prime_barrel": {
+    "id": "54a73e65e779893a797fff65",
+    "zh": "瓦斯托 Prime 枪管",
+    "en": "Vasto Prime Barrel"
+  },
+  "vasto_prime_blueprint": {
+    "id": "54a73e65e779893a797fff66",
+    "zh": "瓦斯托 Prime 蓝图",
+    "en": "Vasto Prime Blueprint"
+  },
+  "tipedo_prime_handle": {
+    "id": "5ca2866ffc2db2035eae059a",
+    "zh": "提佩多 Prime 握柄",
+    "en": "Tipedo Prime Handle"
+  },
+  "equinox_prime_blueprint": {
+    "id": "5ca28670fc2db2035eae05a6",
+    "zh": "Equinox Prime 蓝图",
+    "en": "Equinox Prime Blueprint"
+  },
+  "bronco_prime_barrel": {
+    "id": "54a73e65e779893a797fff36",
+    "zh": "野马 Prime 枪管",
+    "en": "Bronco Prime Barrel"
+  },
+  "nova_prime_systems_blueprint": {
+    "id": "54a73e65e779893a797fff6a",
+    "zh": "Nova Prime 系统 蓝图",
+    "en": "Nova Prime Systems Blueprint"
+  },
+  "frost_prime_blueprint": {
+    "id": "54a73e65e779893a797fff80",
+    "zh": "Frost Prime 蓝图",
+    "en": "Frost Prime Blueprint"
+  },
+  "bronco_prime_blueprint": {
+    "id": "54a73e65e779893a797fff37",
+    "zh": "野马 Prime 蓝图",
+    "en": "Bronco Prime Blueprint"
+  },
+  "burston_prime_receiver": {
+    "id": "54a73e65e779893a797fff3b",
+    "zh": "伯斯顿 Prime 枪机",
+    "en": "Burston Prime Receiver"
+  },
+  "fang_prime_blade": {
+    "id": "54a73e65e779893a797fff40",
+    "zh": "狼牙 Prime 刀刃",
+    "en": "Fang Prime Blade"
+  },
+  "vauban_prime_neuroptics_blueprint": {
+    "id": "573b7fc80ec44a47787a690f",
+    "zh": "Vauban Prime 头部神经光元 蓝图",
+    "en": "Vauban Prime Neuroptics Blueprint"
+  },
+  "hikou_prime_stars": {
+    "id": "54a73e65e779893a797fff48",
+    "zh": "飞扬 Prime 星镖",
+    "en": "Hikou Prime Stars"
+  },
+  "nova_prime_neuroptics_blueprint": {
+    "id": "54a73e65e779893a797fff68",
+    "zh": "Nova Prime 头部神经光元 蓝图",
+    "en": "Nova Prime Neuroptics Blueprint"
+  },
+  "nova_prime_chassis_blueprint": {
+    "id": "54a73e65e779893a797fff69",
+    "zh": "Nova Prime 机体 蓝图",
+    "en": "Nova Prime Chassis Blueprint"
+  },
+  "nova_prime_blueprint": {
+    "id": "54a73e65e779893a797fff6b",
+    "zh": "Nova Prime 蓝图",
+    "en": "Nova Prime Blueprint"
+  },
+  "frost_prime_neuroptics_blueprint": {
+    "id": "54a73e65e779893a797fff6c",
+    "zh": "Frost Prime 头部神经光元 蓝图",
+    "en": "Frost Prime Neuroptics Blueprint"
+  },
+  "trinity_prime_blueprint": {
+    "id": "56153689b66f836f7a3c0baf",
+    "zh": "Trinity Prime 蓝图",
+    "en": "Trinity Prime Blueprint"
+  },
+  "sybaris_prime_barrel": {
+    "id": "592dd262011e88f094afec85",
+    "zh": "席芭莉丝 Prime 枪管",
+    "en": "Sybaris Prime Barrel"
+  },
+  "banshee_prime_chassis_blueprint": {
+    "id": "58b57068eb26db5c3119210c",
+    "zh": "Banshee Prime 机体 蓝图",
+    "en": "Banshee Prime Chassis Blueprint"
   },
   "wukong_prime_chassis_blueprint": {
     "id": "5d21ce45f4604c012d1e0c0f",
     "zh": "Wukong Prime 机体 蓝图",
     "en": "Wukong Prime Chassis Blueprint"
   },
-  "paris_prime_grip": {
-    "id": "54a73e65e779893a797fff53",
-    "zh": "帕里斯 Prime 弓身",
-    "en": "Paris Prime Grip"
+  "hydroid_prime_neuroptics_blueprint": {
+    "id": "59a48b625cd9938cfede7039",
+    "zh": "Hydroid Prime 头部神经光元 蓝图",
+    "en": "Hydroid Prime Neuroptics Blueprint"
   },
-  "akbronco_prime_blueprint": {
-    "id": "54a73e65e779893a797fff22",
-    "zh": "野马双枪 Prime 蓝图",
-    "en": "Akbronco Prime Blueprint"
+  "destreza_prime_handle": {
+    "id": "5b2985e3eb069f04ea65b0fd",
+    "zh": "技巧之剑 Prime 握柄",
+    "en": "Destreza Prime Handle"
   },
-  "stradavar_prime_receiver": {
-    "id": "5ca28670fc2db2035eae05a3",
-    "zh": "斯特拉迪瓦 Prime 枪机",
-    "en": "Stradavar Prime Receiver"
+  "boltor_prime_receiver": {
+    "id": "54a73e65e779893a797fff30",
+    "zh": "螺钉步枪 Prime 枪机",
+    "en": "Boltor Prime Receiver"
   },
-  "atlas_prime_neuroptics_blueprint": {
-    "id": "5d9385b27ea27b0a28fd75bb",
-    "zh": "Atlas Prime 头部神经光元 蓝图",
-    "en": "Atlas Prime Neuroptics Blueprint"
+  "boltor_prime_stock": {
+    "id": "54a73e65e779893a797fff31",
+    "zh": "螺钉步枪 Prime 枪托",
+    "en": "Boltor Prime Stock"
   },
-  "pangolin_prime_blade": {
-    "id": "5e839494267539077b0dd6ba",
-    "zh": "鲮鲤剑 Prime 刀刃",
-    "en": "Pangolin Prime Blade"
+  "tigris_prime_barrel": {
+    "id": "57bc9c84e506eb45ea251457",
+    "zh": "猛虎 Prime 枪管",
+    "en": "Tigris Prime Barrel"
+  },
+  "soma_prime_receiver": {
+    "id": "54a73e65e779893a797fff63",
+    "zh": "月神 Prime 枪机",
+    "en": "Soma Prime Receiver"
+  },
+  "soma_prime_stock": {
+    "id": "54a73e65e779893a797fff64",
+    "zh": "月神 Prime 枪托",
+    "en": "Soma Prime Stock"
+  },
+  "silva_and_aegis_prime_hilt": {
+    "id": "592dd262011e88f094afec89",
+    "zh": "席瓦 & 神盾 Prime 握柄",
+    "en": "Silva & Aegis Prime Hilt"
+  },
+  "hydroid_prime_chassis_blueprint": {
+    "id": "59a48b625cd9938cfede703a",
+    "zh": "Hydroid Prime 机体 蓝图",
+    "en": "Hydroid Prime Chassis Blueprint"
+  },
+  "aklex_prime_blueprint": {
+    "id": "588bc3bcc353473a172364f2",
+    "zh": "雷克斯双枪 Prime 蓝图",
+    "en": "Aklex Prime Blueprint"
+  },
+  "ballistica_prime_blueprint": {
+    "id": "59a5c2565cd9938cfede703d",
+    "zh": "布里斯提卡 Prime 蓝图",
+    "en": "Ballistica Prime Blueprint"
+  },
+  "ninkondi_prime_blueprint": {
+    "id": "5d21ce42f4604c012d1e0c0c",
+    "zh": "降灵追猎者 Prime 蓝图",
+    "en": "Ninkondi Prime Blueprint"
+  },
+  "zhuge_prime_barrel": {
+    "id": "5d21ce43f4604c012d1e0c0d",
+    "zh": "诸葛连弩 Prime 枪管",
+    "en": "Zhuge Prime Barrel"
+  },
+  "ninkondi_prime_handle": {
+    "id": "5d21ce45f4604c012d1e0c10",
+    "zh": "降灵追猎者 Prime 握柄",
+    "en": "Ninkondi Prime Handle"
+  },
+  "scindo_prime_handle": {
+    "id": "54a73e65e779893a797fff5d",
+    "zh": "分裂斩斧 Prime 握柄",
+    "en": "Scindo Prime Handle"
+  },
+  "rubico_prime_barrel": {
+    "id": "5baa8bbf4567de01ac283493",
+    "zh": "绝路 Prime 枪管",
+    "en": "Rubico Prime Barrel"
+  },
+  "loki_prime_blueprint": {
+    "id": "54a73e65e779893a797fff7c",
+    "zh": "Loki Prime 蓝图",
+    "en": "Loki Prime Blueprint"
+  },
+  "dual_kamas_prime_blueprint": {
+    "id": "561536d5b66f836f889b79bb",
+    "zh": "双短柄战镰 Prime 蓝图",
+    "en": "Dual Kamas Prime Blueprint"
+  },
+  "latron_prime_barrel": {
+    "id": "54a73e65e779893a797fff49",
+    "zh": "拉特昂 Prime 枪管",
+    "en": "Latron Prime Barrel"
+  },
+  "nekros_prime_neuroptics_blueprint": {
+    "id": "57bc9a40e506eb45ea251453",
+    "zh": "Nekros Prime 头部神经光元 蓝图",
+    "en": "Nekros Prime Neuroptics Blueprint"
+  },
+  "boar_prime_blueprint": {
+    "id": "54a73e65e779893a797fff2b",
+    "zh": "野猪 Prime 蓝图",
+    "en": "Boar Prime Blueprint"
+  },
+  "tiberon_prime_blueprint": {
+    "id": "5ab167b7b2b6a80475780fab",
+    "zh": "狂鲨 Prime 蓝图",
+    "en": "Tiberon Prime Blueprint"
+  },
+  "saryn_prime_blueprint": {
+    "id": "56c3bbd55d2f0202da32e93b",
+    "zh": "Saryn Prime 蓝图",
+    "en": "Saryn Prime Blueprint"
+  },
+  "ballistica_prime_receiver": {
+    "id": "59a5cd4d5cd9938cfede7046",
+    "zh": "布里斯提卡 Prime 枪机",
+    "en": "Ballistica Prime Receiver"
+  },
+  "kogake_prime_gauntlet": {
+    "id": "5a311f85c2c9e90dfff475f6",
+    "zh": "科加基 Prime 拳套",
+    "en": "Kogake Prime Gauntlet"
+  },
+  "zephyr_prime_blueprint": {
+    "id": "5ab1570db2b6a8044d5137c2",
+    "zh": "Zephyr Prime 蓝图",
+    "en": "Zephyr Prime Blueprint"
+  },
+  "valkyr_prime_neuroptics_blueprint": {
+    "id": "58358a062c2ada0047b386f7",
+    "zh": "Valkyr Prime 头部神经光元 蓝图",
+    "en": "Valkyr Prime Neuroptics Blueprint"
+  },
+  "venka_prime_blueprint": {
+    "id": "58358e192c2ada00655a4ef4",
+    "zh": "凯旋之爪 Prime 蓝图",
+    "en": "Venka Prime Blueprint"
+  },
+  "euphona_prime_blueprint": {
+    "id": "58b57068eb26db5c31192112",
+    "zh": "悦音 Prime 蓝图",
+    "en": "Euphona Prime Blueprint"
+  },
+  "dual_kamas_prime_handle": {
+    "id": "561536e4b66f836f8e15eb18",
+    "zh": "双短柄战镰 Prime 握柄",
+    "en": "Dual Kamas Prime Handle"
+  },
+  "kavasa_prime_buckle": {
+    "id": "56153730b66f836f9488bcce",
+    "zh": "喀婆萨 Prime 项圈扣",
+    "en": "Kavasa Prime Buckle"
+  },
+  "kavasa_prime_band": {
+    "id": "56153734b66f836f976f5501",
+    "zh": "喀婆萨 Prime 项圈带",
+    "en": "Kavasa Prime Band"
+  },
+  "akbronco_prime_link": {
+    "id": "54a73e65e779893a797fff23",
+    "zh": "野马双枪 Prime 连接器",
+    "en": "Akbronco Prime Link"
+  },
+  "dakra_prime_handle": {
+    "id": "54a73e65e779893a797fff3f",
+    "zh": "达克拉 Prime 握柄",
+    "en": "Dakra Prime Handle"
+  },
+  "soma_prime_barrel": {
+    "id": "54a73e65e779893a797fff61",
+    "zh": "月神 Prime 枪管",
+    "en": "Soma Prime Barrel"
+  },
+  "mag_prime_neuroptics_blueprint": {
+    "id": "54a73e65e779893a797fff6e",
+    "zh": "Mag Prime 头部神经光元 蓝图",
+    "en": "Mag Prime Neuroptics Blueprint"
+  },
+  "ash_prime_chassis_blueprint": {
+    "id": "559daaa7e779897b35d626c6",
+    "zh": "Ash Prime 机体 蓝图",
+    "en": "Ash Prime Chassis Blueprint"
+  },
+  "tigris_prime_blueprint": {
+    "id": "57bc9c84e506eb45ea251459",
+    "zh": "猛虎 Prime 蓝图",
+    "en": "Tigris Prime Blueprint"
+  },
+  "ash_prime_systems_blueprint": {
+    "id": "559daaafe779897b399db0fd",
+    "zh": "Ash Prime 系统 蓝图",
+    "en": "Ash Prime Systems Blueprint"
+  },
+  "mag_prime_systems_blueprint": {
+    "id": "54a73e65e779893a797fff7b",
+    "zh": "Mag Prime 系统 蓝图",
+    "en": "Mag Prime Systems Blueprint"
+  },
+  "vectis_prime_receiver": {
+    "id": "559daaefe779897b5a2d3551",
+    "zh": "守望者 Prime 枪机",
+    "en": "Vectis Prime Receiver"
+  },
+  "bo_prime_ornament": {
+    "id": "54a73e65e779893a797fff29",
+    "zh": "玻之武杖 Prime 饰物",
+    "en": "Bo Prime Ornament"
+  },
+  "wyrm_prime_carapace": {
+    "id": "54ca4330e779891a286a5428",
+    "zh": "蛟龙 Prime 外壳",
+    "en": "Wyrm Prime Carapace"
+  },
+  "sybaris_prime_blueprint": {
+    "id": "592dd262011e88f094afec82",
+    "zh": "席芭莉丝 Prime 蓝图",
+    "en": "Sybaris Prime Blueprint"
+  },
+  "wukong_prime_blueprint": {
+    "id": "5d21ce46f4604c012d1e0c12",
+    "zh": "Wukong Prime 蓝图",
+    "en": "Wukong Prime Blueprint"
   },
   "wukong_prime_systems_blueprint": {
     "id": "5d21ce46f4604c012d1e0c13",
@@ -74,1935 +584,940 @@
     "zh": "诸葛连弩 Prime 弓弦",
     "en": "Zhuge Prime String"
   },
-  "fang_prime_blueprint": {
-    "id": "54a73e65e779893a797fff41",
-    "zh": "狼牙 Prime 蓝图",
-    "en": "Fang Prime Blueprint"
-  },
-  "burston_prime_receiver": {
-    "id": "54a73e65e779893a797fff3b",
-    "zh": "伯斯顿 Prime 枪机",
-    "en": "Burston Prime Receiver"
-  },
-  "akbolto_prime_receiver": {
-    "id": "5a311f83c2c9e90dfff475d4",
-    "zh": "螺钉双枪 Prime 枪机",
-    "en": "Akbolto Prime Receiver"
-  },
-  "helios_prime_systems": {
-    "id": "58b57068eb26db5c31192117",
-    "zh": "赫利俄斯 Prime 系统",
-    "en": "Helios Prime Systems"
-  },
-  "banshee_prime_blueprint": {
-    "id": "58b57068eb26db5c3119210a",
-    "zh": "Banshee Prime 蓝图",
-    "en": "Banshee Prime Blueprint"
-  },
-  "mirage_prime_chassis_blueprint": {
-    "id": "5a2feeb2c2c9e90cbdaa23d5",
-    "zh": "Mirage Prime 机体 蓝图",
-    "en": "Mirage Prime Chassis Blueprint"
-  },
-  "kogake_prime_boot": {
-    "id": "5a311f84c2c9e90dfff475e4",
-    "zh": "科加基 Prime 靴子",
-    "en": "Kogake Prime Boot"
-  },
-  "orthos_prime_blueprint": {
-    "id": "54a73e65e779893a797fff51",
-    "zh": "欧特鲁斯 Prime 蓝图",
-    "en": "Orthos Prime Blueprint"
-  },
-  "inaros_prime_systems_blueprint": {
-    "id": "5f0deab79f527b024d48f059",
-    "zh": "Inaros Prime 系统 蓝图",
-    "en": "Inaros Prime Systems Blueprint"
-  },
-  "karyst_prime_handle": {
-    "id": "5f0e0fdc9f527b0285718f18",
-    "zh": "凯洛斯特 Prime 握柄",
-    "en": "Karyst Prime Handle"
-  },
-  "nidus_prime_blueprint": {
-    "id": "6139101830dd5b004b7f9093",
-    "zh": "Nidus Prime 蓝图",
-    "en": "Nidus Prime Blueprint"
-  },
-  "zakti_prime_receiver": {
-    "id": "5f986cfb9dbdce024971b0c0",
-    "zh": "毒芽 Prime 枪机",
-    "en": "Zakti Prime Receiver"
-  },
-  "paris_prime_blueprint": {
-    "id": "54a73e65e779893a797fff55",
-    "zh": "帕里斯 Prime 蓝图",
-    "en": "Paris Prime Blueprint"
-  },
-  "volnus_prime_blueprint": {
-    "id": "60ad4a1cf1904300d012c70c",
-    "zh": "创伤 Prime 蓝图",
-    "en": "Volnus Prime Blueprint"
-  },
-  "oberon_prime_systems_blueprint": {
-    "id": "592dd262011e88f094afec80",
-    "zh": "Oberon Prime 系统 蓝图",
-    "en": "Oberon Prime Systems Blueprint"
-  },
-  "ivara_prime_systems_blueprint": {
-    "id": "5df8b0ac1456970087cd9b03",
-    "zh": "Ivara Prime 系统 蓝图",
-    "en": "Ivara Prime Systems Blueprint"
-  },
-  "baza_prime_receiver": {
-    "id": "5df955141456970150510f29",
-    "zh": "苍鹰 Prime 枪机",
-    "en": "Baza Prime Receiver"
-  },
-  "sybaris_prime_stock": {
-    "id": "592dd262011e88f094afec83",
-    "zh": "席芭莉丝 Prime 枪托",
-    "en": "Sybaris Prime Stock"
-  },
-  "afuris_prime_receiver": {
-    "id": "639a941e74b02f0088877853",
-    "zh": "盗贼双枪 Prime 枪机",
-    "en": "Afuris Prime Receiver"
-  },
-  "revenant_prime_systems_blueprint": {
-    "id": "633e2e6af570d10793afb816",
-    "zh": "Revenant Prime 系统 蓝图",
-    "en": "Revenant Prime Systems Blueprint"
-  },
-  "harrow_prime_neuroptics_blueprint": {
-    "id": "61bb64fd3132ff00482b5fc4",
-    "zh": "Harrow Prime 头部神经光元 蓝图",
-    "en": "Harrow Prime Neuroptics Blueprint"
-  },
-  "scourge_prime_blade": {
-    "id": "61bb64fb3132ff00482b5fb8",
-    "zh": "祸根 Prime 刀刃",
-    "en": "Scourge Prime Blade"
-  },
-  "braton_prime_blueprint": {
-    "id": "54a73e65e779893a797fff33",
-    "zh": "布莱顿 Prime 蓝图",
-    "en": "Braton Prime Blueprint"
-  },
-  "fang_prime_handle": {
-    "id": "54a73e65e779893a797fff42",
-    "zh": "狼牙 Prime 握柄",
-    "en": "Fang Prime Handle"
-  },
-  "shade_prime_blueprint": {
-    "id": "641263e07d179f02100c6d42",
-    "zh": "阴影 Prime 蓝图",
-    "en": "Shade Prime Blueprint"
-  },
-  "wisp_prime_systems_blueprint": {
-    "id": "64c2aa1666456704eba6ba44",
-    "zh": "Wisp Prime 系统 蓝图",
-    "en": "Wisp Prime Systems Blueprint"
-  },
-  "braton_prime_barrel": {
-    "id": "54a73e65e779893a797fff32",
-    "zh": "布莱顿 Prime 枪管",
-    "en": "Braton Prime Barrel"
-  },
-  "acceltra_prime_stock": {
-    "id": "65a7fcc4ed5b0d2e3eb462d2",
-    "zh": "迅发电浆炮 Prime 枪托",
-    "en": "Acceltra Prime Stock"
-  },
-  "akbronco_prime_link": {
-    "id": "54a73e65e779893a797fff23",
-    "zh": "野马双枪 Prime 连接器",
-    "en": "Akbronco Prime Link"
-  },
-  "hildryn_prime_chassis_blueprint": {
-    "id": "641263e07d179f02100c6d4b",
-    "zh": "Hildryn Prime 机体 蓝图",
-    "en": "Hildryn Prime Chassis Blueprint"
-  },
-  "paris_prime_lower_limb": {
-    "id": "54a73e65e779893a797fff54",
-    "zh": "帕里斯 Prime 下弓臂",
-    "en": "Paris Prime Lower Limb"
-  },
-  "cobra_and_crane_prime_hilt": {
-    "id": "639a941d74b02f0088877851",
-    "zh": "眼镜蛇 & 鹤 Prime 握柄",
-    "en": "Cobra & Crane Prime Hilt"
-  },
-  "xaku_prime_systems_blueprint": {
-    "id": "673516addb3ac2cfade14a74",
-    "zh": "Xaku Prime 系统 蓝图",
-    "en": "Xaku Prime Systems Blueprint"
-  },
-  "larkspur_prime_receiver": {
-    "id": "641263e07d179f02100c6d4c",
-    "zh": "翠雀 Prime 枪机",
-    "en": "Larkspur Prime Receiver"
-  },
-  "bronco_prime_receiver": {
-    "id": "54a73e65e779893a797fff38",
-    "zh": "野马 Prime 枪机",
-    "en": "Bronco Prime Receiver"
-  },
-  "epitaph_prime_blueprint": {
-    "id": "66c60c2766bbb2aedca695a4",
-    "zh": "葬铭 Prime 蓝图",
-    "en": "Epitaph Prime Blueprint"
+  "destreza_prime_blade": {
+    "id": "5b2985e0eb069f04ea65b0d8",
+    "zh": "技巧之剑 Prime 刀刃",
+    "en": "Destreza Prime Blade"
   },
   "aklex_prime_link": {
     "id": "588c7923c353473a172364f3",
     "zh": "雷克斯双枪 Prime 连接器",
     "en": "Aklex Prime Link"
   },
-  "aklex_prime_blueprint": {
-    "id": "588bc3bcc353473a172364f2",
-    "zh": "雷克斯双枪 Prime 蓝图",
-    "en": "Aklex Prime Blueprint"
-  },
-  "lex_prime_blueprint": {
-    "id": "54a73e65e779893a797fff4e",
-    "zh": "雷克斯 Prime 蓝图",
-    "en": "Lex Prime Blueprint"
-  },
-  "lex_prime_receiver": {
-    "id": "54a73e65e779893a797fff4f",
-    "zh": "雷克斯 Prime 枪机",
-    "en": "Lex Prime Receiver"
-  },
-  "lex_prime_barrel": {
-    "id": "54a73e65e779893a797fff4d",
-    "zh": "雷克斯 Prime 枪管",
-    "en": "Lex Prime Barrel"
-  },
-  "alternox_prime_blueprint": {
-    "id": "6939aa8a5d9ebda239125d2c",
-    "zh": "电幻步枪 Prime 蓝图",
-    "en": "Alternox Prime Blueprint"
-  },
-  "kompressa_prime_receiver": {
-    "id": "682dfb8835715d4f3e9c64f6",
-    "zh": "卡帕压力枪 Prime 枪机",
-    "en": "Kompressa Prime Receiver"
-  },
-  "lavos_prime_neuroptics_blueprint": {
-    "id": "67acd943125398d92c8bb4ec",
-    "zh": "Lavos Prime 头部神经光元 蓝图",
-    "en": "Lavos Prime Neuroptics Blueprint"
-  },
-  "cedo_prime_stock": {
-    "id": "67acd8fd125398d92c8bb4e3",
-    "zh": "塞多 Prime 枪托",
-    "en": "Cedo Prime Stock"
-  },
-  "daikyu_prime_string": {
-    "id": "682dfb5735715d4f3e9c64f1",
-    "zh": "大久和弓 Prime 弓弦",
-    "en": "Daikyu Prime String"
-  },
-  "velox_prime_receiver": {
-    "id": "663267c6e85cac3856c86db9",
-    "zh": "逐电 Prime 枪机",
-    "en": "Velox Prime Receiver"
-  },
-  "alternox_prime_stock": {
-    "id": "6939aa8d5d9ebda239125d2f",
-    "zh": "电幻步枪 Prime 枪托",
-    "en": "Alternox Prime Stock"
-  },
-  "voruna_prime_chassis_blueprint": {
-    "id": "69d67673b3984cc97e24174f",
-    "zh": "Voruna Prime 机体 蓝图",
-    "en": "Voruna Prime Chassis Blueprint"
-  },
-  "cedo_prime_barrel": {
-    "id": "67acd8fd125398d92c8bb4e2",
-    "zh": "塞多 Prime 枪管",
-    "en": "Cedo Prime Barrel"
-  },
-  "styanax_prime_blueprint": {
-    "id": "6a330f3e58b60af8cd1a0d08",
-    "zh": "Styanax Prime 蓝图",
-    "en": "Styanax Prime Blueprint"
-  },
-  "vadarya_prime_stock": {
-    "id": "68add07d731e63abe79a5d19",
-    "zh": "瓦德雅 Prime 枪托",
-    "en": "Vadarya Prime Stock"
-  },
-  "afentis_prime_blueprint": {
-    "id": "6a330f5958b60af8cd1a0d0e",
-    "zh": "圣英 Prime 蓝图",
-    "en": "Afentis Prime Blueprint"
-  },
-  "dual_zoren_prime_handle": {
-    "id": "67acd914125398d92c8bb4e7",
-    "zh": "佐伦双斧 Prime 握柄",
-    "en": "Dual Zoren Prime Handle"
-  },
-  "burston_prime_blueprint": {
-    "id": "54a73e65e779893a797fff3a",
-    "zh": "伯斯顿 Prime 蓝图",
-    "en": "Burston Prime Blueprint"
-  },
-  "venato_prime_handle": {
-    "id": "68add0fa731e63abe79a5d1e",
-    "zh": "脉纹 Prime 握柄",
-    "en": "Venato Prime Handle"
-  },
-  "protea_prime_neuroptics_blueprint": {
-    "id": "66325cb1e85cac3856c86cc0",
-    "zh": "Protea Prime 头部神经光元 蓝图",
-    "en": "Protea Prime Neuroptics Blueprint"
-  },
-  "burston_prime_barrel": {
-    "id": "54a73e65e779893a797fff39",
-    "zh": "伯斯顿 Prime 枪管",
-    "en": "Burston Prime Barrel"
-  },
-  "burston_prime_stock": {
-    "id": "54a73e65e779893a797fff3c",
-    "zh": "伯斯顿 Prime 枪托",
-    "en": "Burston Prime Stock"
-  },
-  "hydroid_prime_neuroptics_blueprint": {
-    "id": "59a48b625cd9938cfede7039",
-    "zh": "Hydroid Prime 头部神经光元 蓝图",
-    "en": "Hydroid Prime Neuroptics Blueprint"
-  },
-  "cernos_prime_string": {
-    "id": "583580fd2c2ada003badef89",
-    "zh": "西诺斯 Prime 弓弦",
-    "en": "Cernos Prime String"
-  },
-  "helios_prime_carapace": {
-    "id": "58b57068eb26db5c31192116",
-    "zh": "赫利俄斯 Prime 外壳",
-    "en": "Helios Prime Carapace"
-  },
-  "ballistica_prime_string": {
-    "id": "59a5cd4d5cd9938cfede7045",
-    "zh": "布里斯提卡 Prime 弓弦",
-    "en": "Ballistica Prime String"
-  },
-  "zephyr_prime_neuroptics_blueprint": {
-    "id": "5ab1570db2b6a8044d5137c1",
-    "zh": "Zephyr Prime 头部神经光元 蓝图",
-    "en": "Zephyr Prime Neuroptics Blueprint"
-  },
-  "akvasto_prime_blueprint": {
-    "id": "5bebf1713ffcc704caf38cf6",
-    "zh": "瓦斯托双枪 Prime 蓝图",
-    "en": "Akvasto Prime Blueprint"
-  },
-  "vasto_prime_blueprint": {
-    "id": "54a73e65e779893a797fff66",
-    "zh": "瓦斯托 Prime 蓝图",
-    "en": "Vasto Prime Blueprint"
-  },
-  "akvasto_prime_link": {
-    "id": "5bebf1713ffcc704caf38cf7",
-    "zh": "瓦斯托双枪 Prime 连接器",
-    "en": "Akvasto Prime Link"
-  },
-  "vasto_prime_barrel": {
-    "id": "54a73e65e779893a797fff65",
-    "zh": "瓦斯托 Prime 枪管",
-    "en": "Vasto Prime Barrel"
-  },
-  "vasto_prime_receiver": {
-    "id": "54a73e65e779893a797fff67",
-    "zh": "瓦斯托 Prime 枪机",
-    "en": "Vasto Prime Receiver"
-  },
-  "zhuge_prime_blueprint": {
-    "id": "5d21ce47f4604c012d1e0c15",
-    "zh": "诸葛连弩 Prime 蓝图",
-    "en": "Zhuge Prime Blueprint"
-  },
-  "tipedo_prime_ornament": {
-    "id": "5ca28670fc2db2035eae059d",
-    "zh": "提佩多 Prime 饰物",
-    "en": "Tipedo Prime Ornament"
-  },
-  "orthos_prime_handle": {
-    "id": "54a73e65e779893a797fff52",
-    "zh": "欧特鲁斯 Prime 握柄",
-    "en": "Orthos Prime Handle"
-  },
-  "chroma_prime_blueprint": {
-    "id": "5ba9f2054567de01415f6390",
-    "zh": "Chroma Prime 蓝图",
-    "en": "Chroma Prime Blueprint"
-  },
-  "ash_prime_systems_blueprint": {
-    "id": "559daaafe779897b399db0fd",
-    "zh": "Ash Prime 系统 蓝图",
-    "en": "Ash Prime Systems Blueprint"
-  },
-  "fragor_prime_blueprint": {
-    "id": "573b801c0ec44a47787a6911",
-    "zh": "重击巨锤 Prime 蓝图",
-    "en": "Fragor Prime Blueprint"
-  },
-  "carrier_prime_systems": {
-    "id": "559daad8e779897b4f59525f",
-    "zh": "搬运者 Prime 系统",
-    "en": "Carrier Prime Systems"
-  },
-  "akstiletto_prime_receiver": {
-    "id": "573b804f0ec44a47787a6917",
-    "zh": "史提托双枪 Prime 枪机",
-    "en": "Akstiletto Prime Receiver"
-  },
-  "gram_prime_blueprint": {
-    "id": "5baa8bbf4567de01ac283495",
-    "zh": "格拉姆 Prime 蓝图",
-    "en": "Gram Prime Blueprint"
-  },
-  "pyrana_prime_barrel": {
-    "id": "5b2985e1eb069f04ea65b0f3",
-    "zh": "食人鱼 Prime 枪管",
-    "en": "Pyrana Prime Barrel"
-  },
-  "equinox_prime_chassis_blueprint": {
-    "id": "5ca28670fc2db2035eae05a1",
-    "zh": "Equinox Prime 机体 蓝图",
-    "en": "Equinox Prime Chassis Blueprint"
-  },
-  "rubico_prime_stock": {
-    "id": "5baa8bbf4567de01ac283498",
-    "zh": "绝路 Prime 枪托",
-    "en": "Rubico Prime Stock"
-  },
-  "gram_prime_blade": {
-    "id": "5baa8bbf4567de01ac283496",
-    "zh": "格拉姆 Prime 刀刃",
-    "en": "Gram Prime Blade"
-  },
   "banshee_prime_systems_blueprint": {
     "id": "58b57068eb26db5c3119210d",
     "zh": "Banshee Prime 系统 蓝图",
     "en": "Banshee Prime Systems Blueprint"
-  },
-  "cernos_prime_blueprint": {
-    "id": "583580d52c2ada003badef85",
-    "zh": "西诺斯 Prime 蓝图",
-    "en": "Cernos Prime Blueprint"
-  },
-  "kavasa_prime_buckle": {
-    "id": "56153730b66f836f9488bcce",
-    "zh": "喀婆萨 Prime 项圈扣",
-    "en": "Kavasa Prime Buckle"
-  },
-  "euphona_prime_blueprint": {
-    "id": "58b57068eb26db5c31192112",
-    "zh": "悦音 Prime 蓝图",
-    "en": "Euphona Prime Blueprint"
-  },
-  "ash_prime_chassis_blueprint": {
-    "id": "559daaa7e779897b35d626c6",
-    "zh": "Ash Prime 机体 蓝图",
-    "en": "Ash Prime Chassis Blueprint"
-  },
-  "fang_prime_blade": {
-    "id": "54a73e65e779893a797fff40",
-    "zh": "狼牙 Prime 刀刃",
-    "en": "Fang Prime Blade"
-  },
-  "ballistica_prime_blueprint": {
-    "id": "59a5c2565cd9938cfede703d",
-    "zh": "布里斯提卡 Prime 蓝图",
-    "en": "Ballistica Prime Blueprint"
-  },
-  "nami_skyla_prime_handle": {
-    "id": "59a5cd4d5cd9938cfede7042",
-    "zh": "海波斯库拉对剑 Prime 握柄",
-    "en": "Nami Skyla Prime Handle"
-  },
-  "nautilus_prime_carapace": {
-    "id": "66c60c9066bbb2aedca695ab",
-    "zh": "鹦鹉螺 Prime 外壳",
-    "en": "Nautilus Prime Carapace"
-  },
-  "sybaris_prime_blueprint": {
-    "id": "592dd262011e88f094afec82",
-    "zh": "席芭莉丝 Prime 蓝图",
-    "en": "Sybaris Prime Blueprint"
-  },
-  "baza_prime_stock": {
-    "id": "5df955131456970150510f25",
-    "zh": "苍鹰 Prime 枪托",
-    "en": "Baza Prime Stock"
-  },
-  "zhuge_prime_receiver": {
-    "id": "5d21ce48f4604c012d1e0c17",
-    "zh": "诸葛连弩 Prime 枪机",
-    "en": "Zhuge Prime Receiver"
-  },
-  "atlas_prime_chassis_blueprint": {
-    "id": "5d9385b17ea27b0a28fd75b8",
-    "zh": "Atlas Prime 机体 蓝图",
-    "en": "Atlas Prime Chassis Blueprint"
-  },
-  "stradavar_prime_stock": {
-    "id": "5ca28670fc2db2035eae05a4",
-    "zh": "斯特拉迪瓦 Prime 枪托",
-    "en": "Stradavar Prime Stock"
-  },
-  "baza_prime_blueprint": {
-    "id": "5df955121456970150510f21",
-    "zh": "苍鹰 Prime 蓝图",
-    "en": "Baza Prime Blueprint"
-  },
-  "ivara_prime_blueprint": {
-    "id": "5df8b0aa1456970087cd9aff",
-    "zh": "Ivara Prime 蓝图",
-    "en": "Ivara Prime Blueprint"
-  },
-  "aksomati_prime_blueprint": {
-    "id": "5df955141456970150510f28",
-    "zh": "轻灵月神双枪 Prime 蓝图",
-    "en": "Aksomati Prime Blueprint"
-  },
-  "akjagara_prime_blueprint": {
-    "id": "5c196fad96037800ddadac13",
-    "zh": "觉醒双枪 Prime 蓝图",
-    "en": "Akjagara Prime Blueprint"
-  },
-  "baruuk_prime_neuroptics_blueprint": {
-    "id": "639a8d9474b02f003889eb81",
-    "zh": "Baruuk Prime 头部神经光元 蓝图",
-    "en": "Baruuk Prime Neuroptics Blueprint"
-  },
-  "nagantaka_prime_receiver": {
-    "id": "6242037666a58f0108c3d481",
-    "zh": "噬蛇弩 Prime 枪机",
-    "en": "Nagantaka Prime Receiver"
-  },
-  "volnus_prime_head": {
-    "id": "60ad4a1bf1904300d012c6fa",
-    "zh": "创伤 Prime 锤头",
-    "en": "Volnus Prime Head"
-  },
-  "knell_prime_blueprint": {
-    "id": "61bb64fd3132ff00482b5fc6",
-    "zh": "丧钟 Prime 蓝图",
-    "en": "Knell Prime Blueprint"
-  },
-  "shade_prime_systems": {
-    "id": "641263e07d179f02100c6d44",
-    "zh": "阴影 Prime 系统",
-    "en": "Shade Prime Systems"
-  },
-  "garuda_prime_chassis_blueprint": {
-    "id": "6242037666a58f0108c3d479",
-    "zh": "Garuda Prime 机体 蓝图",
-    "en": "Garuda Prime Chassis Blueprint"
-  },
-  "afuris_prime_blueprint": {
-    "id": "639a941d74b02f008887784f",
-    "zh": "盗贼双枪 Prime 蓝图",
-    "en": "Afuris Prime Blueprint"
-  },
-  "gauss_prime_blueprint": {
-    "id": "65a7fc5aed5b0d2e3eb462b3",
-    "zh": "Gauss Prime 蓝图",
-    "en": "Gauss Prime Blueprint"
-  },
-  "hystrix_prime_blueprint": {
-    "id": "62d3493f75156700ce450de7",
-    "zh": "豪猪 Prime 蓝图",
-    "en": "Hystrix Prime Blueprint"
-  },
-  "okina_prime_blade": {
-    "id": "663268d2e85cac3856c86dc1",
-    "zh": "翁 Prime 刀刃",
-    "en": "Okina Prime Blade"
-  },
-  "baruuk_prime_blueprint": {
-    "id": "639a8d9374b02f003889eb77",
-    "zh": "Baruuk Prime 蓝图",
-    "en": "Baruuk Prime Blueprint"
-  },
-  "cobra_and_crane_prime_blueprint": {
-    "id": "639a941d74b02f008887784e",
-    "zh": "眼镜蛇 & 鹤 Prime 蓝图",
-    "en": "Cobra & Crane Prime Blueprint"
-  },
-  "vectis_prime_barrel": {
-    "id": "559daae0e779897b5273b716",
-    "zh": "守望者 Prime 枪管",
-    "en": "Vectis Prime Barrel"
-  },
-  "cernos_prime_lower_limb": {
-    "id": "583580e12c2ada003badef86",
-    "zh": "西诺斯 Prime 下弓臂",
-    "en": "Cernos Prime Lower Limb"
-  },
-  "trinity_prime_neuroptics_blueprint": {
-    "id": "56153692b66f836f7d649936",
-    "zh": "Trinity Prime 头部神经光元 蓝图",
-    "en": "Trinity Prime Neuroptics Blueprint"
-  },
-  "caliban_prime_systems_blueprint": {
-    "id": "68adcffe731e63abe79a5d13",
-    "zh": "Caliban Prime 系统 蓝图",
-    "en": "Caliban Prime Systems Blueprint"
-  },
-  "daikyu_prime_lower_limb": {
-    "id": "682dfb5635715d4f3e9c64ee",
-    "zh": "大久和弓 Prime 下弓臂",
-    "en": "Daikyu Prime Lower Limb"
-  },
-  "lavos_prime_chassis_blueprint": {
-    "id": "67acd944125398d92c8bb4ed",
-    "zh": "Lavos Prime 机体 蓝图",
-    "en": "Lavos Prime Chassis Blueprint"
-  },
-  "perigale_prime_stock": {
-    "id": "69d6770db3984cc97e241756",
-    "zh": "月面狂风 Prime 枪托",
-    "en": "Perigale Prime Stock"
-  },
-  "citrine_prime_neuroptics_blueprint": {
-    "id": "6ab3f1bb626e0c6df7f6c9af",
-    "zh": "Citrine Prime 头部神经光元 蓝图",
-    "en": "Citrine Prime Neuroptics Blueprint"
-  },
-  "kestrel_prime_blueprint": {
-    "id": "6939aac85d9ebda239125d32",
-    "zh": "红隼 Prime 蓝图",
-    "en": "Kestrel Prime Blueprint"
-  },
-  "corufell_prime_handle": {
-    "id": "6ab3f27b626e0c6df7f6c9bc",
-    "zh": "闪劫 Prime 握柄",
-    "en": "Corufell Prime Handle"
-  },
-  "daikyu_prime_blueprint": {
-    "id": "682dfb5635715d4f3e9c64ed",
-    "zh": "大久和弓 Prime 蓝图",
-    "en": "Daikyu Prime Blueprint"
-  },
-  "alternox_prime_receiver": {
-    "id": "6939aa8c5d9ebda239125d2e",
-    "zh": "电幻步枪 Prime 枪机",
-    "en": "Alternox Prime Receiver"
-  },
-  "caliban_prime_neuroptics_blueprint": {
-    "id": "68adcffe731e63abe79a5d11",
-    "zh": "Caliban Prime 头部神经光元 蓝图",
-    "en": "Caliban Prime Neuroptics Blueprint"
-  },
-  "braton_prime_receiver": {
-    "id": "54a73e65e779893a797fff34",
-    "zh": "布莱顿 Prime 枪机",
-    "en": "Braton Prime Receiver"
-  },
-  "sarofang_prime_handle": {
-    "id": "69d67752b3984cc97e24175b",
-    "zh": "沙罗之牙 Prime 握柄",
-    "en": "Sarofang Prime Handle"
-  },
-  "bronco_prime_barrel": {
-    "id": "54a73e65e779893a797fff36",
-    "zh": "野马 Prime 枪管",
-    "en": "Bronco Prime Barrel"
-  },
-  "silva_and_aegis_prime_blade": {
-    "id": "592dd262011e88f094afec8a",
-    "zh": "席瓦 & 神盾 Prime 刀刃",
-    "en": "Silva & Aegis Prime Blade"
-  },
-  "fragor_prime_handle": {
-    "id": "573b80230ec44a47787a6912",
-    "zh": "重击巨锤 Prime 握柄",
-    "en": "Fragor Prime Handle"
-  },
-  "chroma_prime_systems_blueprint": {
-    "id": "5ba9f2014567de01415f6387",
-    "zh": "Chroma Prime 系统 蓝图",
-    "en": "Chroma Prime Systems Blueprint"
-  },
-  "pyrana_prime_receiver": {
-    "id": "5b2985e1eb069f04ea65b0ee",
-    "zh": "食人鱼 Prime 枪机",
-    "en": "Pyrana Prime Receiver"
-  },
-  "hydroid_prime_chassis_blueprint": {
-    "id": "59a48b625cd9938cfede703a",
-    "zh": "Hydroid Prime 机体 蓝图",
-    "en": "Hydroid Prime Chassis Blueprint"
-  },
-  "sybaris_prime_receiver": {
-    "id": "592dd262011e88f094afec84",
-    "zh": "席芭莉丝 Prime 枪机",
-    "en": "Sybaris Prime Receiver"
-  },
-  "kogake_prime_blueprint": {
-    "id": "5a311f84c2c9e90dfff475e5",
-    "zh": "科加基 Prime 蓝图",
-    "en": "Kogake Prime Blueprint"
-  },
-  "corinth_prime_barrel": {
-    "id": "5e839494267539077b0dd6b4",
-    "zh": "科林斯 Prime 枪管",
-    "en": "Corinth Prime Barrel"
-  },
-  "panthera_prime_blueprint": {
-    "id": "5f0e0fdd9f527b0285718f1d",
-    "zh": "猎豹 Prime 蓝图",
-    "en": "Panthera Prime Blueprint"
-  },
-  "tekko_prime_gauntlet": {
-    "id": "5d93ca117ea27b0a87566f65",
-    "zh": "铁钩手甲 Prime 拳套",
-    "en": "Tekko Prime Gauntlet"
-  },
-  "pandero_prime_barrel": {
-    "id": "6036214f0a372600fd5614d5",
-    "zh": "手鼓 Prime 枪管",
-    "en": "Pandero Prime Barrel"
-  },
-  "pangolin_prime_handle": {
-    "id": "5e839493267539077b0dd6a4",
-    "zh": "鲮鲤剑 Prime 握柄",
-    "en": "Pangolin Prime Handle"
-  },
-  "karyst_prime_blueprint": {
-    "id": "5f0e0fde9f527b0285718f1e",
-    "zh": "凯洛斯特 Prime 蓝图",
-    "en": "Karyst Prime Blueprint"
-  },
-  "bronco_prime_blueprint": {
-    "id": "54a73e65e779893a797fff37",
-    "zh": "野马 Prime 蓝图",
-    "en": "Bronco Prime Blueprint"
-  },
-  "tenora_prime_stock": {
-    "id": "6036214f0a372600fd5614d3",
-    "zh": "双簧管 Prime 枪托",
-    "en": "Tenora Prime Stock"
-  },
-  "magnus_prime_blueprint": {
-    "id": "6139101a30dd5b004b7f90a2",
-    "zh": "麦格努斯 Prime 蓝图",
-    "en": "Magnus Prime Blueprint"
-  },
-  "corinth_prime_stock": {
-    "id": "5e839493267539077b0dd69a",
-    "zh": "科林斯 Prime 枪托",
-    "en": "Corinth Prime Stock"
-  },
-  "gara_prime_systems_blueprint": {
-    "id": "60ad4a1cf1904300d012c703",
-    "zh": "Gara Prime 系统 蓝图",
-    "en": "Gara Prime Systems Blueprint"
-  },
-  "cobra_and_crane_prime_guard": {
-    "id": "639a941c74b02f008887784a",
-    "zh": "眼镜蛇 & 鹤 Prime 护手",
-    "en": "Cobra & Crane Prime Guard"
-  },
-  "tatsu_prime_blade": {
-    "id": "633e2e6af570d10793afb812",
-    "zh": "龙辰 Prime 刀刃",
-    "en": "Tatsu Prime Blade"
-  },
-  "phantasma_prime_stock": {
-    "id": "633e2e6cf570d10793afb82a",
-    "zh": "幻离子 Prime 枪托",
-    "en": "Phantasma Prime Stock"
-  },
-  "revenant_prime_chassis_blueprint": {
-    "id": "633e2e6af570d10793afb815",
-    "zh": "Revenant Prime 机体 蓝图",
-    "en": "Revenant Prime Chassis Blueprint"
-  },
-  "destreza_prime_blade": {
-    "id": "5b2985e0eb069f04ea65b0d8",
-    "zh": "技巧之剑 Prime 刀刃",
-    "en": "Destreza Prime Blade"
-  },
-  "tiberon_prime_receiver": {
-    "id": "5ab167b8b2b6a80475780fc6",
-    "zh": "狂鲨 Prime 枪机",
-    "en": "Tiberon Prime Receiver"
-  },
-  "aksomati_prime_receiver": {
-    "id": "5df955131456970150510f26",
-    "zh": "轻灵月神双枪 Prime 枪机",
-    "en": "Aksomati Prime Receiver"
-  },
-  "destreza_prime_handle": {
-    "id": "5b2985e3eb069f04ea65b0fd",
-    "zh": "技巧之剑 Prime 握柄",
-    "en": "Destreza Prime Handle"
-  },
-  "dual_kamas_prime_blade": {
-    "id": "561536deb66f836f8bbaca47",
-    "zh": "双短柄战镰 Prime 刀刃",
-    "en": "Dual Kamas Prime Blade"
-  },
-  "destreza_prime_blueprint": {
-    "id": "5b2985e3eb069f04ea65b0fb",
-    "zh": "技巧之剑 Prime 蓝图",
-    "en": "Destreza Prime Blueprint"
-  },
-  "limbo_prime_systems_blueprint": {
-    "id": "5b2987abeb069f0536234279",
-    "zh": "Limbo Prime 系统 蓝图",
-    "en": "Limbo Prime Systems Blueprint"
-  },
-  "dakra_prime_blade": {
-    "id": "54a73e65e779893a797fff3d",
-    "zh": "达克拉 Prime 刀刃",
-    "en": "Dakra Prime Blade"
-  },
-  "boar_prime_barrel": {
-    "id": "54a73e65e779893a797fff2a",
-    "zh": "野猪 Prime 枪管",
-    "en": "Boar Prime Barrel"
-  },
-  "mag_prime_neuroptics_blueprint": {
-    "id": "54a73e65e779893a797fff6e",
-    "zh": "Mag Prime 头部神经光元 蓝图",
-    "en": "Mag Prime Neuroptics Blueprint"
-  },
-  "latron_prime_barrel": {
-    "id": "54a73e65e779893a797fff49",
-    "zh": "拉特昂 Prime 枪管",
-    "en": "Latron Prime Barrel"
-  },
-  "frost_prime_neuroptics_blueprint": {
-    "id": "54a73e65e779893a797fff6c",
-    "zh": "Frost Prime 头部神经光元 蓝图",
-    "en": "Frost Prime Neuroptics Blueprint"
-  },
-  "dual_keres_prime_blueprint": {
-    "id": "62d3494175156700ce450e00",
-    "zh": "凯瑞斯双刀 Prime 蓝图",
-    "en": "Dual Keres Prime Blueprint"
-  },
-  "larkspur_prime_stock": {
-    "id": "641263e07d179f02100c6d4a",
-    "zh": "翠雀 Prime 枪托",
-    "en": "Larkspur Prime Stock"
-  },
-  "revenant_prime_neuroptics_blueprint": {
-    "id": "633e2e6bf570d10793afb81d",
-    "zh": "Revenant Prime 头部神经光元 蓝图",
-    "en": "Revenant Prime Neuroptics Blueprint"
-  },
-  "akarius_prime_barrel": {
-    "id": "65a7fca4ed5b0d2e3eb462cb",
-    "zh": "阿利乌双枪 Prime 枪管",
-    "en": "Akarius Prime Barrel"
-  },
-  "paris_prime_upper_limb": {
-    "id": "54a73e65e779893a797fff57",
-    "zh": "帕里斯 Prime 上弓臂",
-    "en": "Paris Prime Upper Limb"
-  },
-  "dual_zoren_prime_blade": {
-    "id": "67acd915125398d92c8bb4e8",
-    "zh": "佐伦双斧 Prime 刀刃",
-    "en": "Dual Zoren Prime Blade"
-  },
-  "orthos_prime_blade": {
-    "id": "54a73e65e779893a797fff50",
-    "zh": "欧特鲁斯 Prime 刀刃",
-    "en": "Orthos Prime Blade"
-  },
-  "ember_prime_blueprint": {
-    "id": "54a73e65e779893a797fff81",
-    "zh": "Ember Prime 蓝图",
-    "en": "Ember Prime Blueprint"
-  },
-  "glaive_prime_blade": {
-    "id": "54a73e65e779893a797fff43",
-    "zh": "战刃 Prime 刀刃",
-    "en": "Glaive Prime Blade"
-  },
-  "sicarus_prime_blueprint": {
-    "id": "54a73e65e779893a797fff5f",
-    "zh": "暗杀者 Prime 蓝图",
-    "en": "Sicarus Prime Blueprint"
-  },
-  "euphona_prime_receiver": {
-    "id": "58b57068eb26db5c31192111",
-    "zh": "悦音 Prime 枪机",
-    "en": "Euphona Prime Receiver"
-  },
-  "atlas_prime_systems_blueprint": {
-    "id": "5d9385b17ea27b0a28fd75ba",
-    "zh": "Atlas Prime 系统 蓝图",
-    "en": "Atlas Prime Systems Blueprint"
-  },
-  "vauban_prime_blueprint": {
-    "id": "573b7fbd0ec44a47787a690d",
-    "zh": "Vauban Prime 蓝图",
-    "en": "Vauban Prime Blueprint"
-  },
-  "fulmin_prime_receiver": {
-    "id": "64c2aa1666456704eba6ba46",
-    "zh": "雷霆 Prime 枪机",
-    "en": "Fulmin Prime Receiver"
-  },
-  "velox_prime_blueprint": {
-    "id": "663267c4e85cac3856c86db5",
-    "zh": "逐电 Prime 蓝图",
-    "en": "Velox Prime Blueprint"
-  },
-  "wisp_prime_neuroptics_blueprint": {
-    "id": "64c2aa1566456704eba6ba38",
-    "zh": "Wisp Prime 头部神经光元 蓝图",
-    "en": "Wisp Prime Neuroptics Blueprint"
-  },
-  "masseter_prime_handle": {
-    "id": "6530690f22c7fd9770508547",
-    "zh": "咀嚼金杖 Prime 握柄",
-    "en": "Masseter Prime Handle"
-  },
-  "lavos_prime_blueprint": {
-    "id": "67acd941125398d92c8bb4eb",
-    "zh": "Lavos Prime 蓝图",
-    "en": "Lavos Prime Blueprint"
-  },
-  "galatine_prime_blueprint": {
-    "id": "57bc9c99e506eb45ea25145d",
-    "zh": "迦伦提恩 Prime 蓝图",
-    "en": "Galatine Prime Blueprint"
-  },
-  "kavasa_prime_kubrow_collar_blueprint": {
-    "id": "56153727b66f836f91a8e849",
-    "zh": "喀婆萨 Prime 库狛项圈 蓝图",
-    "en": "Kavasa Prime Kubrow Collar Blueprint"
-  },
-  "nekros_prime_chassis_blueprint": {
-    "id": "57bc9a40e506eb45ea251452",
-    "zh": "Nekros Prime 机体 蓝图",
-    "en": "Nekros Prime Chassis Blueprint"
-  },
-  "saryn_prime_systems_blueprint": {
-    "id": "56c3bbe05d2f0202da32e93d",
-    "zh": "Saryn Prime 系统 蓝图",
-    "en": "Saryn Prime Systems Blueprint"
-  },
-  "garuda_prime_systems_blueprint": {
-    "id": "6242037666a58f0108c3d486",
-    "zh": "Garuda Prime 系统 蓝图",
-    "en": "Garuda Prime Systems Blueprint"
-  },
-  "corvas_prime_receiver": {
-    "id": "6242037766a58f0108c3d48a",
-    "zh": "黑鸦 Prime 枪机",
-    "en": "Corvas Prime Receiver"
-  },
-  "grendel_prime_systems_blueprint": {
-    "id": "653060f332327ba8746da748",
-    "zh": "Grendel Prime 系统 蓝图",
-    "en": "Grendel Prime Systems Blueprint"
-  },
-  "afuris_prime_link": {
-    "id": "639a941d74b02f008887784d",
-    "zh": "盗贼双枪 Prime 连接器",
-    "en": "Afuris Prime Link"
-  },
-  "shade_prime_cerebrum": {
-    "id": "641263e07d179f02100c6d48",
-    "zh": "阴影 Prime 头部",
-    "en": "Shade Prime Cerebrum"
-  },
-  "garuda_prime_neuroptics_blueprint": {
-    "id": "6242037766a58f0108c3d492",
-    "zh": "Garuda Prime 头部神经光元 蓝图",
-    "en": "Garuda Prime Neuroptics Blueprint"
-  },
-  "masseter_prime_blueprint": {
-    "id": "6530690f22c7fd9770508545",
-    "zh": "咀嚼金杖 Prime 蓝图",
-    "en": "Masseter Prime Blueprint"
-  },
-  "khora_prime_chassis_blueprint": {
-    "id": "62d3493f75156700ce450ded",
-    "zh": "Khora Prime 机体 蓝图",
-    "en": "Khora Prime Chassis Blueprint"
-  },
-  "hystrix_prime_barrel": {
-    "id": "62d3494175156700ce450dfd",
-    "zh": "豪猪 Prime 枪管",
-    "en": "Hystrix Prime Barrel"
-  },
-  "zylok_prime_receiver": {
-    "id": "6530694722c7fd977050854b",
-    "zh": "席尔火枪 Prime 枪机",
-    "en": "Zylok Prime Receiver"
-  },
-  "quassus_prime_handle": {
-    "id": "673516dfdb3ac2cfade14a7e",
-    "zh": "威震武扇 Prime 握柄",
-    "en": "Quassus Prime Handle"
-  },
-  "sevagoth_prime_neuroptics_blueprint": {
-    "id": "66c6080366bbb2aedca6957d",
-    "zh": "Sevagoth Prime 头部神经光元 蓝图",
-    "en": "Sevagoth Prime Neuroptics Blueprint"
-  },
-  "gauss_prime_systems_blueprint": {
-    "id": "65a7fc5aed5b0d2e3eb462b6",
-    "zh": "Gauss Prime 系统 蓝图",
-    "en": "Gauss Prime Systems Blueprint"
-  },
-  "grendel_prime_neuroptics_blueprint": {
-    "id": "653060f332327ba8746da746",
-    "zh": "Grendel Prime 头部神经光元 蓝图",
-    "en": "Grendel Prime Neuroptics Blueprint"
-  },
-  "redeemer_prime_blueprint": {
-    "id": "5c196fae96037800ddadac16",
-    "zh": "救赎者 Prime 蓝图",
-    "en": "Redeemer Prime Blueprint"
-  },
-  "gram_prime_handle": {
-    "id": "5baa8bbf4567de01ac283492",
-    "zh": "格拉姆 Prime 握柄",
-    "en": "Gram Prime Handle"
-  },
-  "wukong_prime_neuroptics_blueprint": {
-    "id": "5d21ce4af4604c012d1e0c1a",
-    "zh": "Wukong Prime 头部神经光元 蓝图",
-    "en": "Wukong Prime Neuroptics Blueprint"
-  },
-  "akbolto_prime_blueprint": {
-    "id": "5a311f83c2c9e90dfff475d5",
-    "zh": "螺钉双枪 Prime 蓝图",
-    "en": "Akbolto Prime Blueprint"
-  },
-  "kronen_prime_handle": {
-    "id": "5ab167b7b2b6a80475780fb5",
-    "zh": "皇家拐刃 Prime 握柄",
-    "en": "Kronen Prime Handle"
-  },
-  "ninkondi_prime_blueprint": {
-    "id": "5d21ce42f4604c012d1e0c0c",
-    "zh": "降灵追猎者 Prime 蓝图",
-    "en": "Ninkondi Prime Blueprint"
-  },
-  "zephyr_prime_blueprint": {
-    "id": "5ab1570db2b6a8044d5137c2",
-    "zh": "Zephyr Prime 蓝图",
-    "en": "Zephyr Prime Blueprint"
-  },
-  "gara_prime_blueprint": {
-    "id": "60ad4a1bf1904300d012c6ff",
-    "zh": "Gara Prime 蓝图",
-    "en": "Gara Prime Blueprint"
-  },
-  "nezha_prime_blueprint": {
-    "id": "5f986cf99dbdce024971b0b7",
-    "zh": "Nezha Prime 蓝图",
-    "en": "Nezha Prime Blueprint"
-  },
-  "astilla_prime_blueprint": {
-    "id": "60ad4a1cf1904300d012c704",
-    "zh": "碎裂者 Prime 蓝图",
-    "en": "Astilla Prime Blueprint"
-  },
-  "gara_prime_chassis_blueprint": {
-    "id": "60ad4a1df1904300d012c70e",
-    "zh": "Gara Prime 机体 蓝图",
-    "en": "Gara Prime Chassis Blueprint"
-  },
-  "dual_keres_prime_blade": {
-    "id": "62d3494175156700ce450e05",
-    "zh": "凯瑞斯双刀 Prime 刀刃",
-    "en": "Dual Keres Prime Blade"
-  },
-  "corvas_prime_stock": {
-    "id": "6242037666a58f0108c3d484",
-    "zh": "黑鸦 Prime 枪托",
-    "en": "Corvas Prime Stock"
-  },
-  "cobra_and_crane_prime_blade": {
-    "id": "639a941d74b02f0088877850",
-    "zh": "眼镜蛇 & 鹤 Prime 刀刃",
-    "en": "Cobra & Crane Prime Blade"
-  },
-  "helios_prime_cerebrum": {
-    "id": "58b57068eb26db5c31192115",
-    "zh": "赫利俄斯 Prime 头部",
-    "en": "Helios Prime Cerebrum"
-  },
-  "trinity_prime_chassis_blueprint": {
-    "id": "5615369ab66f836f805c5a8b",
-    "zh": "Trinity Prime 机体 蓝图",
-    "en": "Trinity Prime Chassis Blueprint"
-  },
-  "oberon_prime_chassis_blueprint": {
-    "id": "592dd262011e88f094afec7f",
-    "zh": "Oberon Prime 机体 蓝图",
-    "en": "Oberon Prime Chassis Blueprint"
-  },
-  "hydroid_prime_systems_blueprint": {
-    "id": "59a48b625cd9938cfede703b",
-    "zh": "Hydroid Prime 系统 蓝图",
-    "en": "Hydroid Prime Systems Blueprint"
-  },
-  "kronen_prime_blueprint": {
-    "id": "5ab167b7b2b6a80475780fad",
-    "zh": "皇家拐刃 Prime 蓝图",
-    "en": "Kronen Prime Blueprint"
-  },
-  "cernos_prime_grip": {
-    "id": "583580fb2c2ada003badef88",
-    "zh": "西诺斯 Prime 弓身",
-    "en": "Cernos Prime Grip"
-  },
-  "mesa_prime_chassis_blueprint": {
-    "id": "5c182b749603780081b09a57",
-    "zh": "Mesa Prime 机体 蓝图",
-    "en": "Mesa Prime Chassis Blueprint"
-  },
-  "akbolto_prime_link": {
-    "id": "5a311f84c2c9e90dfff475f3",
-    "zh": "螺钉双枪 Prime 连接器",
-    "en": "Akbolto Prime Link"
-  },
-  "mirage_prime_systems_blueprint": {
-    "id": "5a2feeb1c2c9e90cbdaa23d2",
-    "zh": "Mirage Prime 系统 蓝图",
-    "en": "Mirage Prime Systems Blueprint"
-  },
-  "banshee_prime_neuroptics_blueprint": {
-    "id": "58b57068eb26db5c3119210b",
-    "zh": "Banshee Prime 头部神经光元 蓝图",
-    "en": "Banshee Prime Neuroptics Blueprint"
-  },
-  "hildryn_prime_blueprint": {
-    "id": "641263df7d179f02100c6d40",
-    "zh": "Hildryn Prime 蓝图",
-    "en": "Hildryn Prime Blueprint"
-  },
-  "garuda_prime_blueprint": {
-    "id": "6242037866a58f0108c3d497",
-    "zh": "Garuda Prime 蓝图",
-    "en": "Garuda Prime Blueprint"
-  },
-  "harrow_prime_systems_blueprint": {
-    "id": "61bb64fe3132ff00482b5fd2",
-    "zh": "Harrow Prime 系统 蓝图",
-    "en": "Harrow Prime Systems Blueprint"
-  },
-  "fulmin_prime_stock": {
-    "id": "64c2aa1466456704eba6ba37",
-    "zh": "雷霆 Prime 枪托",
-    "en": "Fulmin Prime Stock"
-  },
-  "fulmin_prime_blueprint": {
-    "id": "64c2aa1466456704eba6ba30",
-    "zh": "雷霆 Prime 蓝图",
-    "en": "Fulmin Prime Blueprint"
-  },
-  "zylok_prime_barrel": {
-    "id": "6530694722c7fd977050854a",
-    "zh": "席尔火枪 Prime 枪管",
-    "en": "Zylok Prime Barrel"
-  },
-  "inaros_prime_neuroptics_blueprint": {
-    "id": "5f0deab69f527b024d48f057",
-    "zh": "Inaros Prime 头部神经光元 蓝图",
-    "en": "Inaros Prime Neuroptics Blueprint"
-  },
-  "dethcube_prime_systems": {
-    "id": "5d93ca117ea27b0a87566f6e",
-    "zh": "死亡魔方 Prime 系统",
-    "en": "Dethcube Prime Systems"
-  },
-  "baza_prime_barrel": {
-    "id": "5df955131456970150510f27",
-    "zh": "苍鹰 Prime 枪管",
-    "en": "Baza Prime Barrel"
-  },
-  "strun_prime_receiver": {
-    "id": "6139101a30dd5b004b7f90a4",
-    "zh": "斯特朗 Prime 枪机",
-    "en": "Strun Prime Receiver"
-  },
-  "tenora_prime_blueprint": {
-    "id": "6036214f0a372600fd5614d0",
-    "zh": "双簧管 Prime 蓝图",
-    "en": "Tenora Prime Blueprint"
-  },
-  "ash_prime_blueprint": {
-    "id": "559daa9fe779897b3263c2c7",
-    "zh": "Ash Prime 蓝图",
-    "en": "Ash Prime Blueprint"
-  },
-  "odonata_prime_harness_blueprint": {
-    "id": "5527a279e77989205639861f",
-    "zh": "陨蜓 Prime 外甲 蓝图",
-    "en": "Odonata Prime Harness Blueprint"
-  },
-  "hikou_prime_pouch": {
-    "id": "54a73e65e779893a797fff47",
-    "zh": "飞扬 Prime 镖袋",
-    "en": "Hikou Prime Pouch"
-  },
-  "knell_prime_barrel": {
-    "id": "61bb64fd3132ff00482b5fc0",
-    "zh": "丧钟 Prime 枪管",
-    "en": "Knell Prime Barrel"
-  },
-  "strun_prime_stock": {
-    "id": "6139101a30dd5b004b7f90a9",
-    "zh": "斯特朗 Prime 枪托",
-    "en": "Strun Prime Stock"
-  },
-  "scourge_prime_handle": {
-    "id": "61bb64fe3132ff00482b5fd4",
-    "zh": "祸根 Prime 握柄",
-    "en": "Scourge Prime Handle"
-  },
-  "karyst_prime_blade": {
-    "id": "5f0e0fde9f527b0285718f1f",
-    "zh": "凯洛斯特 Prime 刀刃",
-    "en": "Karyst Prime Blade"
-  },
-  "inaros_prime_blueprint": {
-    "id": "5f0deab79f527b024d48f058",
-    "zh": "Inaros Prime 蓝图",
-    "en": "Inaros Prime Blueprint"
-  },
-  "vectis_prime_stock": {
-    "id": "559daaf7e779897b5f3f5480",
-    "zh": "守望者 Prime 枪托",
-    "en": "Vectis Prime Stock"
-  },
-  "kronen_prime_blade": {
-    "id": "5ab167b9b2b6a80475780fd1",
-    "zh": "皇家拐刃 Prime 刀刃",
-    "en": "Kronen Prime Blade"
-  },
-  "galatine_prime_handle": {
-    "id": "57bc9c99e506eb45ea25145b",
-    "zh": "迦伦提恩 Prime 握柄",
-    "en": "Galatine Prime Handle"
   },
   "hydroid_prime_blueprint": {
     "id": "59a48b625cd9938cfede7038",
     "zh": "Hydroid Prime 蓝图",
     "en": "Hydroid Prime Blueprint"
   },
-  "equinox_prime_blueprint": {
-    "id": "5ca28670fc2db2035eae05a6",
-    "zh": "Equinox Prime 蓝图",
-    "en": "Equinox Prime Blueprint"
-  },
-  "ballistica_prime_lower_limb": {
-    "id": "59a5cd4d5cd9938cfede7044",
-    "zh": "布里斯提卡 Prime 下弓臂",
-    "en": "Ballistica Prime Lower Limb"
-  },
-  "harrow_prime_blueprint": {
-    "id": "61bb64fc3132ff00482b5fba",
-    "zh": "Harrow Prime 蓝图",
-    "en": "Harrow Prime Blueprint"
-  },
-  "inaros_prime_chassis_blueprint": {
-    "id": "5f0deab69f527b024d48f056",
-    "zh": "Inaros Prime 机体 蓝图",
-    "en": "Inaros Prime Chassis Blueprint"
-  },
-  "octavia_prime_neuroptics_blueprint": {
-    "id": "603621500a372600fd5614d8",
-    "zh": "Octavia Prime 头部神经光元 蓝图",
-    "en": "Octavia Prime Neuroptics Blueprint"
-  },
-  "corvas_prime_blueprint": {
-    "id": "6242037666a58f0108c3d480",
-    "zh": "黑鸦 Prime 蓝图",
-    "en": "Corvas Prime Blueprint"
-  },
-  "khora_prime_neuroptics_blueprint": {
-    "id": "62d3494175156700ce450dff",
-    "zh": "Khora Prime 头部神经光元 蓝图",
-    "en": "Khora Prime Neuroptics Blueprint"
-  },
-  "octavia_prime_chassis_blueprint": {
-    "id": "603621500a372600fd5614d7",
-    "zh": "Octavia Prime 机体 蓝图",
-    "en": "Octavia Prime Chassis Blueprint"
-  },
-  "nagantaka_prime_barrel": {
-    "id": "6242037766a58f0108c3d48f",
-    "zh": "噬蛇弩 Prime 枪管",
-    "en": "Nagantaka Prime Barrel"
-  },
-  "loki_prime_systems_blueprint": {
-    "id": "54a73e65e779893a797fff74",
-    "zh": "Loki Prime 系统 蓝图",
-    "en": "Loki Prime Systems Blueprint"
-  },
-  "reaper_prime_blueprint": {
-    "id": "54a73e65e779893a797fff59",
-    "zh": "收割者 Prime 蓝图",
-    "en": "Reaper Prime Blueprint"
-  },
-  "wyrm_prime_carapace": {
-    "id": "54ca4330e779891a286a5428",
-    "zh": "蛟龙 Prime 外壳",
-    "en": "Wyrm Prime Carapace"
-  },
-  "latron_prime_blueprint": {
-    "id": "54a73e65e779893a797fff4a",
-    "zh": "拉特昂 Prime 蓝图",
-    "en": "Latron Prime Blueprint"
-  },
-  "limbo_prime_neuroptics_blueprint": {
-    "id": "5b2987abeb069f0536234277",
-    "zh": "Limbo Prime 头部神经光元 蓝图",
-    "en": "Limbo Prime Neuroptics Blueprint"
-  },
-  "tiberon_prime_blueprint": {
-    "id": "5ab167b7b2b6a80475780fab",
-    "zh": "狂鲨 Prime 蓝图",
-    "en": "Tiberon Prime Blueprint"
-  },
-  "nami_skyla_prime_blueprint": {
-    "id": "59a5c2565cd9938cfede703f",
-    "zh": "海波斯库拉对剑 Prime 蓝图",
-    "en": "Nami Skyla Prime Blueprint"
-  },
-  "limbo_prime_chassis_blueprint": {
-    "id": "5b2987abeb069f053623427a",
-    "zh": "Limbo Prime 机体 蓝图",
-    "en": "Limbo Prime Chassis Blueprint"
-  },
-  "akjagara_prime_receiver": {
-    "id": "5c196fb096037800ddadac18",
-    "zh": "觉醒双枪 Prime 枪机",
-    "en": "Akjagara Prime Receiver"
-  },
-  "zephyr_prime_chassis_blueprint": {
-    "id": "5ab1570db2b6a8044d5137c3",
-    "zh": "Zephyr Prime 机体 蓝图",
-    "en": "Zephyr Prime Chassis Blueprint"
-  },
-  "volt_prime_systems_blueprint": {
-    "id": "55158ce0e7798915f4c95b78",
-    "zh": "Volt Prime 系统 蓝图",
-    "en": "Volt Prime Systems Blueprint"
-  },
-  "odonata_prime_blueprint": {
-    "id": "5527a26de77989205156b2b7",
-    "zh": "陨蜓 Prime 蓝图",
-    "en": "Odonata Prime Blueprint"
-  },
-  "bo_prime_ornament": {
-    "id": "54a73e65e779893a797fff29",
-    "zh": "玻之武杖 Prime 饰物",
-    "en": "Bo Prime Ornament"
-  },
-  "larkspur_prime_barrel": {
-    "id": "641263e07d179f02100c6d47",
-    "zh": "翠雀 Prime 枪管",
-    "en": "Larkspur Prime Barrel"
-  },
-  "mirage_prime_blueprint": {
-    "id": "5a2feeb2c2c9e90cbdaa23d4",
-    "zh": "Mirage Prime 蓝图",
-    "en": "Mirage Prime Blueprint"
-  },
-  "rubico_prime_barrel": {
-    "id": "5baa8bbf4567de01ac283493",
-    "zh": "绝路 Prime 枪管",
-    "en": "Rubico Prime Barrel"
-  },
-  "magnus_prime_barrel": {
-    "id": "6139101b30dd5b004b7f90af",
-    "zh": "麦格努斯 Prime 枪管",
-    "en": "Magnus Prime Barrel"
-  },
-  "panthera_prime_stock": {
-    "id": "5f0e0fdc9f527b0285718f17",
-    "zh": "猎豹 Prime 枪托",
-    "en": "Panthera Prime Stock"
-  },
-  "titania_prime_chassis_blueprint": {
-    "id": "5e839493267539077b0dd698",
-    "zh": "Titania Prime 机体 蓝图",
-    "en": "Titania Prime Chassis Blueprint"
-  },
-  "mesa_prime_neuroptics_blueprint": {
-    "id": "5c182b739603780081b09a54",
-    "zh": "Mesa Prime 头部神经光元 蓝图",
-    "en": "Mesa Prime Neuroptics Blueprint"
-  },
-  "ballistica_prime_upper_limb": {
-    "id": "59a5cd4d5cd9938cfede7043",
-    "zh": "布里斯提卡 Prime 上弓臂",
-    "en": "Ballistica Prime Upper Limb"
-  },
-  "magnus_prime_receiver": {
-    "id": "6139101b30dd5b004b7f90ae",
-    "zh": "麦格努斯 Prime 枪机",
-    "en": "Magnus Prime Receiver"
-  },
-  "akmagnus_prime_link": {
-    "id": "66a51c9166bbb2aedca694b2",
-    "zh": "麦格努斯双枪 Prime 连接器",
-    "en": "Akmagnus Prime Link"
-  },
-  "akmagnus_prime_blueprint": {
-    "id": "66a51c8f66bbb2aedca694b1",
-    "zh": "麦格努斯双枪 Prime 蓝图",
-    "en": "Akmagnus Prime Blueprint"
-  },
-  "masseter_prime_blade": {
-    "id": "6530690f22c7fd9770508546",
-    "zh": "咀嚼金杖 Prime 刀刃",
-    "en": "Masseter Prime Blade"
-  },
-  "cedo_prime_receiver": {
-    "id": "67acd8fc125398d92c8bb4e1",
-    "zh": "塞多 Prime 枪机",
-    "en": "Cedo Prime Receiver"
-  },
-  "acceltra_prime_blueprint": {
-    "id": "65a7fcc4ed5b0d2e3eb462cf",
-    "zh": "迅发电浆炮 Prime 蓝图",
-    "en": "Acceltra Prime Blueprint"
-  },
-  "akstiletto_prime_link": {
-    "id": "573b80590ec44a47787a6918",
-    "zh": "史提托双枪 Prime 连接器",
-    "en": "Akstiletto Prime Link"
-  },
-  "odonata_prime_wings_blueprint": {
-    "id": "5527a280e779892059574ca9",
-    "zh": "陨蜓 Prime 机翼 蓝图",
-    "en": "Odonata Prime Wings Blueprint"
-  },
-  "nidus_prime_neuroptics_blueprint": {
-    "id": "6139101a30dd5b004b7f90ac",
-    "zh": "Nidus Prime 头部神经光元 蓝图",
-    "en": "Nidus Prime Neuroptics Blueprint"
-  },
-  "phantasma_prime_blueprint": {
-    "id": "633e2e6bf570d10793afb820",
-    "zh": "幻离子 Prime 蓝图",
-    "en": "Phantasma Prime Blueprint"
-  },
-  "harrow_prime_chassis_blueprint": {
-    "id": "61bb64fe3132ff00482b5fce",
-    "zh": "Harrow Prime 机体 蓝图",
-    "en": "Harrow Prime Chassis Blueprint"
-  },
-  "afuris_prime_barrel": {
-    "id": "639a941c74b02f008887784b",
-    "zh": "盗贼双枪 Prime 枪管",
-    "en": "Afuris Prime Barrel"
-  },
-  "tatsu_prime_blueprint": {
-    "id": "633e2e6af570d10793afb818",
-    "zh": "龙辰 Prime 蓝图",
-    "en": "Tatsu Prime Blueprint"
-  },
-  "nagantaka_prime_blueprint": {
-    "id": "6242037666a58f0108c3d482",
-    "zh": "噬蛇弩 Prime 蓝图",
-    "en": "Nagantaka Prime Blueprint"
-  },
-  "khora_prime_systems_blueprint": {
-    "id": "62d3494175156700ce450e04",
-    "zh": "Khora Prime 系统 蓝图",
-    "en": "Khora Prime Systems Blueprint"
-  },
-  "nidus_prime_chassis_blueprint": {
-    "id": "6139101a30dd5b004b7f90ad",
-    "zh": "Nidus Prime 机体 蓝图",
-    "en": "Nidus Prime Chassis Blueprint"
-  },
-  "saryn_prime_blueprint": {
-    "id": "56c3bbd55d2f0202da32e93b",
-    "zh": "Saryn Prime 蓝图",
-    "en": "Saryn Prime Blueprint"
-  },
-  "strun_prime_barrel": {
-    "id": "6139101a30dd5b004b7f90a7",
-    "zh": "斯特朗 Prime 枪管",
-    "en": "Strun Prime Barrel"
-  },
-  "paris_prime_string": {
-    "id": "54a73e65e779893a797fff56",
-    "zh": "帕里斯 Prime 弓弦",
-    "en": "Paris Prime String"
-  },
-  "nautilus_prime_cerebrum": {
-    "id": "66c60c9066bbb2aedca695aa",
-    "zh": "鹦鹉螺 Prime 头部",
-    "en": "Nautilus Prime Cerebrum"
-  },
-  "protea_prime_blueprint": {
-    "id": "66325caae85cac3856c86cbe",
-    "zh": "Protea Prime 蓝图",
-    "en": "Protea Prime Blueprint"
-  },
-  "nami_skyla_prime_blade": {
-    "id": "59a5cd4d5cd9938cfede7041",
-    "zh": "海波斯库拉对剑 Prime 刀刃",
-    "en": "Nami Skyla Prime Blade"
-  },
-  "carrier_prime_carapace": {
-    "id": "559daad1e779897b4be73862",
-    "zh": "搬运者 Prime 外壳",
-    "en": "Carrier Prime Carapace"
-  },
-  "nikana_prime_hilt": {
-    "id": "56c3bbf85d2f0202da32e942",
-    "zh": "侍刃 Prime 握柄",
-    "en": "Nikana Prime Hilt"
-  },
-  "ash_prime_neuroptics_blueprint": {
-    "id": "559daab7e779897b3d86cb8f",
-    "zh": "Ash Prime 头部神经光元 蓝图",
-    "en": "Ash Prime Neuroptics Blueprint"
-  },
-  "nekros_prime_blueprint": {
-    "id": "57bcb14ce506eb45ea25145e",
-    "zh": "Nekros Prime 蓝图",
-    "en": "Nekros Prime Blueprint"
-  },
-  "volt_prime_blueprint": {
-    "id": "55244820e779890907ef6805",
-    "zh": "Volt Prime 蓝图",
-    "en": "Volt Prime Blueprint"
-  },
-  "dual_kamas_prime_blueprint": {
-    "id": "561536d5b66f836f889b79bb",
-    "zh": "双短柄战镰 Prime 蓝图",
-    "en": "Dual Kamas Prime Blueprint"
-  },
-  "cernos_prime_upper_limb": {
-    "id": "583580f42c2ada003badef87",
-    "zh": "西诺斯 Prime 上弓臂",
-    "en": "Cernos Prime Upper Limb"
-  },
-  "galatine_prime_blade": {
-    "id": "57bc9c99e506eb45ea25145c",
-    "zh": "迦伦提恩 Prime 刀刃",
-    "en": "Galatine Prime Blade"
-  },
-  "nekros_prime_neuroptics_blueprint": {
-    "id": "57bc9a40e506eb45ea251453",
-    "zh": "Nekros Prime 头部神经光元 蓝图",
-    "en": "Nekros Prime Neuroptics Blueprint"
-  },
-  "nezha_prime_chassis_blueprint": {
-    "id": "5f986cfa9dbdce024971b0bf",
-    "zh": "Nezha Prime 机体 蓝图",
-    "en": "Nezha Prime Chassis Blueprint"
-  },
-  "dethcube_prime_carapace": {
-    "id": "5d93ca107ea27b0a87566f5f",
-    "zh": "死亡魔方 Prime 外壳",
-    "en": "Dethcube Prime Carapace"
-  },
-  "astilla_prime_receiver": {
-    "id": "60ad4a1cf1904300d012c706",
-    "zh": "碎裂者 Prime 枪机",
-    "en": "Astilla Prime Receiver"
-  },
-  "octavia_prime_systems_blueprint": {
-    "id": "603621500a372600fd5614da",
-    "zh": "Octavia Prime 系统 蓝图",
-    "en": "Octavia Prime Systems Blueprint"
-  },
-  "nezha_prime_neuroptics_blueprint": {
-    "id": "5f986cfb9dbdce024971b0c1",
-    "zh": "Nezha Prime 头部神经光元 蓝图",
-    "en": "Nezha Prime Neuroptics Blueprint"
-  },
-  "pandero_prime_blueprint": {
-    "id": "603621500a372600fd5614db",
-    "zh": "手鼓 Prime 蓝图",
-    "en": "Pandero Prime Blueprint"
-  },
-  "venka_prime_blueprint": {
-    "id": "58358e192c2ada00655a4ef4",
-    "zh": "凯旋之爪 Prime 蓝图",
-    "en": "Venka Prime Blueprint"
-  },
-  "octavia_prime_blueprint": {
-    "id": "6036214f0a372600fd5614cf",
-    "zh": "Octavia Prime 蓝图",
-    "en": "Octavia Prime Blueprint"
-  },
-  "nezha_prime_systems_blueprint": {
-    "id": "5f986cfa9dbdce024971b0be",
-    "zh": "Nezha Prime 系统 蓝图",
-    "en": "Nezha Prime Systems Blueprint"
-  },
-  "okina_prime_blueprint": {
-    "id": "663268d0e85cac3856c86dbd",
-    "zh": "翁 Prime 蓝图",
-    "en": "Okina Prime Blueprint"
-  },
-  "acceltra_prime_receiver": {
-    "id": "65a7fcc4ed5b0d2e3eb462d1",
-    "zh": "迅发电浆炮 Prime 枪机",
-    "en": "Acceltra Prime Receiver"
-  },
-  "pyrana_prime_blueprint": {
-    "id": "5b2985e1eb069f04ea65b0ea",
-    "zh": "食人鱼 Prime 蓝图",
-    "en": "Pyrana Prime Blueprint"
-  },
-  "ninkondi_prime_chain": {
-    "id": "5d21ce48f4604c012d1e0c16",
-    "zh": "降灵追猎者 Prime 链条",
-    "en": "Ninkondi Prime Chain"
-  },
-  "caliban_prime_chassis_blueprint": {
-    "id": "68adcffe731e63abe79a5d12",
-    "zh": "Caliban Prime 机体 蓝图",
-    "en": "Caliban Prime Chassis Blueprint"
-  },
-  "perigale_prime_barrel": {
-    "id": "69d6770bb3984cc97e241754",
-    "zh": "月面狂风 Prime 枪管",
-    "en": "Perigale Prime Barrel"
-  },
-  "athodai_prime_receiver": {
-    "id": "6a330fa358b60af8cd1a0d16",
-    "zh": "阿索代 Prime 枪机",
-    "en": "Athodai Prime Receiver"
-  },
-  "zhuge_prime_grip": {
-    "id": "5d21ce43f4604c012d1e0c0e",
-    "zh": "诸葛连弩 Prime 弓身",
-    "en": "Zhuge Prime Grip"
-  },
-  "pangolin_prime_blueprint": {
-    "id": "5e839494267539077b0dd6a9",
-    "zh": "鲮鲤剑 Prime 蓝图",
-    "en": "Pangolin Prime Blueprint"
-  },
-  "corinth_prime_receiver": {
-    "id": "5e839494267539077b0dd6b5",
-    "zh": "科林斯 Prime 枪机",
-    "en": "Corinth Prime Receiver"
-  },
-  "pandero_prime_receiver": {
-    "id": "603621500a372600fd5614d9",
-    "zh": "手鼓 Prime 枪机",
-    "en": "Pandero Prime Receiver"
-  },
-  "hildryn_prime_systems_blueprint": {
-    "id": "641263e07d179f02100c6d41",
-    "zh": "Hildryn Prime 系统 蓝图",
-    "en": "Hildryn Prime Systems Blueprint"
-  },
-  "protea_prime_chassis_blueprint": {
-    "id": "66325cb5e85cac3856c86cc2",
-    "zh": "Protea Prime 机体 蓝图",
-    "en": "Protea Prime Chassis Blueprint"
-  },
-  "baruuk_prime_systems_blueprint": {
-    "id": "639a8d9374b02f003889eb7e",
-    "zh": "Baruuk Prime 系统 蓝图",
-    "en": "Baruuk Prime Systems Blueprint"
-  },
-  "epitaph_prime_barrel": {
-    "id": "66c60c2766bbb2aedca695a5",
-    "zh": "葬铭 Prime 枪管",
-    "en": "Epitaph Prime Barrel"
-  },
-  "protea_prime_systems_blueprint": {
-    "id": "66325cb9e85cac3856c86cc4",
-    "zh": "Protea Prime 系统 蓝图",
-    "en": "Protea Prime Systems Blueprint"
-  },
-  "gauss_prime_neuroptics_blueprint": {
-    "id": "65a7fc5aed5b0d2e3eb462b4",
-    "zh": "Gauss Prime 头部神经光元 蓝图",
-    "en": "Gauss Prime Neuroptics Blueprint"
-  },
-  "gunsen_prime_blueprint": {
-    "id": "64c2aa1466456704eba6ba2e",
-    "zh": "军扇 Prime 蓝图",
-    "en": "Gunsen Prime Blueprint"
-  },
-  "trumna_prime_blueprint": {
-    "id": "673516c6db3ac2cfade14a77",
-    "zh": "灭杀者 Prime 蓝图",
-    "en": "Trumna Prime Blueprint"
-  },
-  "rhino_prime_blueprint": {
-    "id": "54a73e65e779893a797fff77",
-    "zh": "Rhino Prime 蓝图",
-    "en": "Rhino Prime Blueprint"
-  },
-  "dakra_prime_blueprint": {
-    "id": "54a73e65e779893a797fff3e",
-    "zh": "达克拉 Prime 蓝图",
-    "en": "Dakra Prime Blueprint"
-  },
-  "ankyros_prime_blade": {
-    "id": "54a73e65e779893a797fff24",
-    "zh": "甲龙双拳 Prime 刀刃",
-    "en": "Ankyros Prime Blade"
-  },
-  "boltor_prime_stock": {
-    "id": "54a73e65e779893a797fff31",
-    "zh": "螺钉步枪 Prime 枪托",
-    "en": "Boltor Prime Stock"
-  },
-  "mag_prime_systems_blueprint": {
-    "id": "54a73e65e779893a797fff7b",
-    "zh": "Mag Prime 系统 蓝图",
-    "en": "Mag Prime Systems Blueprint"
-  },
-  "boar_prime_receiver": {
-    "id": "54a73e65e779893a797fff2c",
-    "zh": "野猪 Prime 枪机",
-    "en": "Boar Prime Receiver"
-  },
-  "redeemer_prime_handle": {
-    "id": "5c196fb096037800ddadac19",
-    "zh": "救赎者 Prime 握柄",
-    "en": "Redeemer Prime Handle"
-  },
-  "chroma_prime_chassis_blueprint": {
-    "id": "5ba9f2024567de01415f6388",
-    "zh": "Chroma Prime 机体 蓝图",
-    "en": "Chroma Prime Chassis Blueprint"
-  },
-  "akjagara_prime_link": {
-    "id": "5c196fb496037800ddadac1a",
-    "zh": "觉醒双枪 Prime 连接器",
-    "en": "Akjagara Prime Link"
-  },
-  "ember_prime_systems_blueprint": {
-    "id": "54a73e65e779893a797fff7a",
-    "zh": "Ember Prime 系统 蓝图",
-    "en": "Ember Prime Systems Blueprint"
-  },
-  "glaive_prime_disc": {
-    "id": "54a73e65e779893a797fff45",
-    "zh": "战刃 Prime 圆盘",
-    "en": "Glaive Prime Disc"
-  },
-  "scindo_prime_blade": {
-    "id": "54a73e65e779893a797fff5b",
-    "zh": "分裂斩斧 Prime 刀刃",
-    "en": "Scindo Prime Blade"
-  },
-  "trinity_prime_blueprint": {
-    "id": "56153689b66f836f7a3c0baf",
-    "zh": "Trinity Prime 蓝图",
-    "en": "Trinity Prime Blueprint"
-  },
-  "scourge_prime_barrel": {
-    "id": "61bb64fd3132ff00482b5fc5",
-    "zh": "祸根 Prime 枪管",
-    "en": "Scourge Prime Barrel"
-  },
-  "guandao_prime_blade": {
-    "id": "5f986cf99dbdce024971b0b8",
-    "zh": "关刀 Prime 刀刃",
-    "en": "Guandao Prime Blade"
-  },
-  "scourge_prime_blueprint": {
-    "id": "61bb64fe3132ff00482b5fd6",
-    "zh": "祸根 Prime 蓝图",
-    "en": "Scourge Prime Blueprint"
-  },
-  "sybaris_prime_barrel": {
-    "id": "592dd262011e88f094afec85",
-    "zh": "席芭莉丝 Prime 枪管",
-    "en": "Sybaris Prime Barrel"
-  },
-  "gara_prime_neuroptics_blueprint": {
-    "id": "60ad4a1cf1904300d012c702",
-    "zh": "Gara Prime 头部神经光元 蓝图",
-    "en": "Gara Prime Neuroptics Blueprint"
-  },
-  "knell_prime_receiver": {
-    "id": "61bb64fe3132ff00482b5fd5",
-    "zh": "丧钟 Prime 枪机",
-    "en": "Knell Prime Receiver"
-  },
-  "shade_prime_carapace": {
-    "id": "641263e07d179f02100c6d4d",
-    "zh": "阴影 Prime 外壳",
-    "en": "Shade Prime Carapace"
-  },
-  "nautilus_prime_systems": {
-    "id": "66c60c9166bbb2aedca695ac",
-    "zh": "鹦鹉螺 Prime 系统",
-    "en": "Nautilus Prime Systems"
-  },
-  "larkspur_prime_blueprint": {
-    "id": "641263e07d179f02100c6d4e",
-    "zh": "翠雀 Prime 蓝图",
-    "en": "Larkspur Prime Blueprint"
-  },
-  "sevagoth_prime_chassis_blueprint": {
-    "id": "66c6080366bbb2aedca6957e",
-    "zh": "Sevagoth Prime 机体 蓝图",
-    "en": "Sevagoth Prime Chassis Blueprint"
-  },
-  "vadarya_prime_receiver": {
-    "id": "68add07d731e63abe79a5d18",
-    "zh": "瓦德雅 Prime 枪机",
-    "en": "Vadarya Prime Receiver"
-  },
-  "gunsen_prime_handle": {
-    "id": "64c2aa1466456704eba6ba31",
-    "zh": "军扇 Prime 握柄",
-    "en": "Gunsen Prime Handle"
-  },
-  "sicarus_prime_receiver": {
-    "id": "54a73e65e779893a797fff60",
-    "zh": "暗杀者 Prime 枪机",
-    "en": "Sicarus Prime Receiver"
-  },
-  "wyrm_prime_blueprint": {
-    "id": "54ca431ce779891a1adb4901",
-    "zh": "蛟龙 Prime 蓝图",
-    "en": "Wyrm Prime Blueprint"
-  },
-  "loki_prime_blueprint": {
-    "id": "54a73e65e779893a797fff7c",
-    "zh": "Loki Prime 蓝图",
-    "en": "Loki Prime Blueprint"
-  },
-  "latron_prime_receiver": {
-    "id": "54a73e65e779893a797fff4b",
-    "zh": "拉特昂 Prime 枪机",
-    "en": "Latron Prime Receiver"
-  },
-  "sarofang_prime_blade": {
-    "id": "69d67751b3984cc97e24175a",
-    "zh": "沙罗之牙 Prime 刀刃",
-    "en": "Sarofang Prime Blade"
-  },
-  "steflos_prime_barrel": {
-    "id": "6ab3f233626e0c6df7f6c9b6",
-    "zh": "石晶之花 Prime 枪管",
-    "en": "Steflos Prime Barrel"
-  },
-  "gyre_prime_blueprint": {
-    "id": "6939aa415d9ebda239125d26",
-    "zh": "Gyre Prime 蓝图",
-    "en": "Gyre Prime Blueprint"
-  },
-  "nyx_prime_systems_blueprint": {
-    "id": "54a73e65e779893a797fff76",
-    "zh": "Nyx Prime 系统 蓝图",
-    "en": "Nyx Prime Systems Blueprint"
-  },
-  "rhino_prime_systems_blueprint": {
-    "id": "54a73e65e779893a797fff7f",
-    "zh": "Rhino Prime 系统 蓝图",
-    "en": "Rhino Prime Systems Blueprint"
-  },
-  "hikou_prime_stars": {
-    "id": "54a73e65e779893a797fff48",
-    "zh": "飞扬 Prime 星镖",
-    "en": "Hikou Prime Stars"
-  },
-  "nova_prime_blueprint": {
-    "id": "54a73e65e779893a797fff6b",
-    "zh": "Nova Prime 蓝图",
-    "en": "Nova Prime Blueprint"
-  },
-  "soma_prime_stock": {
-    "id": "54a73e65e779893a797fff64",
-    "zh": "月神 Prime 枪托",
-    "en": "Soma Prime Stock"
-  },
-  "spira_prime_pouch": {
-    "id": "56c3bc115d2f0202da32e946",
-    "zh": "旋刃飞刀 Prime 镖袋",
-    "en": "Spira Prime Pouch"
-  },
-  "nikana_prime_blade": {
-    "id": "56c3bbf45d2f0202da32e941",
-    "zh": "侍刃 Prime 刀刃",
-    "en": "Nikana Prime Blade"
-  },
-  "venka_prime_blades": {
-    "id": "58358e1c2c2ada00655a4ef6",
-    "zh": "凯旋之爪 Prime 爪刃",
-    "en": "Venka Prime Blades"
-  },
-  "tigris_prime_barrel": {
-    "id": "57bc9c84e506eb45ea251457",
-    "zh": "猛虎 Prime 枪管",
-    "en": "Tigris Prime Barrel"
-  },
-  "nova_prime_systems_blueprint": {
-    "id": "54a73e65e779893a797fff6a",
-    "zh": "Nova Prime 系统 蓝图",
-    "en": "Nova Prime Systems Blueprint"
+  "equinox_prime_systems_blueprint": {
+    "id": "5ca28670fc2db2035eae05a0",
+    "zh": "Equinox Prime 系统 蓝图",
+    "en": "Equinox Prime Systems Blueprint"
+  },
+  "paris_prime_blueprint": {
+    "id": "54a73e65e779893a797fff55",
+    "zh": "帕里斯 Prime 蓝图",
+    "en": "Paris Prime Blueprint"
+  },
+  "akvasto_prime_blueprint": {
+    "id": "5bebf1713ffcc704caf38cf6",
+    "zh": "瓦斯托双枪 Prime 蓝图",
+    "en": "Akvasto Prime Blueprint"
+  },
+  "akvasto_prime_link": {
+    "id": "5bebf1713ffcc704caf38cf7",
+    "zh": "瓦斯托双枪 Prime 连接器",
+    "en": "Akvasto Prime Link"
+  },
+  "orthos_prime_blueprint": {
+    "id": "54a73e65e779893a797fff51",
+    "zh": "欧特鲁斯 Prime 蓝图",
+    "en": "Orthos Prime Blueprint"
+  },
+  "paris_prime_grip": {
+    "id": "54a73e65e779893a797fff53",
+    "zh": "帕里斯 Prime 弓身",
+    "en": "Paris Prime Grip"
+  },
+  "mesa_prime_blueprint": {
+    "id": "5c182b739603780081b09a55",
+    "zh": "Mesa Prime 蓝图",
+    "en": "Mesa Prime Blueprint"
+  },
+  "equinox_prime_neuroptics_blueprint": {
+    "id": "5ca28670fc2db2035eae05a5",
+    "zh": "Equinox Prime 头部神经光元 蓝图",
+    "en": "Equinox Prime Neuroptics Blueprint"
+  },
+  "redeemer_prime_blueprint": {
+    "id": "5c196fae96037800ddadac16",
+    "zh": "救赎者 Prime 蓝图",
+    "en": "Redeemer Prime Blueprint"
+  },
+  "tipedo_prime_blueprint": {
+    "id": "5ca28670fc2db2035eae059f",
+    "zh": "提佩多 Prime 蓝图",
+    "en": "Tipedo Prime Blueprint"
+  },
+  "bronco_prime_receiver": {
+    "id": "54a73e65e779893a797fff38",
+    "zh": "野马 Prime 枪机",
+    "en": "Bronco Prime Receiver"
+  },
+  "burston_prime_blueprint": {
+    "id": "54a73e65e779893a797fff3a",
+    "zh": "伯斯顿 Prime 蓝图",
+    "en": "Burston Prime Blueprint"
+  },
+  "burston_prime_stock": {
+    "id": "54a73e65e779893a797fff3c",
+    "zh": "伯斯顿 Prime 枪托",
+    "en": "Burston Prime Stock"
   },
   "hikou_prime_blueprint": {
     "id": "54a73e65e779893a797fff46",
     "zh": "飞扬 Prime 蓝图",
     "en": "Hikou Prime Blueprint"
   },
-  "nyx_prime_chassis_blueprint": {
-    "id": "54a73e65e779893a797fff73",
-    "zh": "Nyx Prime 机体 蓝图",
-    "en": "Nyx Prime Chassis Blueprint"
+  "volt_prime_blueprint": {
+    "id": "55244820e779890907ef6805",
+    "zh": "Volt Prime 蓝图",
+    "en": "Volt Prime Blueprint"
   },
-  "tigris_prime_blueprint": {
-    "id": "57bc9c84e506eb45ea251459",
-    "zh": "猛虎 Prime 蓝图",
-    "en": "Tigris Prime Blueprint"
+  "ember_prime_chassis_blueprint": {
+    "id": "54a73e65e779893a797fff7e",
+    "zh": "Ember Prime 机体 蓝图",
+    "en": "Ember Prime Chassis Blueprint"
   },
-  "tatsu_prime_handle": {
-    "id": "633e2e6bf570d10793afb81e",
-    "zh": "龙辰 Prime 握柄",
-    "en": "Tatsu Prime Handle"
+  "rhino_prime_chassis_blueprint": {
+    "id": "54a73e65e779893a797fff78",
+    "zh": "Rhino Prime 机体 蓝图",
+    "en": "Rhino Prime Chassis Blueprint"
   },
-  "trumna_prime_receiver": {
-    "id": "673516c8db3ac2cfade14a79",
-    "zh": "灭杀者 Prime 枪机",
-    "en": "Trumna Prime Receiver"
+  "nekros_prime_chassis_blueprint": {
+    "id": "57bc9a40e506eb45ea251452",
+    "zh": "Nekros Prime 机体 蓝图",
+    "en": "Nekros Prime Chassis Blueprint"
   },
-  "gyre_prime_chassis_blueprint": {
-    "id": "6939aa445d9ebda239125d28",
-    "zh": "Gyre Prime 机体 蓝图",
-    "en": "Gyre Prime Chassis Blueprint"
+  "atlas_prime_chassis_blueprint": {
+    "id": "5d9385b17ea27b0a28fd75b8",
+    "zh": "Atlas Prime 机体 蓝图",
+    "en": "Atlas Prime Chassis Blueprint"
   },
-  "trumna_prime_barrel": {
-    "id": "673516c7db3ac2cfade14a78",
-    "zh": "灭杀者 Prime 枪管",
-    "en": "Trumna Prime Barrel"
+  "dethcube_prime_carapace": {
+    "id": "5d93ca107ea27b0a87566f5f",
+    "zh": "死亡魔方 Prime 外壳",
+    "en": "Dethcube Prime Carapace"
   },
-  "xaku_prime_neuroptics_blueprint": {
-    "id": "673516abdb3ac2cfade14a72",
-    "zh": "Xaku Prime 头部神经光元 蓝图",
-    "en": "Xaku Prime Neuroptics Blueprint"
+  "dethcube_prime_cerebrum": {
+    "id": "5d93ca107ea27b0a87566f62",
+    "zh": "死亡魔方 Prime 头部",
+    "en": "Dethcube Prime Cerebrum"
   },
-  "tipedo_prime_handle": {
-    "id": "5ca2866ffc2db2035eae059a",
-    "zh": "提佩多 Prime 握柄",
-    "en": "Tipedo Prime Handle"
+  "tekko_prime_gauntlet": {
+    "id": "5d93ca117ea27b0a87566f65",
+    "zh": "铁钩手甲 Prime 拳套",
+    "en": "Tekko Prime Gauntlet"
+  },
+  "dethcube_prime_blueprint": {
+    "id": "5d93ca117ea27b0a87566f6a",
+    "zh": "死亡魔方 Prime 蓝图",
+    "en": "Dethcube Prime Blueprint"
+  },
+  "limbo_prime_systems_blueprint": {
+    "id": "5b2987abeb069f0536234279",
+    "zh": "Limbo Prime 系统 蓝图",
+    "en": "Limbo Prime Systems Blueprint"
+  },
+  "ivara_prime_neuroptics_blueprint": {
+    "id": "5df8b0ab1456970087cd9b01",
+    "zh": "Ivara Prime 头部神经光元 蓝图",
+    "en": "Ivara Prime Neuroptics Blueprint"
+  },
+  "ivara_prime_chassis_blueprint": {
+    "id": "5df8b0ab1456970087cd9b02",
+    "zh": "Ivara Prime 机体 蓝图",
+    "en": "Ivara Prime Chassis Blueprint"
+  },
+  "ivara_prime_systems_blueprint": {
+    "id": "5df8b0ac1456970087cd9b03",
+    "zh": "Ivara Prime 系统 蓝图",
+    "en": "Ivara Prime Systems Blueprint"
+  },
+  "baza_prime_blueprint": {
+    "id": "5df955121456970150510f21",
+    "zh": "苍鹰 Prime 蓝图",
+    "en": "Baza Prime Blueprint"
+  },
+  "aksomati_prime_link": {
+    "id": "5df955131456970150510f24",
+    "zh": "轻灵月神双枪 Prime 连接器",
+    "en": "Aksomati Prime Link"
+  },
+  "baza_prime_stock": {
+    "id": "5df955131456970150510f25",
+    "zh": "苍鹰 Prime 枪托",
+    "en": "Baza Prime Stock"
+  },
+  "aksomati_prime_receiver": {
+    "id": "5df955131456970150510f26",
+    "zh": "轻灵月神双枪 Prime 枪机",
+    "en": "Aksomati Prime Receiver"
+  },
+  "gram_prime_handle": {
+    "id": "5baa8bbf4567de01ac283492",
+    "zh": "格拉姆 Prime 握柄",
+    "en": "Gram Prime Handle"
+  },
+  "helios_prime_blueprint": {
+    "id": "58b57068eb26db5c31192118",
+    "zh": "赫利俄斯 Prime 蓝图",
+    "en": "Helios Prime Blueprint"
+  },
+  "vasto_prime_receiver": {
+    "id": "54a73e65e779893a797fff67",
+    "zh": "瓦斯托 Prime 枪机",
+    "en": "Vasto Prime Receiver"
+  },
+  "tipedo_prime_ornament": {
+    "id": "5ca28670fc2db2035eae059d",
+    "zh": "提佩多 Prime 饰物",
+    "en": "Tipedo Prime Ornament"
+  },
+  "stradavar_prime_receiver": {
+    "id": "5ca28670fc2db2035eae05a3",
+    "zh": "斯特拉迪瓦 Prime 枪机",
+    "en": "Stradavar Prime Receiver"
+  },
+  "wyrm_prime_cerebrum": {
+    "id": "54ca4329e779891a21d036bd",
+    "zh": "蛟龙 Prime 头部",
+    "en": "Wyrm Prime Cerebrum"
+  },
+  "lex_prime_blueprint": {
+    "id": "54a73e65e779893a797fff4e",
+    "zh": "雷克斯 Prime 蓝图",
+    "en": "Lex Prime Blueprint"
+  },
+  "orthos_prime_handle": {
+    "id": "54a73e65e779893a797fff52",
+    "zh": "欧特鲁斯 Prime 握柄",
+    "en": "Orthos Prime Handle"
+  },
+  "reaper_prime_blade": {
+    "id": "54a73e65e779893a797fff58",
+    "zh": "收割者 Prime 刀刃",
+    "en": "Reaper Prime Blade"
+  },
+  "scindo_prime_blueprint": {
+    "id": "54a73e65e779893a797fff5c",
+    "zh": "分裂斩斧 Prime 蓝图",
+    "en": "Scindo Prime Blueprint"
+  },
+  "ember_prime_systems_blueprint": {
+    "id": "54a73e65e779893a797fff7a",
+    "zh": "Ember Prime 系统 蓝图",
+    "en": "Ember Prime Systems Blueprint"
+  },
+  "frost_prime_chassis_blueprint": {
+    "id": "54a73e65e779893a797fff7d",
+    "zh": "Frost Prime 机体 蓝图",
+    "en": "Frost Prime Chassis Blueprint"
+  },
+  "rhino_prime_systems_blueprint": {
+    "id": "54a73e65e779893a797fff7f",
+    "zh": "Rhino Prime 系统 蓝图",
+    "en": "Rhino Prime Systems Blueprint"
+  },
+  "ember_prime_blueprint": {
+    "id": "54a73e65e779893a797fff81",
+    "zh": "Ember Prime 蓝图",
+    "en": "Ember Prime Blueprint"
+  },
+  "ash_prime_blueprint": {
+    "id": "559daa9fe779897b3263c2c7",
+    "zh": "Ash Prime 蓝图",
+    "en": "Ash Prime Blueprint"
+  },
+  "kavasa_prime_kubrow_collar_blueprint": {
+    "id": "56153727b66f836f91a8e849",
+    "zh": "喀婆萨 Prime 库狛项圈 蓝图",
+    "en": "Kavasa Prime Kubrow Collar Blueprint"
+  },
+  "ayatan_amber_star": {
+    "id": "57e91e5cc76eb74c087f492d",
+    "zh": "阿耶檀识琥珀星",
+    "en": "Ayatan Amber Star"
+  },
+  "vauban_prime_blueprint": {
+    "id": "573b7fbd0ec44a47787a690d",
+    "zh": "Vauban Prime 蓝图",
+    "en": "Vauban Prime Blueprint"
+  },
+  "carrier_prime_carapace": {
+    "id": "559daad1e779897b4be73862",
+    "zh": "搬运者 Prime 外壳",
+    "en": "Carrier Prime Carapace"
+  },
+  "ankyros_prime_blueprint": {
+    "id": "54a73e65e779893a797fff25",
+    "zh": "甲龙双拳 Prime 蓝图",
+    "en": "Ankyros Prime Blueprint"
+  },
+  "boar_prime_barrel": {
+    "id": "54a73e65e779893a797fff2a",
+    "zh": "野猪 Prime 枪管",
+    "en": "Boar Prime Barrel"
+  },
+  "oberon_prime_chassis_blueprint": {
+    "id": "592dd262011e88f094afec7f",
+    "zh": "Oberon Prime 机体 蓝图",
+    "en": "Oberon Prime Chassis Blueprint"
+  },
+  "silva_and_aegis_prime_blade": {
+    "id": "592dd262011e88f094afec8a",
+    "zh": "席瓦 & 神盾 Prime 刀刃",
+    "en": "Silva & Aegis Prime Blade"
+  },
+  "boltor_prime_blueprint": {
+    "id": "54a73e65e779893a797fff2f",
+    "zh": "螺钉步枪 Prime 蓝图",
+    "en": "Boltor Prime Blueprint"
+  },
+  "oberon_prime_systems_blueprint": {
+    "id": "592dd262011e88f094afec80",
+    "zh": "Oberon Prime 系统 蓝图",
+    "en": "Oberon Prime Systems Blueprint"
+  },
+  "baza_prime_receiver": {
+    "id": "5df955141456970150510f29",
+    "zh": "苍鹰 Prime 枪机",
+    "en": "Baza Prime Receiver"
+  },
+  "galatine_prime_blueprint": {
+    "id": "57bc9c99e506eb45ea25145d",
+    "zh": "迦伦提恩 Prime 蓝图",
+    "en": "Galatine Prime Blueprint"
+  },
+  "banshee_prime_neuroptics_blueprint": {
+    "id": "58b57068eb26db5c3119210b",
+    "zh": "Banshee Prime 头部神经光元 蓝图",
+    "en": "Banshee Prime Neuroptics Blueprint"
+  },
+  "reaper_prime_handle": {
+    "id": "54a73e65e779893a797fff5a",
+    "zh": "收割者 Prime 握柄",
+    "en": "Reaper Prime Handle"
+  },
+  "sicarus_prime_barrel": {
+    "id": "54a73e65e779893a797fff5e",
+    "zh": "暗杀者 Prime 枪管",
+    "en": "Sicarus Prime Barrel"
+  },
+  "braton_prime_barrel": {
+    "id": "54a73e65e779893a797fff32",
+    "zh": "布莱顿 Prime 枪管",
+    "en": "Braton Prime Barrel"
+  },
+  "paris_prime_string": {
+    "id": "54a73e65e779893a797fff56",
+    "zh": "帕里斯 Prime 弓弦",
+    "en": "Paris Prime String"
+  },
+  "sicarus_prime_receiver": {
+    "id": "54a73e65e779893a797fff60",
+    "zh": "暗杀者 Prime 枪机",
+    "en": "Sicarus Prime Receiver"
+  },
+  "glaive_prime_blade": {
+    "id": "54a73e65e779893a797fff43",
+    "zh": "战刃 Prime 刀刃",
+    "en": "Glaive Prime Blade"
+  },
+  "akstiletto_prime_blueprint": {
+    "id": "573b80450ec44a47787a6915",
+    "zh": "史提托双枪 Prime 蓝图",
+    "en": "Akstiletto Prime Blueprint"
+  },
+  "akstiletto_prime_barrel": {
+    "id": "573b804a0ec44a47787a6916",
+    "zh": "史提托双枪 Prime 枪管",
+    "en": "Akstiletto Prime Barrel"
+  },
+  "akstiletto_prime_receiver": {
+    "id": "573b804f0ec44a47787a6917",
+    "zh": "史提托双枪 Prime 枪机",
+    "en": "Akstiletto Prime Receiver"
+  },
+  "akbolto_prime_receiver": {
+    "id": "5a311f83c2c9e90dfff475d4",
+    "zh": "螺钉双枪 Prime 枪机",
+    "en": "Akbolto Prime Receiver"
+  },
+  "paris_prime_upper_limb": {
+    "id": "54a73e65e779893a797fff57",
+    "zh": "帕里斯 Prime 上弓臂",
+    "en": "Paris Prime Upper Limb"
+  },
+  "akbolto_prime_blueprint": {
+    "id": "5a311f83c2c9e90dfff475d5",
+    "zh": "螺钉双枪 Prime 蓝图",
+    "en": "Akbolto Prime Blueprint"
+  },
+  "silva_and_aegis_prime_blueprint": {
+    "id": "592dd262011e88f094afec87",
+    "zh": "席瓦 & 神盾 Prime 蓝图",
+    "en": "Silva & Aegis Prime Blueprint"
+  },
+  "scindo_prime_blade": {
+    "id": "54a73e65e779893a797fff5b",
+    "zh": "分裂斩斧 Prime 刀刃",
+    "en": "Scindo Prime Blade"
+  },
+  "euphona_prime_barrel": {
+    "id": "58b57068eb26db5c3119210f",
+    "zh": "悦音 Prime 枪管",
+    "en": "Euphona Prime Barrel"
+  },
+  "mag_prime_blueprint": {
+    "id": "54a73e65e779893a797fff82",
+    "zh": "Mag Prime 蓝图",
+    "en": "Mag Prime Blueprint"
+  },
+  "frost_prime_systems_blueprint": {
+    "id": "54a73e65e779893a797fff79",
+    "zh": "Frost Prime 系统 蓝图",
+    "en": "Frost Prime Systems Blueprint"
+  },
+  "helios_prime_cerebrum": {
+    "id": "58b57068eb26db5c31192115",
+    "zh": "赫利俄斯 Prime 头部",
+    "en": "Helios Prime Cerebrum"
+  },
+  "paris_prime_lower_limb": {
+    "id": "54a73e65e779893a797fff54",
+    "zh": "帕里斯 Prime 下弓臂",
+    "en": "Paris Prime Lower Limb"
+  },
+  "equinox_prime_chassis_blueprint": {
+    "id": "5ca28670fc2db2035eae05a1",
+    "zh": "Equinox Prime 机体 蓝图",
+    "en": "Equinox Prime Chassis Blueprint"
+  },
+  "stradavar_prime_blueprint": {
+    "id": "5ca28670fc2db2035eae05a7",
+    "zh": "斯特拉迪瓦 Prime 蓝图",
+    "en": "Stradavar Prime Blueprint"
+  },
+  "titania_prime_neuroptics_blueprint": {
+    "id": "5e839494267539077b0dd6b8",
+    "zh": "Titania Prime 头部神经光元 蓝图",
+    "en": "Titania Prime Neuroptics Blueprint"
+  },
+  "pangolin_prime_blade": {
+    "id": "5e839494267539077b0dd6ba",
+    "zh": "鲮鲤剑 Prime 刀刃",
+    "en": "Pangolin Prime Blade"
+  },
+  "titania_prime_blueprint": {
+    "id": "5e839495267539077b0dd6cc",
+    "zh": "Titania Prime 蓝图",
+    "en": "Titania Prime Blueprint"
+  },
+  "banshee_prime_blueprint": {
+    "id": "58b57068eb26db5c3119210a",
+    "zh": "Banshee Prime 蓝图",
+    "en": "Banshee Prime Blueprint"
+  },
+  "valkyr_prime_chassis_blueprint": {
+    "id": "58358a092c2ada0047b386f8",
+    "zh": "Valkyr Prime 机体 蓝图",
+    "en": "Valkyr Prime Chassis Blueprint"
+  },
+  "cernos_prime_blueprint": {
+    "id": "583580d52c2ada003badef85",
+    "zh": "西诺斯 Prime 蓝图",
+    "en": "Cernos Prime Blueprint"
+  },
+  "cernos_prime_lower_limb": {
+    "id": "583580e12c2ada003badef86",
+    "zh": "西诺斯 Prime 下弓臂",
+    "en": "Cernos Prime Lower Limb"
+  },
+  "cernos_prime_upper_limb": {
+    "id": "583580f42c2ada003badef87",
+    "zh": "西诺斯 Prime 上弓臂",
+    "en": "Cernos Prime Upper Limb"
+  },
+  "cernos_prime_grip": {
+    "id": "583580fb2c2ada003badef88",
+    "zh": "西诺斯 Prime 弓身",
+    "en": "Cernos Prime Grip"
+  },
+  "burston_prime_barrel": {
+    "id": "54a73e65e779893a797fff39",
+    "zh": "伯斯顿 Prime 枪管",
+    "en": "Burston Prime Barrel"
+  },
+  "volt_prime_systems_blueprint": {
+    "id": "55158ce0e7798915f4c95b78",
+    "zh": "Volt Prime 系统 蓝图",
+    "en": "Volt Prime Systems Blueprint"
+  },
+  "dakra_prime_blade": {
+    "id": "54a73e65e779893a797fff3d",
+    "zh": "达克拉 Prime 刀刃",
+    "en": "Dakra Prime Blade"
+  },
+  "glaive_prime_disc": {
+    "id": "54a73e65e779893a797fff45",
+    "zh": "战刃 Prime 圆盘",
+    "en": "Glaive Prime Disc"
+  },
+  "hydroid_prime_systems_blueprint": {
+    "id": "59a48b625cd9938cfede703b",
+    "zh": "Hydroid Prime 系统 蓝图",
+    "en": "Hydroid Prime Systems Blueprint"
+  },
+  "latron_prime_receiver": {
+    "id": "54a73e65e779893a797fff4b",
+    "zh": "拉特昂 Prime 枪机",
+    "en": "Latron Prime Receiver"
+  },
+  "latron_prime_stock": {
+    "id": "54a73e65e779893a797fff4c",
+    "zh": "拉特昂 Prime 枪托",
+    "en": "Latron Prime Stock"
+  },
+  "lex_prime_barrel": {
+    "id": "54a73e65e779893a797fff4d",
+    "zh": "雷克斯 Prime 枪管",
+    "en": "Lex Prime Barrel"
+  },
+  "sybaris_prime_receiver": {
+    "id": "592dd262011e88f094afec84",
+    "zh": "席芭莉丝 Prime 枪机",
+    "en": "Sybaris Prime Receiver"
+  },
+  "inaros_prime_chassis_blueprint": {
+    "id": "5f0deab69f527b024d48f056",
+    "zh": "Inaros Prime 机体 蓝图",
+    "en": "Inaros Prime Chassis Blueprint"
+  },
+  "inaros_prime_neuroptics_blueprint": {
+    "id": "5f0deab69f527b024d48f057",
+    "zh": "Inaros Prime 头部神经光元 蓝图",
+    "en": "Inaros Prime Neuroptics Blueprint"
+  },
+  "inaros_prime_blueprint": {
+    "id": "5f0deab79f527b024d48f058",
+    "zh": "Inaros Prime 蓝图",
+    "en": "Inaros Prime Blueprint"
+  },
+  "inaros_prime_systems_blueprint": {
+    "id": "5f0deab79f527b024d48f059",
+    "zh": "Inaros Prime 系统 蓝图",
+    "en": "Inaros Prime Systems Blueprint"
+  },
+  "panthera_prime_stock": {
+    "id": "5f0e0fdc9f527b0285718f17",
+    "zh": "猎豹 Prime 枪托",
+    "en": "Panthera Prime Stock"
+  },
+  "karyst_prime_handle": {
+    "id": "5f0e0fdc9f527b0285718f18",
+    "zh": "凯洛斯特 Prime 握柄",
+    "en": "Karyst Prime Handle"
+  },
+  "panthera_prime_barrel": {
+    "id": "5f0e0fdd9f527b0285718f1b",
+    "zh": "猎豹 Prime 枪管",
+    "en": "Panthera Prime Barrel"
+  },
+  "panthera_prime_receiver": {
+    "id": "5f0e0fdd9f527b0285718f1c",
+    "zh": "猎豹 Prime 枪机",
+    "en": "Panthera Prime Receiver"
+  },
+  "panthera_prime_blueprint": {
+    "id": "5f0e0fdd9f527b0285718f1d",
+    "zh": "猎豹 Prime 蓝图",
+    "en": "Panthera Prime Blueprint"
+  },
+  "karyst_prime_blueprint": {
+    "id": "5f0e0fde9f527b0285718f1e",
+    "zh": "凯洛斯特 Prime 蓝图",
+    "en": "Karyst Prime Blueprint"
+  },
+  "karyst_prime_blade": {
+    "id": "5f0e0fde9f527b0285718f1f",
+    "zh": "凯洛斯特 Prime 刀刃",
+    "en": "Karyst Prime Blade"
+  },
+  "braton_prime_stock": {
+    "id": "54a73e65e779893a797fff35",
+    "zh": "布莱顿 Prime 枪托",
+    "en": "Braton Prime Stock"
+  },
+  "dakra_prime_blueprint": {
+    "id": "54a73e65e779893a797fff3e",
+    "zh": "达克拉 Prime 蓝图",
+    "en": "Dakra Prime Blueprint"
+  },
+  "glaive_prime_blueprint": {
+    "id": "54a73e65e779893a797fff44",
+    "zh": "战刃 Prime 蓝图",
+    "en": "Glaive Prime Blueprint"
+  },
+  "akstiletto_prime_link": {
+    "id": "573b80590ec44a47787a6918",
+    "zh": "史提托双枪 Prime 连接器",
+    "en": "Akstiletto Prime Link"
+  },
+  "oberon_prime_blueprint": {
+    "id": "592dd262011e88f094afec7d",
+    "zh": "Oberon Prime 蓝图",
+    "en": "Oberon Prime Blueprint"
+  },
+  "cernos_prime_string": {
+    "id": "583580fd2c2ada003badef89",
+    "zh": "西诺斯 Prime 弓弦",
+    "en": "Cernos Prime String"
+  },
+  "valkyr_prime_blueprint": {
+    "id": "583589fd2c2ada0047b386f6",
+    "zh": "Valkyr Prime 蓝图",
+    "en": "Valkyr Prime Blueprint"
+  },
+  "venka_prime_blades": {
+    "id": "58358e1c2c2ada00655a4ef6",
+    "zh": "凯旋之爪 Prime 爪刃",
+    "en": "Venka Prime Blades"
+  },
+  "odonata_prime_blueprint": {
+    "id": "5527a26de77989205156b2b7",
+    "zh": "陨蜓 Prime 蓝图",
+    "en": "Odonata Prime Blueprint"
+  },
+  "saryn_prime_neuroptics_blueprint": {
+    "id": "56c3bbdb5d2f0202da32e93c",
+    "zh": "Saryn Prime 头部神经光元 蓝图",
+    "en": "Saryn Prime Neuroptics Blueprint"
+  },
+  "nami_skyla_prime_blade": {
+    "id": "59a5cd4d5cd9938cfede7041",
+    "zh": "海波斯库拉对剑 Prime 刀刃",
+    "en": "Nami Skyla Prime Blade"
+  },
+  "kronen_prime_handle": {
+    "id": "5ab167b7b2b6a80475780fb5",
+    "zh": "皇家拐刃 Prime 握柄",
+    "en": "Kronen Prime Handle"
+  },
+  "boar_prime_receiver": {
+    "id": "54a73e65e779893a797fff2c",
+    "zh": "野猪 Prime 枪机",
+    "en": "Boar Prime Receiver"
+  },
+  "boar_prime_stock": {
+    "id": "54a73e65e779893a797fff2d",
+    "zh": "野猪 Prime 枪托",
+    "en": "Boar Prime Stock"
+  },
+  "kogake_prime_boot": {
+    "id": "5a311f84c2c9e90dfff475e4",
+    "zh": "科加基 Prime 靴子",
+    "en": "Kogake Prime Boot"
+  },
+  "akbolto_prime_link": {
+    "id": "5a311f84c2c9e90dfff475f3",
+    "zh": "螺钉双枪 Prime 连接器",
+    "en": "Akbolto Prime Link"
+  },
+  "akbolto_prime_barrel": {
+    "id": "5a311f85c2c9e90dfff475f7",
+    "zh": "螺钉双枪 Prime 枪管",
+    "en": "Akbolto Prime Barrel"
+  },
+  "sicarus_prime_blueprint": {
+    "id": "54a73e65e779893a797fff5f",
+    "zh": "暗杀者 Prime 蓝图",
+    "en": "Sicarus Prime Blueprint"
+  },
+  "fang_prime_blueprint": {
+    "id": "54a73e65e779893a797fff41",
+    "zh": "狼牙 Prime 蓝图",
+    "en": "Fang Prime Blueprint"
+  },
+  "vauban_prime_chassis_blueprint": {
+    "id": "573b7fc20ec44a47787a690e",
+    "zh": "Vauban Prime 机体 蓝图",
+    "en": "Vauban Prime Chassis Blueprint"
+  },
+  "latron_prime_blueprint": {
+    "id": "54a73e65e779893a797fff4a",
+    "zh": "拉特昂 Prime 蓝图",
+    "en": "Latron Prime Blueprint"
+  },
+  "braton_prime_blueprint": {
+    "id": "54a73e65e779893a797fff33",
+    "zh": "布莱顿 Prime 蓝图",
+    "en": "Braton Prime Blueprint"
+  },
+  "nikana_prime_hilt": {
+    "id": "56c3bbf85d2f0202da32e942",
+    "zh": "侍刃 Prime 握柄",
+    "en": "Nikana Prime Hilt"
+  },
+  "valkyr_prime_systems_blueprint": {
+    "id": "58358a0c2c2ada0047b386f9",
+    "zh": "Valkyr Prime 系统 蓝图",
+    "en": "Valkyr Prime Systems Blueprint"
+  },
+  "venka_prime_gauntlet": {
+    "id": "58358e1b2c2ada00655a4ef5",
+    "zh": "凯旋之爪 Prime 手套",
+    "en": "Venka Prime Gauntlet"
+  },
+  "akbronco_prime_blueprint": {
+    "id": "54a73e65e779893a797fff22",
+    "zh": "野马双枪 Prime 蓝图",
+    "en": "Akbronco Prime Blueprint"
+  },
+  "euphona_prime_receiver": {
+    "id": "58b57068eb26db5c31192111",
+    "zh": "悦音 Prime 枪机",
+    "en": "Euphona Prime Receiver"
+  },
+  "carrier_prime_systems": {
+    "id": "559daad8e779897b4f59525f",
+    "zh": "搬运者 Prime 系统",
+    "en": "Carrier Prime Systems"
+  },
+  "spira_prime_blueprint": {
+    "id": "56c3bc025d2f0202da32e944",
+    "zh": "旋刃飞刀 Prime 蓝图",
+    "en": "Spira Prime Blueprint"
+  },
+  "helios_prime_systems": {
+    "id": "58b57068eb26db5c31192117",
+    "zh": "赫利俄斯 Prime 系统",
+    "en": "Helios Prime Systems"
+  },
+  "mirage_prime_systems_blueprint": {
+    "id": "5a2feeb1c2c9e90cbdaa23d2",
+    "zh": "Mirage Prime 系统 蓝图",
+    "en": "Mirage Prime Systems Blueprint"
+  },
+  "mirage_prime_blueprint": {
+    "id": "5a2feeb2c2c9e90cbdaa23d4",
+    "zh": "Mirage Prime 蓝图",
+    "en": "Mirage Prime Blueprint"
+  },
+  "fragor_prime_head": {
+    "id": "573b80280ec44a47787a6913",
+    "zh": "重击巨锤 Prime 锤头",
+    "en": "Fragor Prime Head"
+  },
+  "vectis_prime_blueprint": {
+    "id": "559daae8e779897b56bee133",
+    "zh": "守望者 Prime 蓝图",
+    "en": "Vectis Prime Blueprint"
+  },
+  "tekko_prime_blade": {
+    "id": "5d93ca117ea27b0a87566f79",
+    "zh": "铁钩手甲 Prime 刀刃",
+    "en": "Tekko Prime Blade"
+  },
+  "tekko_prime_blueprint": {
+    "id": "5d93ca127ea27b0a87566f7c",
+    "zh": "铁钩手甲 Prime 蓝图",
+    "en": "Tekko Prime Blueprint"
+  },
+  "nezha_prime_blueprint": {
+    "id": "5f986cf99dbdce024971b0b7",
+    "zh": "Nezha Prime 蓝图",
+    "en": "Nezha Prime Blueprint"
+  },
+  "guandao_prime_blueprint": {
+    "id": "5f986cf99dbdce024971b0bb",
+    "zh": "关刀 Prime 蓝图",
+    "en": "Guandao Prime Blueprint"
+  },
+  "mirage_prime_chassis_blueprint": {
+    "id": "5a2feeb2c2c9e90cbdaa23d5",
+    "zh": "Mirage Prime 机体 蓝图",
+    "en": "Mirage Prime Chassis Blueprint"
+  },
+  "kogake_prime_blueprint": {
+    "id": "5a311f84c2c9e90dfff475e5",
+    "zh": "科加基 Prime 蓝图",
+    "en": "Kogake Prime Blueprint"
+  },
+  "sybaris_prime_stock": {
+    "id": "592dd262011e88f094afec83",
+    "zh": "席芭莉丝 Prime 枪托",
+    "en": "Sybaris Prime Stock"
+  },
+  "gram_prime_blueprint": {
+    "id": "5baa8bbf4567de01ac283495",
+    "zh": "格拉姆 Prime 蓝图",
+    "en": "Gram Prime Blueprint"
+  },
+  "spira_prime_pouch": {
+    "id": "56c3bc115d2f0202da32e946",
+    "zh": "旋刃飞刀 Prime 镖袋",
+    "en": "Spira Prime Pouch"
+  },
+  "fragor_prime_blueprint": {
+    "id": "573b801c0ec44a47787a6911",
+    "zh": "重击巨锤 Prime 蓝图",
+    "en": "Fragor Prime Blueprint"
+  },
+  "fragor_prime_handle": {
+    "id": "573b80230ec44a47787a6912",
+    "zh": "重击巨锤 Prime 握柄",
+    "en": "Fragor Prime Handle"
+  },
+  "vauban_prime_systems_blueprint": {
+    "id": "573d0efa336297b2dfca2909",
+    "zh": "Vauban Prime 系统 蓝图",
+    "en": "Vauban Prime Systems Blueprint"
+  },
+  "carrier_prime_cerebrum": {
+    "id": "559daacae779897b47b74c13",
+    "zh": "搬运者 Prime 头部",
+    "en": "Carrier Prime Cerebrum"
+  },
+  "saryn_prime_chassis_blueprint": {
+    "id": "56c3bbe45d2f0202da32e93e",
+    "zh": "Saryn Prime 机体 蓝图",
+    "en": "Saryn Prime Chassis Blueprint"
+  },
+  "tiberon_prime_receiver": {
+    "id": "5ab167b8b2b6a80475780fc6",
+    "zh": "狂鲨 Prime 枪机",
+    "en": "Tiberon Prime Receiver"
+  },
+  "boltor_prime_barrel": {
+    "id": "54a73e65e779893a797fff2e",
+    "zh": "螺钉步枪 Prime 枪管",
+    "en": "Boltor Prime Barrel"
+  },
+  "braton_prime_receiver": {
+    "id": "54a73e65e779893a797fff34",
+    "zh": "布莱顿 Prime 枪机",
+    "en": "Braton Prime Receiver"
+  },
+  "saryn_prime_systems_blueprint": {
+    "id": "56c3bbe05d2f0202da32e93d",
+    "zh": "Saryn Prime 系统 蓝图",
+    "en": "Saryn Prime Systems Blueprint"
+  },
+  "nikana_prime_blueprint": {
+    "id": "56c3bbee5d2f0202da32e940",
+    "zh": "侍刃 Prime 蓝图",
+    "en": "Nikana Prime Blueprint"
+  },
+  "nikana_prime_blade": {
+    "id": "56c3bbf45d2f0202da32e941",
+    "zh": "侍刃 Prime 刀刃",
+    "en": "Nikana Prime Blade"
+  },
+  "zephyr_prime_neuroptics_blueprint": {
+    "id": "5ab1570db2b6a8044d5137c1",
+    "zh": "Zephyr Prime 头部神经光元 蓝图",
+    "en": "Zephyr Prime Neuroptics Blueprint"
+  },
+  "kronen_prime_blueprint": {
+    "id": "5ab167b7b2b6a80475780fad",
+    "zh": "皇家拐刃 Prime 蓝图",
+    "en": "Kronen Prime Blueprint"
+  },
+  "tiberon_prime_barrel": {
+    "id": "5ab167b7b2b6a80475780fb1",
+    "zh": "狂鲨 Prime 枪管",
+    "en": "Tiberon Prime Barrel"
+  },
+  "kronen_prime_blade": {
+    "id": "5ab167b9b2b6a80475780fd1",
+    "zh": "皇家拐刃 Prime 刀刃",
+    "en": "Kronen Prime Blade"
   },
   "mirage_prime_neuroptics_blueprint": {
     "id": "5a2feeb2c2c9e90cbdaa23d6",
     "zh": "Mirage Prime 头部神经光元 蓝图",
     "en": "Mirage Prime Neuroptics Blueprint"
+  },
+  "ballistica_prime_upper_limb": {
+    "id": "59a5cd4d5cd9938cfede7043",
+    "zh": "布里斯提卡 Prime 上弓臂",
+    "en": "Ballistica Prime Upper Limb"
+  },
+  "nami_skyla_prime_blueprint": {
+    "id": "59a5c2565cd9938cfede703f",
+    "zh": "海波斯库拉对剑 Prime 蓝图",
+    "en": "Nami Skyla Prime Blueprint"
+  },
+  "akjagara_prime_link": {
+    "id": "5c196fb496037800ddadac1a",
+    "zh": "觉醒双枪 Prime 连接器",
+    "en": "Akjagara Prime Link"
+  },
+  "stradavar_prime_barrel": {
+    "id": "5ca2866ffc2db2035eae059b",
+    "zh": "斯特拉迪瓦 Prime 枪管",
+    "en": "Stradavar Prime Barrel"
+  },
+  "stradavar_prime_stock": {
+    "id": "5ca28670fc2db2035eae05a4",
+    "zh": "斯特拉迪瓦 Prime 枪托",
+    "en": "Stradavar Prime Stock"
+  },
+  "odonata_prime_wings_blueprint": {
+    "id": "5527a280e779892059574ca9",
+    "zh": "陨蜓 Prime 机翼 蓝图",
+    "en": "Odonata Prime Wings Blueprint"
+  },
+  "tiberon_prime_stock": {
+    "id": "5ab167b8b2b6a80475780fb8",
+    "zh": "狂鲨 Prime 枪托",
+    "en": "Tiberon Prime Stock"
+  },
+  "akjagara_prime_barrel": {
+    "id": "5c196fac96037800ddadac12",
+    "zh": "觉醒双枪 Prime 枪管",
+    "en": "Akjagara Prime Barrel"
+  },
+  "rubico_prime_receiver": {
+    "id": "5baa8bbf4567de01ac283494",
+    "zh": "绝路 Prime 枪机",
+    "en": "Rubico Prime Receiver"
+  },
+  "galatine_prime_blade": {
+    "id": "57bc9c99e506eb45ea25145c",
+    "zh": "迦伦提恩 Prime 刀刃",
+    "en": "Galatine Prime Blade"
+  },
+  "rubico_prime_stock": {
+    "id": "5baa8bbf4567de01ac283498",
+    "zh": "绝路 Prime 枪托",
+    "en": "Rubico Prime Stock"
+  },
+  "nekros_prime_blueprint": {
+    "id": "57bcb14ce506eb45ea25145e",
+    "zh": "Nekros Prime 蓝图",
+    "en": "Nekros Prime Blueprint"
+  },
+  "trinity_prime_systems_blueprint": {
+    "id": "561536a1b66f836f854b966a",
+    "zh": "Trinity Prime 系统 蓝图",
+    "en": "Trinity Prime Systems Blueprint"
+  },
+  "titania_prime_chassis_blueprint": {
+    "id": "5e839493267539077b0dd698",
+    "zh": "Titania Prime 机体 蓝图",
+    "en": "Titania Prime Chassis Blueprint"
+  },
+  "corinth_prime_stock": {
+    "id": "5e839493267539077b0dd69a",
+    "zh": "科林斯 Prime 枪托",
+    "en": "Corinth Prime Stock"
   },
   "corinth_prime_blueprint": {
     "id": "5e839493267539077b0dd69e",
@@ -2014,960 +1529,40 @@
     "zh": "Titania Prime 系统 蓝图",
     "en": "Titania Prime Systems Blueprint"
   },
-  "rubico_prime_receiver": {
-    "id": "5baa8bbf4567de01ac283494",
-    "zh": "绝路 Prime 枪机",
-    "en": "Rubico Prime Receiver"
-  },
-  "tekko_prime_blade": {
-    "id": "5d93ca117ea27b0a87566f79",
-    "zh": "铁钩手甲 Prime 刀刃",
-    "en": "Tekko Prime Blade"
-  },
-  "tenora_prime_receiver": {
-    "id": "6036214f0a372600fd5614d1",
-    "zh": "双簧管 Prime 枪机",
-    "en": "Tenora Prime Receiver"
-  },
-  "equinox_prime_neuroptics_blueprint": {
-    "id": "5ca28670fc2db2035eae05a5",
-    "zh": "Equinox Prime 头部神经光元 蓝图",
-    "en": "Equinox Prime Neuroptics Blueprint"
-  },
-  "odonata_prime_systems_blueprint": {
-    "id": "5527a288e77989205f31e525",
-    "zh": "陨蜓 Prime 系统 蓝图",
-    "en": "Odonata Prime Systems Blueprint"
-  },
-  "vauban_prime_chassis_blueprint": {
-    "id": "573b7fc20ec44a47787a690e",
-    "zh": "Vauban Prime 机体 蓝图",
-    "en": "Vauban Prime Chassis Blueprint"
-  },
-  "volt_prime_neuroptics_blueprint": {
-    "id": "55158cd0e7798915e9d64c1e",
-    "zh": "Volt Prime 头部神经光元 蓝图",
-    "en": "Volt Prime Neuroptics Blueprint"
-  },
-  "venka_prime_gauntlet": {
-    "id": "58358e1b2c2ada00655a4ef5",
-    "zh": "凯旋之爪 Prime 手套",
-    "en": "Venka Prime Gauntlet"
-  },
-  "valkyr_prime_systems_blueprint": {
-    "id": "58358a0c2c2ada0047b386f9",
-    "zh": "Valkyr Prime 系统 蓝图",
-    "en": "Valkyr Prime Systems Blueprint"
-  },
-  "volnus_prime_handle": {
-    "id": "60ad4a1bf1904300d012c6f9",
-    "zh": "创伤 Prime 握柄",
-    "en": "Volnus Prime Handle"
-  },
-  "titania_prime_blueprint": {
-    "id": "5e839495267539077b0dd6cc",
-    "zh": "Titania Prime 蓝图",
-    "en": "Titania Prime Blueprint"
-  },
-  "astilla_prime_stock": {
-    "id": "60ad4a1cf1904300d012c70b",
-    "zh": "碎裂者 Prime 枪托",
-    "en": "Astilla Prime Stock"
-  },
-  "velox_prime_barrel": {
-    "id": "663267c5e85cac3856c86db7",
-    "zh": "逐电 Prime 枪管",
-    "en": "Velox Prime Barrel"
-  },
-  "xaku_prime_chassis_blueprint": {
-    "id": "673516acdb3ac2cfade14a73",
-    "zh": "Xaku Prime 机体 蓝图",
-    "en": "Xaku Prime Chassis Blueprint"
-  },
-  "venato_prime_blade": {
-    "id": "68add0fa731e63abe79a5d1d",
-    "zh": "脉纹 Prime 刀刃",
-    "en": "Venato Prime Blade"
-  },
-  "voruna_prime_blueprint": {
-    "id": "69d6766fb3984cc97e24174d",
-    "zh": "Voruna Prime 蓝图",
-    "en": "Voruna Prime Blueprint"
-  },
-  "valkyr_prime_chassis_blueprint": {
-    "id": "58358a092c2ada0047b386f8",
-    "zh": "Valkyr Prime 机体 蓝图",
-    "en": "Valkyr Prime Chassis Blueprint"
-  },
-  "tigris_prime_receiver": {
-    "id": "57bc9c84e506eb45ea251458",
-    "zh": "猛虎 Prime 枪机",
-    "en": "Tigris Prime Receiver"
-  },
-  "silva_and_aegis_prime_blueprint": {
-    "id": "592dd262011e88f094afec87",
-    "zh": "席瓦 & 神盾 Prime 蓝图",
-    "en": "Silva & Aegis Prime Blueprint"
-  },
-  "valkyr_prime_blueprint": {
-    "id": "583589fd2c2ada0047b386f6",
-    "zh": "Valkyr Prime 蓝图",
-    "en": "Valkyr Prime Blueprint"
-  },
-  "volt_prime_chassis_blueprint": {
-    "id": "55158cd9e7798915ee6bd13f",
-    "zh": "Volt Prime 机体 蓝图",
-    "en": "Volt Prime Chassis Blueprint"
-  },
-  "spira_prime_blade": {
-    "id": "56c3bc0c5d2f0202da32e945",
-    "zh": "旋刃飞刀 Prime 刀刃",
-    "en": "Spira Prime Blade"
-  },
-  "saryn_prime_neuroptics_blueprint": {
-    "id": "56c3bbdb5d2f0202da32e93c",
-    "zh": "Saryn Prime 头部神经光元 蓝图",
-    "en": "Saryn Prime Neuroptics Blueprint"
-  },
-  "wukong_prime_blueprint": {
-    "id": "5d21ce46f4604c012d1e0c12",
-    "zh": "Wukong Prime 蓝图",
-    "en": "Wukong Prime Blueprint"
-  },
-  "wisp_prime_blueprint": {
-    "id": "64c2aa1666456704eba6ba4a",
-    "zh": "Wisp Prime 蓝图",
-    "en": "Wisp Prime Blueprint"
-  },
-  "hildryn_prime_neuroptics_blueprint": {
-    "id": "641263e07d179f02100c6d46",
-    "zh": "Hildryn Prime 头部神经光元 蓝图",
-    "en": "Hildryn Prime Neuroptics Blueprint"
-  },
-  "fulmin_prime_barrel": {
-    "id": "64c2aa1466456704eba6ba32",
-    "zh": "雷霆 Prime 枪管",
-    "en": "Fulmin Prime Barrel"
-  },
-  "yareli_prime_systems_blueprint": {
-    "id": "682dfa9835715d4f3e9c64ea",
-    "zh": "Yareli Prime 系统 蓝图",
-    "en": "Yareli Prime Systems Blueprint"
-  },
-  "yareli_prime_neuroptics_blueprint": {
-    "id": "682dfa9835715d4f3e9c64e8",
-    "zh": "Yareli Prime 头部神经光元 蓝图",
-    "en": "Yareli Prime Neuroptics Blueprint"
-  },
-  "akarius_prime_link": {
-    "id": "65a7fca4ed5b0d2e3eb462cd",
-    "zh": "阿利乌双枪 Prime 连接器",
-    "en": "Akarius Prime Link"
-  },
-  "kompressa_prime_blueprint": {
-    "id": "682dfb8835715d4f3e9c64f4",
-    "zh": "卡帕压力枪 Prime 蓝图",
-    "en": "Kompressa Prime Blueprint"
-  },
-  "vadarya_prime_barrel": {
-    "id": "68add07d731e63abe79a5d17",
-    "zh": "瓦德雅 Prime 枪管",
-    "en": "Vadarya Prime Barrel"
-  },
-  "sevagoth_prime_blueprint": {
-    "id": "66c6080266bbb2aedca6957c",
-    "zh": "Sevagoth Prime 蓝图",
-    "en": "Sevagoth Prime Blueprint"
-  },
-  "zakti_prime_blueprint": {
-    "id": "5f986cf99dbdce024971b0b9",
-    "zh": "毒芽 Prime 蓝图",
-    "en": "Zakti Prime Blueprint"
-  },
-  "zylok_prime_blueprint": {
-    "id": "6530694622c7fd9770508549",
-    "zh": "席尔火枪 Prime 蓝图",
-    "en": "Zylok Prime Blueprint"
-  },
-  "vectis_prime_blueprint": {
-    "id": "559daae8e779897b56bee133",
-    "zh": "守望者 Prime 蓝图",
-    "en": "Vectis Prime Blueprint"
-  },
-  "akstiletto_prime_blueprint": {
-    "id": "573b80450ec44a47787a6915",
-    "zh": "史提托双枪 Prime 蓝图",
-    "en": "Akstiletto Prime Blueprint"
-  },
-  "yareli_prime_chassis_blueprint": {
-    "id": "682dfa9835715d4f3e9c64e9",
-    "zh": "Yareli Prime 机体 蓝图",
-    "en": "Yareli Prime Chassis Blueprint"
-  },
-  "akarius_prime_receiver": {
-    "id": "65a7fca4ed5b0d2e3eb462cc",
-    "zh": "阿利乌双枪 Prime 枪机",
-    "en": "Akarius Prime Receiver"
-  },
-  "acceltra_prime_barrel": {
-    "id": "65a7fcc4ed5b0d2e3eb462d0",
-    "zh": "迅发电浆炮 Prime 枪管",
-    "en": "Acceltra Prime Barrel"
-  },
-  "grendel_prime_chassis_blueprint": {
-    "id": "653060f332327ba8746da747",
-    "zh": "Grendel Prime 机体 蓝图",
-    "en": "Grendel Prime Chassis Blueprint"
-  },
-  "steflos_prime_receiver": {
-    "id": "6ab3f232626e0c6df7f6c9b5",
-    "zh": "石晶之花 Prime 枪机",
-    "en": "Steflos Prime Receiver"
-  },
-  "dual_zoren_prime_blueprint": {
-    "id": "67acd913125398d92c8bb4e6",
-    "zh": "佐伦双斧 Prime 蓝图",
-    "en": "Dual Zoren Prime Blueprint"
-  },
-  "akjagara_prime_barrel": {
-    "id": "5c196fac96037800ddadac12",
-    "zh": "觉醒双枪 Prime 枪管",
-    "en": "Akjagara Prime Barrel"
-  },
-  "akbolto_prime_barrel": {
-    "id": "5a311f85c2c9e90dfff475f7",
-    "zh": "螺钉双枪 Prime 枪管",
-    "en": "Akbolto Prime Barrel"
-  },
-  "astilla_prime_barrel": {
-    "id": "60ad4a1cf1904300d012c707",
-    "zh": "碎裂者 Prime 枪管",
-    "en": "Astilla Prime Barrel"
-  },
-  "sevagoth_prime_systems_blueprint": {
-    "id": "66c6080366bbb2aedca6957f",
-    "zh": "Sevagoth Prime 系统 蓝图",
-    "en": "Sevagoth Prime Systems Blueprint"
-  },
-  "boar_prime_stock": {
-    "id": "54a73e65e779893a797fff2d",
-    "zh": "野猪 Prime 枪托",
-    "en": "Boar Prime Stock"
-  },
-  "rhino_prime_neuroptics_blueprint": {
-    "id": "54a73e65e779893a797fff6f",
-    "zh": "Rhino Prime 头部神经光元 蓝图",
-    "en": "Rhino Prime Neuroptics Blueprint"
-  },
-  "boltor_prime_receiver": {
-    "id": "54a73e65e779893a797fff30",
-    "zh": "螺钉步枪 Prime 枪机",
-    "en": "Boltor Prime Receiver"
-  },
-  "ankyros_prime_blueprint": {
-    "id": "54a73e65e779893a797fff25",
-    "zh": "甲龙双拳 Prime 蓝图",
-    "en": "Ankyros Prime Blueprint"
-  },
-  "phantasma_prime_receiver": {
-    "id": "633e2e6cf570d10793afb824",
-    "zh": "幻离子 Prime 枪机",
-    "en": "Phantasma Prime Receiver"
-  },
-  "tigris_prime_stock": {
-    "id": "57bc9c84e506eb45ea251456",
-    "zh": "猛虎 Prime 枪托",
-    "en": "Tigris Prime Stock"
-  },
-  "scindo_prime_blueprint": {
-    "id": "54a73e65e779893a797fff5c",
-    "zh": "分裂斩斧 Prime 蓝图",
-    "en": "Scindo Prime Blueprint"
-  },
-  "boltor_prime_blueprint": {
-    "id": "54a73e65e779893a797fff2f",
-    "zh": "螺钉步枪 Prime 蓝图",
-    "en": "Boltor Prime Blueprint"
-  },
-  "nyx_prime_blueprint": {
-    "id": "54a73e65e779893a797fff72",
-    "zh": "Nyx Prime 蓝图",
-    "en": "Nyx Prime Blueprint"
-  },
-  "aksomati_prime_barrel": {
-    "id": "5df955141456970150510f2a",
-    "zh": "轻灵月神双枪 Prime 枪管",
-    "en": "Aksomati Prime Barrel"
-  },
-  "tipedo_prime_blueprint": {
-    "id": "5ca28670fc2db2035eae059f",
-    "zh": "提佩多 Prime 蓝图",
-    "en": "Tipedo Prime Blueprint"
-  },
-  "carrier_prime_cerebrum": {
-    "id": "559daacae779897b47b74c13",
-    "zh": "搬运者 Prime 头部",
-    "en": "Carrier Prime Cerebrum"
-  },
-  "kavasa_prime_band": {
-    "id": "56153734b66f836f976f5501",
-    "zh": "喀婆萨 Prime 项圈带",
-    "en": "Kavasa Prime Band"
-  },
-  "nova_prime_neuroptics_blueprint": {
-    "id": "54a73e65e779893a797fff68",
-    "zh": "Nova Prime 头部神经光元 蓝图",
-    "en": "Nova Prime Neuroptics Blueprint"
-  },
-  "gauss_prime_chassis_blueprint": {
-    "id": "65a7fc5aed5b0d2e3eb462b5",
-    "zh": "Gauss Prime 机体 蓝图",
-    "en": "Gauss Prime Chassis Blueprint"
-  },
-  "perigale_prime_receiver": {
-    "id": "69d6770cb3984cc97e241755",
-    "zh": "月面狂风 Prime 枪机",
-    "en": "Perigale Prime Receiver"
-  },
-  "cedo_prime_blueprint": {
-    "id": "67acd8fb125398d92c8bb4e0",
-    "zh": "塞多 Prime 蓝图",
-    "en": "Cedo Prime Blueprint"
-  },
-  "kestrel_prime_blade": {
-    "id": "6939aaca5d9ebda239125d34",
-    "zh": "红隼 Prime 刀刃",
-    "en": "Kestrel Prime Blade"
-  },
-  "corufell_prime_stock": {
-    "id": "6ab3f279626e0c6df7f6c9bb",
-    "zh": "闪劫 Prime 枪托",
-    "en": "Corufell Prime Stock"
-  },
-  "yareli_prime_blueprint": {
-    "id": "682dfa9835715d4f3e9c64e7",
-    "zh": "Yareli Prime 蓝图",
-    "en": "Yareli Prime Blueprint"
-  },
-  "chroma_prime_neuroptics_blueprint": {
-    "id": "5ba9f2024567de01415f6389",
-    "zh": "Chroma Prime 头部神经光元 蓝图",
-    "en": "Chroma Prime Neuroptics Blueprint"
-  },
-  "helios_prime_blueprint": {
-    "id": "58b57068eb26db5c31192118",
-    "zh": "赫利俄斯 Prime 蓝图",
-    "en": "Helios Prime Blueprint"
-  },
-  "silva_and_aegis_prime_hilt": {
-    "id": "592dd262011e88f094afec89",
-    "zh": "席瓦 & 神盾 Prime 握柄",
-    "en": "Silva & Aegis Prime Hilt"
-  },
-  "valkyr_prime_neuroptics_blueprint": {
-    "id": "58358a062c2ada0047b386f7",
-    "zh": "Valkyr Prime 头部神经光元 蓝图",
-    "en": "Valkyr Prime Neuroptics Blueprint"
-  },
-  "spira_prime_blueprint": {
-    "id": "56c3bc025d2f0202da32e944",
-    "zh": "旋刃飞刀 Prime 蓝图",
-    "en": "Spira Prime Blueprint"
-  },
-  "mesa_prime_blueprint": {
-    "id": "5c182b739603780081b09a55",
-    "zh": "Mesa Prime 蓝图",
-    "en": "Mesa Prime Blueprint"
-  },
-  "dethcube_prime_blueprint": {
-    "id": "5d93ca117ea27b0a87566f6a",
-    "zh": "死亡魔方 Prime 蓝图",
-    "en": "Dethcube Prime Blueprint"
+  "atlas_prime_systems_blueprint": {
+    "id": "5d9385b17ea27b0a28fd75ba",
+    "zh": "Atlas Prime 系统 蓝图",
+    "en": "Atlas Prime Systems Blueprint"
+  },
+  "atlas_prime_neuroptics_blueprint": {
+    "id": "5d9385b27ea27b0a28fd75bb",
+    "zh": "Atlas Prime 头部神经光元 蓝图",
+    "en": "Atlas Prime Neuroptics Blueprint"
   },
   "atlas_prime_blueprint": {
     "id": "5d9385b27ea27b0a28fd75bc",
     "zh": "Atlas Prime 蓝图",
     "en": "Atlas Prime Blueprint"
   },
-  "dethcube_prime_cerebrum": {
-    "id": "5d93ca107ea27b0a87566f62",
-    "zh": "死亡魔方 Prime 头部",
-    "en": "Dethcube Prime Cerebrum"
-  },
-  "ivara_prime_neuroptics_blueprint": {
-    "id": "5df8b0ab1456970087cd9b01",
-    "zh": "Ivara Prime 头部神经光元 蓝图",
-    "en": "Ivara Prime Neuroptics Blueprint"
-  },
-  "zakti_prime_barrel": {
-    "id": "5f986cf99dbdce024971b0bd",
-    "zh": "毒芽 Prime 枪管",
-    "en": "Zakti Prime Barrel"
-  },
-  "mesa_prime_systems_blueprint": {
-    "id": "5c182b749603780081b09a56",
-    "zh": "Mesa Prime 系统 蓝图",
-    "en": "Mesa Prime Systems Blueprint"
-  },
-  "redeemer_prime_blade": {
-    "id": "5c196fad96037800ddadac14",
-    "zh": "救赎者 Prime 刀刃",
-    "en": "Redeemer Prime Blade"
-  },
-  "nagantaka_prime_stock": {
-    "id": "6242037666a58f0108c3d485",
-    "zh": "噬蛇弩 Prime 枪托",
-    "en": "Nagantaka Prime Stock"
-  },
-  "daikyu_prime_grip": {
-    "id": "682dfb5735715d4f3e9c64f0",
-    "zh": "大久和弓 Prime 弓身",
-    "en": "Daikyu Prime Grip"
-  },
-  "rhino_prime_chassis_blueprint": {
-    "id": "54a73e65e779893a797fff78",
-    "zh": "Rhino Prime 机体 蓝图",
-    "en": "Rhino Prime Chassis Blueprint"
-  },
-  "boltor_prime_barrel": {
-    "id": "54a73e65e779893a797fff2e",
-    "zh": "螺钉步枪 Prime 枪管",
-    "en": "Boltor Prime Barrel"
-  },
-  "epitaph_prime_receiver": {
-    "id": "66c60c2766bbb2aedca695a6",
-    "zh": "葬铭 Prime 枪机",
-    "en": "Epitaph Prime Receiver"
-  },
-  "venato_prime_blueprint": {
-    "id": "68add0fa731e63abe79a5d1c",
-    "zh": "脉纹 Prime 蓝图",
-    "en": "Venato Prime Blueprint"
-  },
-  "reaper_prime_handle": {
-    "id": "54a73e65e779893a797fff5a",
-    "zh": "收割者 Prime 握柄",
-    "en": "Reaper Prime Handle"
-  },
-  "glaive_prime_blueprint": {
-    "id": "54a73e65e779893a797fff44",
-    "zh": "战刃 Prime 蓝图",
-    "en": "Glaive Prime Blueprint"
-  },
-  "frost_prime_chassis_blueprint": {
-    "id": "54a73e65e779893a797fff7d",
-    "zh": "Frost Prime 机体 蓝图",
-    "en": "Frost Prime Chassis Blueprint"
-  },
-  "gunsen_prime_blade": {
-    "id": "64c2aa1566456704eba6ba3f",
-    "zh": "军扇 Prime 刀刃",
-    "en": "Gunsen Prime Blade"
-  },
-  "gyre_prime_neuroptics_blueprint": {
-    "id": "6939aa435d9ebda239125d27",
-    "zh": "Gyre Prime 头部神经光元 蓝图",
-    "en": "Gyre Prime Neuroptics Blueprint"
-  },
-  "frost_prime_systems_blueprint": {
-    "id": "54a73e65e779893a797fff79",
-    "zh": "Frost Prime 系统 蓝图",
-    "en": "Frost Prime Systems Blueprint"
-  },
-  "loki_prime_chassis_blueprint": {
-    "id": "54a73e65e779893a797fff75",
-    "zh": "Loki Prime 机体 蓝图",
-    "en": "Loki Prime Chassis Blueprint"
-  },
-  "bo_prime_blueprint": {
-    "id": "54a73e65e779893a797fff27",
-    "zh": "玻之武杖 Prime 蓝图",
-    "en": "Bo Prime Blueprint"
-  },
-  "wyrm_prime_cerebrum": {
-    "id": "54ca4329e779891a21d036bd",
-    "zh": "蛟龙 Prime 头部",
-    "en": "Wyrm Prime Cerebrum"
-  },
-  "latron_prime_stock": {
-    "id": "54a73e65e779893a797fff4c",
-    "zh": "拉特昂 Prime 枪托",
-    "en": "Latron Prime Stock"
-  },
-  "guandao_prime_handle": {
-    "id": "5f986cf99dbdce024971b0bc",
-    "zh": "关刀 Prime 握柄",
-    "en": "Guandao Prime Handle"
-  },
-  "titania_prime_neuroptics_blueprint": {
-    "id": "5e839494267539077b0dd6b8",
-    "zh": "Titania Prime 头部神经光元 蓝图",
-    "en": "Titania Prime Neuroptics Blueprint"
-  },
-  "grendel_prime_blueprint": {
-    "id": "653060f332327ba8746da745",
-    "zh": "Grendel Prime 蓝图",
-    "en": "Grendel Prime Blueprint"
-  },
-  "oberon_prime_blueprint": {
-    "id": "592dd262011e88f094afec7d",
-    "zh": "Oberon Prime 蓝图",
-    "en": "Oberon Prime Blueprint"
-  },
-  "hystrix_prime_receiver": {
-    "id": "62d3494075156700ce450df7",
-    "zh": "豪猪 Prime 枪机",
-    "en": "Hystrix Prime Receiver"
-  },
-  "ivara_prime_chassis_blueprint": {
-    "id": "5df8b0ab1456970087cd9b02",
-    "zh": "Ivara Prime 机体 蓝图",
-    "en": "Ivara Prime Chassis Blueprint"
-  },
-  "kompressa_prime_barrel": {
-    "id": "682dfb8835715d4f3e9c64f5",
-    "zh": "卡帕压力枪 Prime 枪管",
-    "en": "Kompressa Prime Barrel"
-  },
-  "kogake_prime_gauntlet": {
-    "id": "5a311f85c2c9e90dfff475f6",
-    "zh": "科加基 Prime 拳套",
-    "en": "Kogake Prime Gauntlet"
-  },
-  "soma_prime_receiver": {
-    "id": "54a73e65e779893a797fff63",
-    "zh": "月神 Prime 枪机",
-    "en": "Soma Prime Receiver"
-  },
-  "khora_prime_blueprint": {
-    "id": "62d3494075156700ce450df5",
-    "zh": "Khora Prime 蓝图",
-    "en": "Khora Prime Blueprint"
-  },
-  "guandao_prime_blueprint": {
-    "id": "5f986cf99dbdce024971b0bb",
-    "zh": "关刀 Prime 蓝图",
-    "en": "Guandao Prime Blueprint"
-  },
-  "tekko_prime_blueprint": {
-    "id": "5d93ca127ea27b0a87566f7c",
-    "zh": "铁钩手甲 Prime 蓝图",
-    "en": "Tekko Prime Blueprint"
-  },
-  "lavos_prime_systems_blueprint": {
-    "id": "67acd945125398d92c8bb4ee",
-    "zh": "Lavos Prime 系统 蓝图",
-    "en": "Lavos Prime Systems Blueprint"
-  },
-  "alternox_prime_barrel": {
-    "id": "6939aa8b5d9ebda239125d2d",
-    "zh": "电幻步枪 Prime 枪管",
-    "en": "Alternox Prime Barrel"
-  },
-  "perigale_prime_blueprint": {
-    "id": "69d6770ab3984cc97e241753",
-    "zh": "月面狂风 Prime 蓝图",
-    "en": "Perigale Prime Blueprint"
-  },
-  "mag_prime_blueprint": {
-    "id": "54a73e65e779893a797fff82",
-    "zh": "Mag Prime 蓝图",
-    "en": "Mag Prime Blueprint"
-  },
-  "soma_prime_blueprint": {
-    "id": "54a73e65e779893a797fff62",
-    "zh": "月神 Prime 蓝图",
-    "en": "Soma Prime Blueprint"
-  },
-  "soma_prime_barrel": {
-    "id": "54a73e65e779893a797fff61",
-    "zh": "月神 Prime 枪管",
-    "en": "Soma Prime Barrel"
-  },
-  "dakra_prime_handle": {
-    "id": "54a73e65e779893a797fff3f",
-    "zh": "达克拉 Prime 握柄",
-    "en": "Dakra Prime Handle"
-  },
-  "stradavar_prime_barrel": {
-    "id": "5ca2866ffc2db2035eae059b",
-    "zh": "斯特拉迪瓦 Prime 枪管",
-    "en": "Stradavar Prime Barrel"
-  },
-  "euphona_prime_barrel": {
-    "id": "58b57068eb26db5c3119210f",
-    "zh": "悦音 Prime 枪管",
-    "en": "Euphona Prime Barrel"
-  },
-  "reaper_prime_blade": {
-    "id": "54a73e65e779893a797fff58",
-    "zh": "收割者 Prime 刀刃",
-    "en": "Reaper Prime Blade"
-  },
-  "nova_prime_chassis_blueprint": {
-    "id": "54a73e65e779893a797fff69",
-    "zh": "Nova Prime 机体 蓝图",
-    "en": "Nova Prime Chassis Blueprint"
-  },
-  "ninkondi_prime_handle": {
-    "id": "5d21ce45f4604c012d1e0c10",
-    "zh": "降灵追猎者 Prime 握柄",
-    "en": "Ninkondi Prime Handle"
-  },
-  "baruuk_prime_chassis_blueprint": {
-    "id": "639a8d9374b02f003889eb71",
-    "zh": "Baruuk Prime 机体 蓝图",
-    "en": "Baruuk Prime Chassis Blueprint"
-  },
-  "trumna_prime_stock": {
-    "id": "673516c9db3ac2cfade14a7a",
-    "zh": "灭杀者 Prime 枪托",
-    "en": "Trumna Prime Stock"
-  },
-  "nautilus_prime_blueprint": {
-    "id": "66c60c9066bbb2aedca695a9",
-    "zh": "鹦鹉螺 Prime 蓝图",
-    "en": "Nautilus Prime Blueprint"
-  },
-  "quassus_prime_blueprint": {
-    "id": "673516dedb3ac2cfade14a7d",
-    "zh": "威震武扇 Prime 蓝图",
-    "en": "Quassus Prime Blueprint"
-  },
-  "nekros_prime_systems_blueprint": {
-    "id": "57bc9a40e506eb45ea251454",
-    "zh": "Nekros Prime 系统 蓝图",
-    "en": "Nekros Prime Systems Blueprint"
-  },
-  "oberon_prime_neuroptics_blueprint": {
-    "id": "592dd262011e88f094afec7e",
-    "zh": "Oberon Prime 头部神经光元 蓝图",
-    "en": "Oberon Prime Neuroptics Blueprint"
-  },
-  "ballistica_prime_receiver": {
-    "id": "59a5cd4d5cd9938cfede7046",
-    "zh": "布里斯提卡 Prime 枪机",
-    "en": "Ballistica Prime Receiver"
-  },
-  "panthera_prime_barrel": {
-    "id": "5f0e0fdd9f527b0285718f1b",
-    "zh": "猎豹 Prime 枪管",
-    "en": "Panthera Prime Barrel"
-  },
-  "phantasma_prime_barrel": {
-    "id": "633e2e6bf570d10793afb81b",
-    "zh": "幻离子 Prime 枪管",
-    "en": "Phantasma Prime Barrel"
-  },
-  "quassus_prime_blade": {
-    "id": "673516e0db3ac2cfade14a7f",
-    "zh": "威震武扇 Prime 刀刃",
-    "en": "Quassus Prime Blade"
-  },
-  "afentis_prime_handle": {
-    "id": "6a330f5c58b60af8cd1a0d11",
-    "zh": "圣英 Prime 握柄",
-    "en": "Afentis Prime Handle"
-  },
-  "revenant_prime_blueprint": {
-    "id": "633e2e6cf570d10793afb827",
-    "zh": "Revenant Prime 蓝图",
-    "en": "Revenant Prime Blueprint"
-  },
-  "stradavar_prime_blueprint": {
-    "id": "5ca28670fc2db2035eae05a7",
-    "zh": "斯特拉迪瓦 Prime 蓝图",
-    "en": "Stradavar Prime Blueprint"
-  },
-  "strun_prime_blueprint": {
-    "id": "6139101930dd5b004b7f909f",
-    "zh": "斯特朗 Prime 蓝图",
-    "en": "Strun Prime Blueprint"
-  },
-  "saryn_prime_chassis_blueprint": {
-    "id": "56c3bbe45d2f0202da32e93e",
-    "zh": "Saryn Prime 机体 蓝图",
-    "en": "Saryn Prime Chassis Blueprint"
-  },
-  "styanax_prime_neuroptics_blueprint": {
-    "id": "6a330f3f58b60af8cd1a0d09",
-    "zh": "Styanax Prime 头部神经光元 蓝图",
-    "en": "Styanax Prime Neuroptics Blueprint"
-  },
-  "citrine_prime_systems_blueprint": {
-    "id": "6ab3f1c0626e0c6df7f6c9b1",
-    "zh": "Citrine Prime 系统 蓝图",
-    "en": "Citrine Prime Systems Blueprint"
-  },
-  "silva_and_aegis_prime_guard": {
-    "id": "592dd262011e88f094afec88",
-    "zh": "席瓦 & 神盾 Prime 护手",
-    "en": "Silva & Aegis Prime Guard"
-  },
-  "dual_keres_prime_handle": {
-    "id": "62d3494075156700ce450df3",
-    "zh": "凯瑞斯双刀 Prime 握柄",
-    "en": "Dual Keres Prime Handle"
-  },
-  "tiberon_prime_stock": {
-    "id": "5ab167b8b2b6a80475780fb8",
-    "zh": "狂鲨 Prime 枪托",
-    "en": "Tiberon Prime Stock"
-  },
-  "tenora_prime_barrel": {
-    "id": "603621500a372600fd5614d6",
-    "zh": "双簧管 Prime 枪管",
-    "en": "Tenora Prime Barrel"
-  },
-  "vectis_prime_receiver": {
-    "id": "559daaefe779897b5a2d3551",
-    "zh": "守望者 Prime 枪机",
-    "en": "Vectis Prime Receiver"
-  },
-  "voruna_prime_systems_blueprint": {
-    "id": "69d67675b3984cc97e241750",
-    "zh": "Voruna Prime 系统 蓝图",
-    "en": "Voruna Prime Systems Blueprint"
-  },
-  "caliban_prime_blueprint": {
-    "id": "68adcffe731e63abe79a5d10",
-    "zh": "Caliban Prime 蓝图",
-    "en": "Caliban Prime Blueprint"
-  },
-  "vauban_prime_systems_blueprint": {
-    "id": "573d0efa336297b2dfca2909",
-    "zh": "Vauban Prime 系统 蓝图",
-    "en": "Vauban Prime Systems Blueprint"
-  },
-  "vauban_prime_neuroptics_blueprint": {
-    "id": "573b7fc80ec44a47787a690f",
-    "zh": "Vauban Prime 头部神经光元 蓝图",
-    "en": "Vauban Prime Neuroptics Blueprint"
-  },
-  "carrier_prime_blueprint": {
-    "id": "559daac1e779897b4253a85e",
-    "zh": "搬运者 Prime 蓝图",
-    "en": "Carrier Prime Blueprint"
-  },
-  "wisp_prime_chassis_blueprint": {
-    "id": "64c2aa1466456704eba6ba2d",
-    "zh": "Wisp Prime 机体 蓝图",
-    "en": "Wisp Prime Chassis Blueprint"
-  },
-  "xaku_prime_blueprint": {
-    "id": "673516aadb3ac2cfade14a71",
-    "zh": "Xaku Prime 蓝图",
-    "en": "Xaku Prime Blueprint"
-  },
-  "zephyr_prime_systems_blueprint": {
-    "id": "5ab1570db2b6a8044d5137c4",
-    "zh": "Zephyr Prime 系统 蓝图",
-    "en": "Zephyr Prime Systems Blueprint"
-  },
-  "okina_prime_handle": {
-    "id": "663268d1e85cac3856c86dbf",
-    "zh": "翁 Prime 握柄",
-    "en": "Okina Prime Handle"
-  },
-  "akarius_prime_blueprint": {
-    "id": "65a7fca4ed5b0d2e3eb462ca",
-    "zh": "阿利乌双枪 Prime 蓝图",
-    "en": "Akarius Prime Blueprint"
-  },
-  "afentis_prime_blade": {
-    "id": "6a330f5b58b60af8cd1a0d10",
-    "zh": "圣英 Prime 刀刃",
-    "en": "Afentis Prime Blade"
-  },
-  "voruna_prime_neuroptics_blueprint": {
-    "id": "69d67671b3984cc97e24174e",
-    "zh": "Voruna Prime 头部神经光元 蓝图",
-    "en": "Voruna Prime Neuroptics Blueprint"
-  },
-  "nidus_prime_systems_blueprint": {
-    "id": "6139101a30dd5b004b7f90a8",
-    "zh": "Nidus Prime 系统 蓝图",
-    "en": "Nidus Prime Systems Blueprint"
-  },
-  "mag_prime_chassis_blueprint": {
-    "id": "54a73e65e779893a797fff83",
-    "zh": "Mag Prime 机体 蓝图",
-    "en": "Mag Prime Chassis Blueprint"
-  },
-  "ember_prime_chassis_blueprint": {
-    "id": "54a73e65e779893a797fff7e",
-    "zh": "Ember Prime 机体 蓝图",
-    "en": "Ember Prime Chassis Blueprint"
-  },
-  "banshee_prime_chassis_blueprint": {
-    "id": "58b57068eb26db5c3119210c",
-    "zh": "Banshee Prime 机体 蓝图",
-    "en": "Banshee Prime Chassis Blueprint"
-  },
-  "scindo_prime_handle": {
-    "id": "54a73e65e779893a797fff5d",
-    "zh": "分裂斩斧 Prime 握柄",
-    "en": "Scindo Prime Handle"
-  },
-  "daikyu_prime_upper_limb": {
-    "id": "682dfb5635715d4f3e9c64ef",
-    "zh": "大久和弓 Prime 上弓臂",
-    "en": "Daikyu Prime Upper Limb"
-  },
-  "citrine_prime_blueprint": {
-    "id": "6ab3f1b9626e0c6df7f6c9ae",
-    "zh": "Citrine Prime 蓝图",
-    "en": "Citrine Prime Blueprint"
-  },
-  "corvas_prime_barrel": {
-    "id": "6242037666a58f0108c3d47f",
-    "zh": "黑鸦 Prime 枪管",
-    "en": "Corvas Prime Barrel"
-  },
-  "steflos_prime_stock": {
-    "id": "6ab3f235626e0c6df7f6c9b7",
-    "zh": "石晶之花 Prime 枪托",
-    "en": "Steflos Prime Stock"
-  },
-  "wyrm_prime_systems": {
-    "id": "54ca4337e779891a2e3fbc83",
-    "zh": "蛟龙 Prime 系统",
-    "en": "Wyrm Prime Systems"
-  },
-  "equinox_prime_systems_blueprint": {
-    "id": "5ca28670fc2db2035eae05a0",
-    "zh": "Equinox Prime 系统 蓝图",
-    "en": "Equinox Prime Systems Blueprint"
-  },
-  "sarofang_prime_blueprint": {
-    "id": "69d67750b3984cc97e241759",
-    "zh": "沙罗之牙 Prime 蓝图",
-    "en": "Sarofang Prime Blueprint"
-  },
-  "gyre_prime_systems_blueprint": {
-    "id": "6939aa455d9ebda239125d29",
-    "zh": "Gyre Prime 系统 蓝图",
-    "en": "Gyre Prime Systems Blueprint"
-  },
-  "frost_prime_blueprint": {
-    "id": "54a73e65e779893a797fff80",
-    "zh": "Frost Prime 蓝图",
-    "en": "Frost Prime Blueprint"
-  },
-  "sicarus_prime_barrel": {
-    "id": "54a73e65e779893a797fff5e",
-    "zh": "暗杀者 Prime 枪管",
-    "en": "Sicarus Prime Barrel"
-  },
-  "ember_prime_neuroptics_blueprint": {
-    "id": "54a73e65e779893a797fff6d",
-    "zh": "Ember Prime 头部神经光元 蓝图",
-    "en": "Ember Prime Neuroptics Blueprint"
-  },
-  "boar_prime_blueprint": {
-    "id": "54a73e65e779893a797fff2b",
-    "zh": "野猪 Prime 蓝图",
-    "en": "Boar Prime Blueprint"
-  },
-  "kestrel_prime_grip": {
-    "id": "6939aac95d9ebda239125d33",
-    "zh": "红隼 Prime 握把",
-    "en": "Kestrel Prime Grip"
-  },
-  "athodai_prime_blueprint": {
-    "id": "6a330f9f58b60af8cd1a0d14",
-    "zh": "阿索代 Prime 蓝图",
-    "en": "Athodai Prime Blueprint"
-  },
-  "ankyros_prime_gauntlet": {
-    "id": "54a73e65e779893a797fff26",
-    "zh": "甲龙双拳 Prime 拳套",
-    "en": "Ankyros Prime Gauntlet"
-  },
-  "nyx_prime_neuroptics_blueprint": {
-    "id": "54a73e65e779893a797fff71",
-    "zh": "Nyx Prime 头部神经光元 蓝图",
-    "en": "Nyx Prime Neuroptics Blueprint"
-  },
-  "loki_prime_neuroptics_blueprint": {
-    "id": "54a73e65e779893a797fff70",
-    "zh": "Loki Prime 头部神经光元 蓝图",
-    "en": "Loki Prime Neuroptics Blueprint"
-  },
-  "panthera_prime_receiver": {
-    "id": "5f0e0fdd9f527b0285718f1c",
-    "zh": "猎豹 Prime 枪机",
-    "en": "Panthera Prime Receiver"
-  },
-  "rubico_prime_blueprint": {
-    "id": "5baa8bbf4567de01ac283499",
-    "zh": "绝路 Prime 蓝图",
-    "en": "Rubico Prime Blueprint"
-  },
-  "tiberon_prime_barrel": {
-    "id": "5ab167b7b2b6a80475780fb1",
-    "zh": "狂鲨 Prime 枪管",
-    "en": "Tiberon Prime Barrel"
+  "dethcube_prime_systems": {
+    "id": "5d93ca117ea27b0a87566f6e",
+    "zh": "死亡魔方 Prime 系统",
+    "en": "Dethcube Prime Systems"
   },
   "limbo_prime_blueprint": {
     "id": "5b2987aaeb069f0536234276",
     "zh": "Limbo Prime 蓝图",
     "en": "Limbo Prime Blueprint"
   },
-  "vadarya_prime_blueprint": {
-    "id": "68add07d731e63abe79a5d16",
-    "zh": "瓦德雅 Prime 蓝图",
-    "en": "Vadarya Prime Blueprint"
+  "destreza_prime_blueprint": {
+    "id": "5b2985e3eb069f04ea65b0fb",
+    "zh": "技巧之剑 Prime 蓝图",
+    "en": "Destreza Prime Blueprint"
   },
-  "corufell_prime_blueprint": {
-    "id": "6ab3f278626e0c6df7f6c9ba",
-    "zh": "闪劫 Prime 蓝图",
-    "en": "Corufell Prime Blueprint"
-  },
-  "styanax_prime_chassis_blueprint": {
-    "id": "6a330f4158b60af8cd1a0d0a",
-    "zh": "Styanax Prime 机体 蓝图",
-    "en": "Styanax Prime Chassis Blueprint"
-  },
-  "athodai_prime_barrel": {
-    "id": "6a330fa158b60af8cd1a0d15",
-    "zh": "阿索代 Prime 枪管",
-    "en": "Athodai Prime Barrel"
-  },
-  "afentis_prime_barrel": {
-    "id": "6a330f5a58b60af8cd1a0d0f",
-    "zh": "圣英 Prime 枪管",
-    "en": "Afentis Prime Barrel"
-  },
-  "styanax_prime_systems_blueprint": {
-    "id": "6a330f4258b60af8cd1a0d0b",
-    "zh": "Styanax Prime 系统 蓝图",
-    "en": "Styanax Prime Systems Blueprint"
-  },
-  "corufell_prime_receiver": {
-    "id": "6ab3f27d626e0c6df7f6c9bd",
-    "zh": "闪劫 Prime 枪机",
-    "en": "Corufell Prime Receiver"
-  },
-  "citrine_prime_chassis_blueprint": {
-    "id": "6ab3f1bd626e0c6df7f6c9b0",
-    "zh": "Citrine Prime 机体 蓝图",
-    "en": "Citrine Prime Chassis Blueprint"
-  },
-  "bo_prime_handle": {
-    "id": "54a73e65e779893a797fff28",
-    "zh": "玻之武杖 Prime 握柄",
-    "en": "Bo Prime Handle"
-  },
-  "steflos_prime_blueprint": {
-    "id": "6ab3f230626e0c6df7f6c9b4",
-    "zh": "石晶之花 Prime 蓝图",
-    "en": "Steflos Prime Blueprint"
-  },
-  "zhuge_prime_barrel": {
-    "id": "5d21ce43f4604c012d1e0c0d",
-    "zh": "诸葛连弩 Prime 枪管",
-    "en": "Zhuge Prime Barrel"
+  "khra": {
+    "id": "5dbe9b097ea27b0ffe3ca26c",
+    "zh": "Khra",
+    "en": "Khra"
   },
   "lohk": {
     "id": "5dbe9b0b7ea27b0ffe3ca26e",
@@ -2979,60 +1574,1480 @@
     "zh": "Xata",
     "en": "Xata"
   },
-  "jahu": {
-    "id": "5dbe9b107ea27b0ffe3ca27c",
-    "zh": "Jahu",
-    "en": "Jahu"
+  "gram_prime_blade": {
+    "id": "5baa8bbf4567de01ac283496",
+    "zh": "格拉姆 Prime 刀刃",
+    "en": "Gram Prime Blade"
+  },
+  "limbo_prime_chassis_blueprint": {
+    "id": "5b2987abeb069f053623427a",
+    "zh": "Limbo Prime 机体 蓝图",
+    "en": "Limbo Prime Chassis Blueprint"
+  },
+  "spira_prime_blade": {
+    "id": "56c3bc0c5d2f0202da32e945",
+    "zh": "旋刃飞刀 Prime 刀刃",
+    "en": "Spira Prime Blade"
+  },
+  "lex_prime_receiver": {
+    "id": "54a73e65e779893a797fff4f",
+    "zh": "雷克斯 Prime 枪机",
+    "en": "Lex Prime Receiver"
+  },
+  "mesa_prime_neuroptics_blueprint": {
+    "id": "5c182b739603780081b09a54",
+    "zh": "Mesa Prime 头部神经光元 蓝图",
+    "en": "Mesa Prime Neuroptics Blueprint"
+  },
+  "redeemer_prime_handle": {
+    "id": "5c196fb096037800ddadac19",
+    "zh": "救赎者 Prime 握柄",
+    "en": "Redeemer Prime Handle"
+  },
+  "baza_prime_barrel": {
+    "id": "5df955131456970150510f27",
+    "zh": "苍鹰 Prime 枪管",
+    "en": "Baza Prime Barrel"
+  },
+  "aksomati_prime_barrel": {
+    "id": "5df955141456970150510f2a",
+    "zh": "轻灵月神双枪 Prime 枪管",
+    "en": "Aksomati Prime Barrel"
+  },
+  "zephyr_prime_systems_blueprint": {
+    "id": "5ab1570db2b6a8044d5137c4",
+    "zh": "Zephyr Prime 系统 蓝图",
+    "en": "Zephyr Prime Systems Blueprint"
+  },
+  "limbo_prime_neuroptics_blueprint": {
+    "id": "5b2987abeb069f0536234277",
+    "zh": "Limbo Prime 头部神经光元 蓝图",
+    "en": "Limbo Prime Neuroptics Blueprint"
+  },
+  "chroma_prime_blueprint": {
+    "id": "5ba9f2054567de01415f6390",
+    "zh": "Chroma Prime 蓝图",
+    "en": "Chroma Prime Blueprint"
   },
   "vome": {
     "id": "5dbe9b0e7ea27b0ffe3ca277",
     "zh": "Vome",
     "en": "Vome"
   },
-  "ris": {
-    "id": "5dbe9b127ea27b0ffe3ca282",
-    "zh": "Ris",
-    "en": "Ris"
-  },
   "fass": {
     "id": "5dbe9b0e7ea27b0ffe3ca278",
     "zh": "Fass",
     "en": "Fass"
+  },
+  "mesa_prime_systems_blueprint": {
+    "id": "5c182b749603780081b09a56",
+    "zh": "Mesa Prime 系统 蓝图",
+    "en": "Mesa Prime Systems Blueprint"
+  },
+  "mesa_prime_chassis_blueprint": {
+    "id": "5c182b749603780081b09a57",
+    "zh": "Mesa Prime 机体 蓝图",
+    "en": "Mesa Prime Chassis Blueprint"
+  },
+  "rubico_prime_blueprint": {
+    "id": "5baa8bbf4567de01ac283499",
+    "zh": "绝路 Prime 蓝图",
+    "en": "Rubico Prime Blueprint"
+  },
+  "trinity_prime_chassis_blueprint": {
+    "id": "5615369ab66f836f805c5a8b",
+    "zh": "Trinity Prime 机体 蓝图",
+    "en": "Trinity Prime Chassis Blueprint"
+  },
+  "jahu": {
+    "id": "5dbe9b107ea27b0ffe3ca27c",
+    "zh": "Jahu",
+    "en": "Jahu"
+  },
+  "ris": {
+    "id": "5dbe9b127ea27b0ffe3ca282",
+    "zh": "Ris",
+    "en": "Ris"
   },
   "netra": {
     "id": "5dbe9b127ea27b0ffe3ca283",
     "zh": "Netra",
     "en": "Netra"
   },
-  "khra": {
-    "id": "5dbe9b097ea27b0ffe3ca26c",
-    "zh": "Khra",
-    "en": "Khra"
+  "ivara_prime_blueprint": {
+    "id": "5df8b0aa1456970087cd9aff",
+    "zh": "Ivara Prime 蓝图",
+    "en": "Ivara Prime Blueprint"
   },
-  "ayatan_amber_star": {
-    "id": "57e91e5cc76eb74c087f492d",
-    "zh": "阿耶檀识琥珀星",
-    "en": "Ayatan Amber Star"
+  "aksomati_prime_blueprint": {
+    "id": "5df955141456970150510f28",
+    "zh": "轻灵月神双枪 Prime 蓝图",
+    "en": "Aksomati Prime Blueprint"
+  },
+  "nekros_prime_systems_blueprint": {
+    "id": "57bc9a40e506eb45ea251454",
+    "zh": "Nekros Prime 系统 蓝图",
+    "en": "Nekros Prime Systems Blueprint"
+  },
+  "chroma_prime_systems_blueprint": {
+    "id": "5ba9f2014567de01415f6387",
+    "zh": "Chroma Prime 系统 蓝图",
+    "en": "Chroma Prime Systems Blueprint"
+  },
+  "chroma_prime_chassis_blueprint": {
+    "id": "5ba9f2024567de01415f6388",
+    "zh": "Chroma Prime 机体 蓝图",
+    "en": "Chroma Prime Chassis Blueprint"
+  },
+  "chroma_prime_neuroptics_blueprint": {
+    "id": "5ba9f2024567de01415f6389",
+    "zh": "Chroma Prime 头部神经光元 蓝图",
+    "en": "Chroma Prime Neuroptics Blueprint"
+  },
+  "akjagara_prime_blueprint": {
+    "id": "5c196fad96037800ddadac13",
+    "zh": "觉醒双枪 Prime 蓝图",
+    "en": "Akjagara Prime Blueprint"
+  },
+  "galatine_prime_handle": {
+    "id": "57bc9c99e506eb45ea25145b",
+    "zh": "迦伦提恩 Prime 握柄",
+    "en": "Galatine Prime Handle"
+  },
+  "dual_kamas_prime_blade": {
+    "id": "561536deb66f836f8bbaca47",
+    "zh": "双短柄战镰 Prime 刀刃",
+    "en": "Dual Kamas Prime Blade"
+  },
+  "pangolin_prime_handle": {
+    "id": "5e839493267539077b0dd6a4",
+    "zh": "鲮鲤剑 Prime 握柄",
+    "en": "Pangolin Prime Handle"
+  },
+  "pangolin_prime_blueprint": {
+    "id": "5e839494267539077b0dd6a9",
+    "zh": "鲮鲤剑 Prime 蓝图",
+    "en": "Pangolin Prime Blueprint"
+  },
+  "corinth_prime_barrel": {
+    "id": "5e839494267539077b0dd6b4",
+    "zh": "科林斯 Prime 枪管",
+    "en": "Corinth Prime Barrel"
+  },
+  "corinth_prime_receiver": {
+    "id": "5e839494267539077b0dd6b5",
+    "zh": "科林斯 Prime 枪机",
+    "en": "Corinth Prime Receiver"
+  },
+  "guandao_prime_blade": {
+    "id": "5f986cf99dbdce024971b0b8",
+    "zh": "关刀 Prime 刀刃",
+    "en": "Guandao Prime Blade"
+  },
+  "zakti_prime_blueprint": {
+    "id": "5f986cf99dbdce024971b0b9",
+    "zh": "毒芽 Prime 蓝图",
+    "en": "Zakti Prime Blueprint"
+  },
+  "guandao_prime_handle": {
+    "id": "5f986cf99dbdce024971b0bc",
+    "zh": "关刀 Prime 握柄",
+    "en": "Guandao Prime Handle"
+  },
+  "zakti_prime_barrel": {
+    "id": "5f986cf99dbdce024971b0bd",
+    "zh": "毒芽 Prime 枪管",
+    "en": "Zakti Prime Barrel"
+  },
+  "nezha_prime_systems_blueprint": {
+    "id": "5f986cfa9dbdce024971b0be",
+    "zh": "Nezha Prime 系统 蓝图",
+    "en": "Nezha Prime Systems Blueprint"
+  },
+  "nezha_prime_chassis_blueprint": {
+    "id": "5f986cfa9dbdce024971b0bf",
+    "zh": "Nezha Prime 机体 蓝图",
+    "en": "Nezha Prime Chassis Blueprint"
+  },
+  "zakti_prime_receiver": {
+    "id": "5f986cfb9dbdce024971b0c0",
+    "zh": "毒芽 Prime 枪机",
+    "en": "Zakti Prime Receiver"
+  },
+  "nezha_prime_neuroptics_blueprint": {
+    "id": "5f986cfb9dbdce024971b0c1",
+    "zh": "Nezha Prime 头部神经光元 蓝图",
+    "en": "Nezha Prime Neuroptics Blueprint"
+  },
+  "octavia_prime_blueprint": {
+    "id": "6036214f0a372600fd5614cf",
+    "zh": "Octavia Prime 蓝图",
+    "en": "Octavia Prime Blueprint"
+  },
+  "tenora_prime_blueprint": {
+    "id": "6036214f0a372600fd5614d0",
+    "zh": "双簧管 Prime 蓝图",
+    "en": "Tenora Prime Blueprint"
+  },
+  "tenora_prime_receiver": {
+    "id": "6036214f0a372600fd5614d1",
+    "zh": "双簧管 Prime 枪机",
+    "en": "Tenora Prime Receiver"
+  },
+  "tenora_prime_stock": {
+    "id": "6036214f0a372600fd5614d3",
+    "zh": "双簧管 Prime 枪托",
+    "en": "Tenora Prime Stock"
+  },
+  "pandero_prime_barrel": {
+    "id": "6036214f0a372600fd5614d5",
+    "zh": "手鼓 Prime 枪管",
+    "en": "Pandero Prime Barrel"
+  },
+  "tenora_prime_barrel": {
+    "id": "603621500a372600fd5614d6",
+    "zh": "双簧管 Prime 枪管",
+    "en": "Tenora Prime Barrel"
+  },
+  "octavia_prime_chassis_blueprint": {
+    "id": "603621500a372600fd5614d7",
+    "zh": "Octavia Prime 机体 蓝图",
+    "en": "Octavia Prime Chassis Blueprint"
+  },
+  "octavia_prime_neuroptics_blueprint": {
+    "id": "603621500a372600fd5614d8",
+    "zh": "Octavia Prime 头部神经光元 蓝图",
+    "en": "Octavia Prime Neuroptics Blueprint"
+  },
+  "pandero_prime_receiver": {
+    "id": "603621500a372600fd5614d9",
+    "zh": "手鼓 Prime 枪机",
+    "en": "Pandero Prime Receiver"
+  },
+  "octavia_prime_systems_blueprint": {
+    "id": "603621500a372600fd5614da",
+    "zh": "Octavia Prime 系统 蓝图",
+    "en": "Octavia Prime Systems Blueprint"
+  },
+  "pandero_prime_blueprint": {
+    "id": "603621500a372600fd5614db",
+    "zh": "手鼓 Prime 蓝图",
+    "en": "Pandero Prime Blueprint"
+  },
+  "volnus_prime_handle": {
+    "id": "60ad4a1bf1904300d012c6f9",
+    "zh": "创伤 Prime 握柄",
+    "en": "Volnus Prime Handle"
+  },
+  "volnus_prime_head": {
+    "id": "60ad4a1bf1904300d012c6fa",
+    "zh": "创伤 Prime 锤头",
+    "en": "Volnus Prime Head"
+  },
+  "gara_prime_blueprint": {
+    "id": "60ad4a1bf1904300d012c6ff",
+    "zh": "Gara Prime 蓝图",
+    "en": "Gara Prime Blueprint"
+  },
+  "gara_prime_neuroptics_blueprint": {
+    "id": "60ad4a1cf1904300d012c702",
+    "zh": "Gara Prime 头部神经光元 蓝图",
+    "en": "Gara Prime Neuroptics Blueprint"
+  },
+  "gara_prime_systems_blueprint": {
+    "id": "60ad4a1cf1904300d012c703",
+    "zh": "Gara Prime 系统 蓝图",
+    "en": "Gara Prime Systems Blueprint"
+  },
+  "astilla_prime_blueprint": {
+    "id": "60ad4a1cf1904300d012c704",
+    "zh": "碎裂者 Prime 蓝图",
+    "en": "Astilla Prime Blueprint"
+  },
+  "astilla_prime_receiver": {
+    "id": "60ad4a1cf1904300d012c706",
+    "zh": "碎裂者 Prime 枪机",
+    "en": "Astilla Prime Receiver"
+  },
+  "astilla_prime_barrel": {
+    "id": "60ad4a1cf1904300d012c707",
+    "zh": "碎裂者 Prime 枪管",
+    "en": "Astilla Prime Barrel"
+  },
+  "astilla_prime_stock": {
+    "id": "60ad4a1cf1904300d012c70b",
+    "zh": "碎裂者 Prime 枪托",
+    "en": "Astilla Prime Stock"
+  },
+  "volnus_prime_blueprint": {
+    "id": "60ad4a1cf1904300d012c70c",
+    "zh": "创伤 Prime 蓝图",
+    "en": "Volnus Prime Blueprint"
+  },
+  "gara_prime_chassis_blueprint": {
+    "id": "60ad4a1df1904300d012c70e",
+    "zh": "Gara Prime 机体 蓝图",
+    "en": "Gara Prime Chassis Blueprint"
+  },
+  "nidus_prime_blueprint": {
+    "id": "6139101830dd5b004b7f9093",
+    "zh": "Nidus Prime 蓝图",
+    "en": "Nidus Prime Blueprint"
+  },
+  "strun_prime_blueprint": {
+    "id": "6139101930dd5b004b7f909f",
+    "zh": "斯特朗 Prime 蓝图",
+    "en": "Strun Prime Blueprint"
+  },
+  "magnus_prime_blueprint": {
+    "id": "6139101a30dd5b004b7f90a2",
+    "zh": "麦格努斯 Prime 蓝图",
+    "en": "Magnus Prime Blueprint"
+  },
+  "strun_prime_receiver": {
+    "id": "6139101a30dd5b004b7f90a4",
+    "zh": "斯特朗 Prime 枪机",
+    "en": "Strun Prime Receiver"
+  },
+  "strun_prime_barrel": {
+    "id": "6139101a30dd5b004b7f90a7",
+    "zh": "斯特朗 Prime 枪管",
+    "en": "Strun Prime Barrel"
+  },
+  "nidus_prime_systems_blueprint": {
+    "id": "6139101a30dd5b004b7f90a8",
+    "zh": "Nidus Prime 系统 蓝图",
+    "en": "Nidus Prime Systems Blueprint"
+  },
+  "strun_prime_stock": {
+    "id": "6139101a30dd5b004b7f90a9",
+    "zh": "斯特朗 Prime 枪托",
+    "en": "Strun Prime Stock"
+  },
+  "nidus_prime_neuroptics_blueprint": {
+    "id": "6139101a30dd5b004b7f90ac",
+    "zh": "Nidus Prime 头部神经光元 蓝图",
+    "en": "Nidus Prime Neuroptics Blueprint"
+  },
+  "nidus_prime_chassis_blueprint": {
+    "id": "6139101a30dd5b004b7f90ad",
+    "zh": "Nidus Prime 机体 蓝图",
+    "en": "Nidus Prime Chassis Blueprint"
+  },
+  "magnus_prime_receiver": {
+    "id": "6139101b30dd5b004b7f90ae",
+    "zh": "麦格努斯 Prime 枪机",
+    "en": "Magnus Prime Receiver"
+  },
+  "magnus_prime_barrel": {
+    "id": "6139101b30dd5b004b7f90af",
+    "zh": "麦格努斯 Prime 枪管",
+    "en": "Magnus Prime Barrel"
+  },
+  "scourge_prime_blade": {
+    "id": "61bb64fb3132ff00482b5fb8",
+    "zh": "祸根 Prime 刀刃",
+    "en": "Scourge Prime Blade"
+  },
+  "harrow_prime_blueprint": {
+    "id": "61bb64fc3132ff00482b5fba",
+    "zh": "Harrow Prime 蓝图",
+    "en": "Harrow Prime Blueprint"
+  },
+  "knell_prime_barrel": {
+    "id": "61bb64fd3132ff00482b5fc0",
+    "zh": "丧钟 Prime 枪管",
+    "en": "Knell Prime Barrel"
+  },
+  "harrow_prime_neuroptics_blueprint": {
+    "id": "61bb64fd3132ff00482b5fc4",
+    "zh": "Harrow Prime 头部神经光元 蓝图",
+    "en": "Harrow Prime Neuroptics Blueprint"
+  },
+  "scourge_prime_barrel": {
+    "id": "61bb64fd3132ff00482b5fc5",
+    "zh": "祸根 Prime 枪管",
+    "en": "Scourge Prime Barrel"
+  },
+  "knell_prime_blueprint": {
+    "id": "61bb64fd3132ff00482b5fc6",
+    "zh": "丧钟 Prime 蓝图",
+    "en": "Knell Prime Blueprint"
+  },
+  "harrow_prime_chassis_blueprint": {
+    "id": "61bb64fe3132ff00482b5fce",
+    "zh": "Harrow Prime 机体 蓝图",
+    "en": "Harrow Prime Chassis Blueprint"
+  },
+  "harrow_prime_systems_blueprint": {
+    "id": "61bb64fe3132ff00482b5fd2",
+    "zh": "Harrow Prime 系统 蓝图",
+    "en": "Harrow Prime Systems Blueprint"
+  },
+  "scourge_prime_handle": {
+    "id": "61bb64fe3132ff00482b5fd4",
+    "zh": "祸根 Prime 握柄",
+    "en": "Scourge Prime Handle"
+  },
+  "knell_prime_receiver": {
+    "id": "61bb64fe3132ff00482b5fd5",
+    "zh": "丧钟 Prime 枪机",
+    "en": "Knell Prime Receiver"
+  },
+  "scourge_prime_blueprint": {
+    "id": "61bb64fe3132ff00482b5fd6",
+    "zh": "祸根 Prime 蓝图",
+    "en": "Scourge Prime Blueprint"
+  },
+  "garuda_prime_chassis_blueprint": {
+    "id": "6242037666a58f0108c3d479",
+    "zh": "Garuda Prime 机体 蓝图",
+    "en": "Garuda Prime Chassis Blueprint"
+  },
+  "corvas_prime_barrel": {
+    "id": "6242037666a58f0108c3d47f",
+    "zh": "黑鸦 Prime 枪管",
+    "en": "Corvas Prime Barrel"
+  },
+  "corvas_prime_blueprint": {
+    "id": "6242037666a58f0108c3d480",
+    "zh": "黑鸦 Prime 蓝图",
+    "en": "Corvas Prime Blueprint"
+  },
+  "nagantaka_prime_receiver": {
+    "id": "6242037666a58f0108c3d481",
+    "zh": "噬蛇弩 Prime 枪机",
+    "en": "Nagantaka Prime Receiver"
+  },
+  "nagantaka_prime_blueprint": {
+    "id": "6242037666a58f0108c3d482",
+    "zh": "噬蛇弩 Prime 蓝图",
+    "en": "Nagantaka Prime Blueprint"
+  },
+  "corvas_prime_stock": {
+    "id": "6242037666a58f0108c3d484",
+    "zh": "黑鸦 Prime 枪托",
+    "en": "Corvas Prime Stock"
+  },
+  "nagantaka_prime_stock": {
+    "id": "6242037666a58f0108c3d485",
+    "zh": "噬蛇弩 Prime 枪托",
+    "en": "Nagantaka Prime Stock"
+  },
+  "garuda_prime_systems_blueprint": {
+    "id": "6242037666a58f0108c3d486",
+    "zh": "Garuda Prime 系统 蓝图",
+    "en": "Garuda Prime Systems Blueprint"
+  },
+  "corvas_prime_receiver": {
+    "id": "6242037766a58f0108c3d48a",
+    "zh": "黑鸦 Prime 枪机",
+    "en": "Corvas Prime Receiver"
+  },
+  "nagantaka_prime_barrel": {
+    "id": "6242037766a58f0108c3d48f",
+    "zh": "噬蛇弩 Prime 枪管",
+    "en": "Nagantaka Prime Barrel"
+  },
+  "garuda_prime_neuroptics_blueprint": {
+    "id": "6242037766a58f0108c3d492",
+    "zh": "Garuda Prime 头部神经光元 蓝图",
+    "en": "Garuda Prime Neuroptics Blueprint"
+  },
+  "garuda_prime_blueprint": {
+    "id": "6242037866a58f0108c3d497",
+    "zh": "Garuda Prime 蓝图",
+    "en": "Garuda Prime Blueprint"
+  },
+  "hystrix_prime_blueprint": {
+    "id": "62d3493f75156700ce450de7",
+    "zh": "豪猪 Prime 蓝图",
+    "en": "Hystrix Prime Blueprint"
+  },
+  "khora_prime_chassis_blueprint": {
+    "id": "62d3493f75156700ce450ded",
+    "zh": "Khora Prime 机体 蓝图",
+    "en": "Khora Prime Chassis Blueprint"
+  },
+  "dual_keres_prime_handle": {
+    "id": "62d3494075156700ce450df3",
+    "zh": "凯瑞斯双刀 Prime 握柄",
+    "en": "Dual Keres Prime Handle"
+  },
+  "khora_prime_blueprint": {
+    "id": "62d3494075156700ce450df5",
+    "zh": "Khora Prime 蓝图",
+    "en": "Khora Prime Blueprint"
+  },
+  "hystrix_prime_receiver": {
+    "id": "62d3494075156700ce450df7",
+    "zh": "豪猪 Prime 枪机",
+    "en": "Hystrix Prime Receiver"
+  },
+  "hystrix_prime_barrel": {
+    "id": "62d3494175156700ce450dfd",
+    "zh": "豪猪 Prime 枪管",
+    "en": "Hystrix Prime Barrel"
+  },
+  "khora_prime_neuroptics_blueprint": {
+    "id": "62d3494175156700ce450dff",
+    "zh": "Khora Prime 头部神经光元 蓝图",
+    "en": "Khora Prime Neuroptics Blueprint"
+  },
+  "dual_keres_prime_blueprint": {
+    "id": "62d3494175156700ce450e00",
+    "zh": "凯瑞斯双刀 Prime 蓝图",
+    "en": "Dual Keres Prime Blueprint"
+  },
+  "khora_prime_systems_blueprint": {
+    "id": "62d3494175156700ce450e04",
+    "zh": "Khora Prime 系统 蓝图",
+    "en": "Khora Prime Systems Blueprint"
+  },
+  "dual_keres_prime_blade": {
+    "id": "62d3494175156700ce450e05",
+    "zh": "凯瑞斯双刀 Prime 刀刃",
+    "en": "Dual Keres Prime Blade"
+  },
+  "tatsu_prime_blade": {
+    "id": "633e2e6af570d10793afb812",
+    "zh": "龙辰 Prime 刀刃",
+    "en": "Tatsu Prime Blade"
+  },
+  "revenant_prime_chassis_blueprint": {
+    "id": "633e2e6af570d10793afb815",
+    "zh": "Revenant Prime 机体 蓝图",
+    "en": "Revenant Prime Chassis Blueprint"
+  },
+  "revenant_prime_systems_blueprint": {
+    "id": "633e2e6af570d10793afb816",
+    "zh": "Revenant Prime 系统 蓝图",
+    "en": "Revenant Prime Systems Blueprint"
+  },
+  "tatsu_prime_blueprint": {
+    "id": "633e2e6af570d10793afb818",
+    "zh": "龙辰 Prime 蓝图",
+    "en": "Tatsu Prime Blueprint"
+  },
+  "phantasma_prime_barrel": {
+    "id": "633e2e6bf570d10793afb81b",
+    "zh": "幻离子 Prime 枪管",
+    "en": "Phantasma Prime Barrel"
+  },
+  "revenant_prime_neuroptics_blueprint": {
+    "id": "633e2e6bf570d10793afb81d",
+    "zh": "Revenant Prime 头部神经光元 蓝图",
+    "en": "Revenant Prime Neuroptics Blueprint"
+  },
+  "tatsu_prime_handle": {
+    "id": "633e2e6bf570d10793afb81e",
+    "zh": "龙辰 Prime 握柄",
+    "en": "Tatsu Prime Handle"
+  },
+  "phantasma_prime_blueprint": {
+    "id": "633e2e6bf570d10793afb820",
+    "zh": "幻离子 Prime 蓝图",
+    "en": "Phantasma Prime Blueprint"
+  },
+  "phantasma_prime_receiver": {
+    "id": "633e2e6cf570d10793afb824",
+    "zh": "幻离子 Prime 枪机",
+    "en": "Phantasma Prime Receiver"
+  },
+  "revenant_prime_blueprint": {
+    "id": "633e2e6cf570d10793afb827",
+    "zh": "Revenant Prime 蓝图",
+    "en": "Revenant Prime Blueprint"
+  },
+  "phantasma_prime_stock": {
+    "id": "633e2e6cf570d10793afb82a",
+    "zh": "幻离子 Prime 枪托",
+    "en": "Phantasma Prime Stock"
+  },
+  "baruuk_prime_chassis_blueprint": {
+    "id": "639a8d9374b02f003889eb71",
+    "zh": "Baruuk Prime 机体 蓝图",
+    "en": "Baruuk Prime Chassis Blueprint"
+  },
+  "baruuk_prime_blueprint": {
+    "id": "639a8d9374b02f003889eb77",
+    "zh": "Baruuk Prime 蓝图",
+    "en": "Baruuk Prime Blueprint"
+  },
+  "baruuk_prime_systems_blueprint": {
+    "id": "639a8d9374b02f003889eb7e",
+    "zh": "Baruuk Prime 系统 蓝图",
+    "en": "Baruuk Prime Systems Blueprint"
+  },
+  "baruuk_prime_neuroptics_blueprint": {
+    "id": "639a8d9474b02f003889eb81",
+    "zh": "Baruuk Prime 头部神经光元 蓝图",
+    "en": "Baruuk Prime Neuroptics Blueprint"
+  },
+  "cobra_and_crane_prime_guard": {
+    "id": "639a941c74b02f008887784a",
+    "zh": "眼镜蛇 & 鹤 Prime 护手",
+    "en": "Cobra & Crane Prime Guard"
+  },
+  "afuris_prime_barrel": {
+    "id": "639a941c74b02f008887784b",
+    "zh": "盗贼双枪 Prime 枪管",
+    "en": "Afuris Prime Barrel"
+  },
+  "afuris_prime_link": {
+    "id": "639a941d74b02f008887784d",
+    "zh": "盗贼双枪 Prime 连接器",
+    "en": "Afuris Prime Link"
+  },
+  "cobra_and_crane_prime_blueprint": {
+    "id": "639a941d74b02f008887784e",
+    "zh": "眼镜蛇 & 鹤 Prime 蓝图",
+    "en": "Cobra & Crane Prime Blueprint"
+  },
+  "afuris_prime_blueprint": {
+    "id": "639a941d74b02f008887784f",
+    "zh": "盗贼双枪 Prime 蓝图",
+    "en": "Afuris Prime Blueprint"
+  },
+  "cobra_and_crane_prime_blade": {
+    "id": "639a941d74b02f0088877850",
+    "zh": "眼镜蛇 & 鹤 Prime 刀刃",
+    "en": "Cobra & Crane Prime Blade"
+  },
+  "cobra_and_crane_prime_hilt": {
+    "id": "639a941d74b02f0088877851",
+    "zh": "眼镜蛇 & 鹤 Prime 握柄",
+    "en": "Cobra & Crane Prime Hilt"
+  },
+  "afuris_prime_receiver": {
+    "id": "639a941e74b02f0088877853",
+    "zh": "盗贼双枪 Prime 枪机",
+    "en": "Afuris Prime Receiver"
+  },
+  "hildryn_prime_blueprint": {
+    "id": "641263df7d179f02100c6d40",
+    "zh": "Hildryn Prime 蓝图",
+    "en": "Hildryn Prime Blueprint"
+  },
+  "hildryn_prime_systems_blueprint": {
+    "id": "641263e07d179f02100c6d41",
+    "zh": "Hildryn Prime 系统 蓝图",
+    "en": "Hildryn Prime Systems Blueprint"
+  },
+  "shade_prime_blueprint": {
+    "id": "641263e07d179f02100c6d42",
+    "zh": "阴影 Prime 蓝图",
+    "en": "Shade Prime Blueprint"
+  },
+  "shade_prime_systems": {
+    "id": "641263e07d179f02100c6d44",
+    "zh": "阴影 Prime 系统",
+    "en": "Shade Prime Systems"
+  },
+  "hildryn_prime_neuroptics_blueprint": {
+    "id": "641263e07d179f02100c6d46",
+    "zh": "Hildryn Prime 头部神经光元 蓝图",
+    "en": "Hildryn Prime Neuroptics Blueprint"
+  },
+  "larkspur_prime_barrel": {
+    "id": "641263e07d179f02100c6d47",
+    "zh": "翠雀 Prime 枪管",
+    "en": "Larkspur Prime Barrel"
+  },
+  "shade_prime_cerebrum": {
+    "id": "641263e07d179f02100c6d48",
+    "zh": "阴影 Prime 头部",
+    "en": "Shade Prime Cerebrum"
+  },
+  "larkspur_prime_stock": {
+    "id": "641263e07d179f02100c6d4a",
+    "zh": "翠雀 Prime 枪托",
+    "en": "Larkspur Prime Stock"
+  },
+  "hildryn_prime_chassis_blueprint": {
+    "id": "641263e07d179f02100c6d4b",
+    "zh": "Hildryn Prime 机体 蓝图",
+    "en": "Hildryn Prime Chassis Blueprint"
+  },
+  "larkspur_prime_receiver": {
+    "id": "641263e07d179f02100c6d4c",
+    "zh": "翠雀 Prime 枪机",
+    "en": "Larkspur Prime Receiver"
+  },
+  "shade_prime_carapace": {
+    "id": "641263e07d179f02100c6d4d",
+    "zh": "阴影 Prime 外壳",
+    "en": "Shade Prime Carapace"
+  },
+  "larkspur_prime_blueprint": {
+    "id": "641263e07d179f02100c6d4e",
+    "zh": "翠雀 Prime 蓝图",
+    "en": "Larkspur Prime Blueprint"
+  },
+  "wisp_prime_chassis_blueprint": {
+    "id": "64c2aa1466456704eba6ba2d",
+    "zh": "Wisp Prime 机体 蓝图",
+    "en": "Wisp Prime Chassis Blueprint"
+  },
+  "gunsen_prime_blueprint": {
+    "id": "64c2aa1466456704eba6ba2e",
+    "zh": "军扇 Prime 蓝图",
+    "en": "Gunsen Prime Blueprint"
+  },
+  "fulmin_prime_blueprint": {
+    "id": "64c2aa1466456704eba6ba30",
+    "zh": "雷霆 Prime 蓝图",
+    "en": "Fulmin Prime Blueprint"
+  },
+  "gunsen_prime_handle": {
+    "id": "64c2aa1466456704eba6ba31",
+    "zh": "军扇 Prime 握柄",
+    "en": "Gunsen Prime Handle"
+  },
+  "fulmin_prime_barrel": {
+    "id": "64c2aa1466456704eba6ba32",
+    "zh": "雷霆 Prime 枪管",
+    "en": "Fulmin Prime Barrel"
+  },
+  "fulmin_prime_stock": {
+    "id": "64c2aa1466456704eba6ba37",
+    "zh": "雷霆 Prime 枪托",
+    "en": "Fulmin Prime Stock"
+  },
+  "wisp_prime_neuroptics_blueprint": {
+    "id": "64c2aa1566456704eba6ba38",
+    "zh": "Wisp Prime 头部神经光元 蓝图",
+    "en": "Wisp Prime Neuroptics Blueprint"
+  },
+  "gunsen_prime_blade": {
+    "id": "64c2aa1566456704eba6ba3f",
+    "zh": "军扇 Prime 刀刃",
+    "en": "Gunsen Prime Blade"
+  },
+  "wisp_prime_systems_blueprint": {
+    "id": "64c2aa1666456704eba6ba44",
+    "zh": "Wisp Prime 系统 蓝图",
+    "en": "Wisp Prime Systems Blueprint"
+  },
+  "fulmin_prime_receiver": {
+    "id": "64c2aa1666456704eba6ba46",
+    "zh": "雷霆 Prime 枪机",
+    "en": "Fulmin Prime Receiver"
+  },
+  "wisp_prime_blueprint": {
+    "id": "64c2aa1666456704eba6ba4a",
+    "zh": "Wisp Prime 蓝图",
+    "en": "Wisp Prime Blueprint"
+  },
+  "grendel_prime_blueprint": {
+    "id": "653060f332327ba8746da745",
+    "zh": "Grendel Prime 蓝图",
+    "en": "Grendel Prime Blueprint"
+  },
+  "grendel_prime_neuroptics_blueprint": {
+    "id": "653060f332327ba8746da746",
+    "zh": "Grendel Prime 头部神经光元 蓝图",
+    "en": "Grendel Prime Neuroptics Blueprint"
+  },
+  "grendel_prime_chassis_blueprint": {
+    "id": "653060f332327ba8746da747",
+    "zh": "Grendel Prime 机体 蓝图",
+    "en": "Grendel Prime Chassis Blueprint"
+  },
+  "grendel_prime_systems_blueprint": {
+    "id": "653060f332327ba8746da748",
+    "zh": "Grendel Prime 系统 蓝图",
+    "en": "Grendel Prime Systems Blueprint"
+  },
+  "masseter_prime_blueprint": {
+    "id": "6530690f22c7fd9770508545",
+    "zh": "咀嚼金杖 Prime 蓝图",
+    "en": "Masseter Prime Blueprint"
+  },
+  "masseter_prime_blade": {
+    "id": "6530690f22c7fd9770508546",
+    "zh": "咀嚼金杖 Prime 刀刃",
+    "en": "Masseter Prime Blade"
+  },
+  "masseter_prime_handle": {
+    "id": "6530690f22c7fd9770508547",
+    "zh": "咀嚼金杖 Prime 握柄",
+    "en": "Masseter Prime Handle"
+  },
+  "zylok_prime_blueprint": {
+    "id": "6530694622c7fd9770508549",
+    "zh": "席尔火枪 Prime 蓝图",
+    "en": "Zylok Prime Blueprint"
+  },
+  "zylok_prime_barrel": {
+    "id": "6530694722c7fd977050854a",
+    "zh": "席尔火枪 Prime 枪管",
+    "en": "Zylok Prime Barrel"
+  },
+  "zylok_prime_receiver": {
+    "id": "6530694722c7fd977050854b",
+    "zh": "席尔火枪 Prime 枪机",
+    "en": "Zylok Prime Receiver"
+  },
+  "gauss_prime_blueprint": {
+    "id": "65a7fc5aed5b0d2e3eb462b3",
+    "zh": "Gauss Prime 蓝图",
+    "en": "Gauss Prime Blueprint"
+  },
+  "gauss_prime_neuroptics_blueprint": {
+    "id": "65a7fc5aed5b0d2e3eb462b4",
+    "zh": "Gauss Prime 头部神经光元 蓝图",
+    "en": "Gauss Prime Neuroptics Blueprint"
+  },
+  "gauss_prime_chassis_blueprint": {
+    "id": "65a7fc5aed5b0d2e3eb462b5",
+    "zh": "Gauss Prime 机体 蓝图",
+    "en": "Gauss Prime Chassis Blueprint"
+  },
+  "gauss_prime_systems_blueprint": {
+    "id": "65a7fc5aed5b0d2e3eb462b6",
+    "zh": "Gauss Prime 系统 蓝图",
+    "en": "Gauss Prime Systems Blueprint"
+  },
+  "akarius_prime_blueprint": {
+    "id": "65a7fca4ed5b0d2e3eb462ca",
+    "zh": "阿利乌双枪 Prime 蓝图",
+    "en": "Akarius Prime Blueprint"
+  },
+  "akarius_prime_barrel": {
+    "id": "65a7fca4ed5b0d2e3eb462cb",
+    "zh": "阿利乌双枪 Prime 枪管",
+    "en": "Akarius Prime Barrel"
+  },
+  "akarius_prime_receiver": {
+    "id": "65a7fca4ed5b0d2e3eb462cc",
+    "zh": "阿利乌双枪 Prime 枪机",
+    "en": "Akarius Prime Receiver"
+  },
+  "akarius_prime_link": {
+    "id": "65a7fca4ed5b0d2e3eb462cd",
+    "zh": "阿利乌双枪 Prime 连接器",
+    "en": "Akarius Prime Link"
+  },
+  "acceltra_prime_blueprint": {
+    "id": "65a7fcc4ed5b0d2e3eb462cf",
+    "zh": "迅发电浆炮 Prime 蓝图",
+    "en": "Acceltra Prime Blueprint"
+  },
+  "acceltra_prime_barrel": {
+    "id": "65a7fcc4ed5b0d2e3eb462d0",
+    "zh": "迅发电浆炮 Prime 枪管",
+    "en": "Acceltra Prime Barrel"
+  },
+  "acceltra_prime_receiver": {
+    "id": "65a7fcc4ed5b0d2e3eb462d1",
+    "zh": "迅发电浆炮 Prime 枪机",
+    "en": "Acceltra Prime Receiver"
+  },
+  "acceltra_prime_stock": {
+    "id": "65a7fcc4ed5b0d2e3eb462d2",
+    "zh": "迅发电浆炮 Prime 枪托",
+    "en": "Acceltra Prime Stock"
+  },
+  "protea_prime_blueprint": {
+    "id": "66325caae85cac3856c86cbe",
+    "zh": "Protea Prime 蓝图",
+    "en": "Protea Prime Blueprint"
+  },
+  "protea_prime_neuroptics_blueprint": {
+    "id": "66325cb1e85cac3856c86cc0",
+    "zh": "Protea Prime 头部神经光元 蓝图",
+    "en": "Protea Prime Neuroptics Blueprint"
+  },
+  "protea_prime_chassis_blueprint": {
+    "id": "66325cb5e85cac3856c86cc2",
+    "zh": "Protea Prime 机体 蓝图",
+    "en": "Protea Prime Chassis Blueprint"
+  },
+  "protea_prime_systems_blueprint": {
+    "id": "66325cb9e85cac3856c86cc4",
+    "zh": "Protea Prime 系统 蓝图",
+    "en": "Protea Prime Systems Blueprint"
+  },
+  "velox_prime_blueprint": {
+    "id": "663267c4e85cac3856c86db5",
+    "zh": "逐电 Prime 蓝图",
+    "en": "Velox Prime Blueprint"
+  },
+  "velox_prime_barrel": {
+    "id": "663267c5e85cac3856c86db7",
+    "zh": "逐电 Prime 枪管",
+    "en": "Velox Prime Barrel"
+  },
+  "velox_prime_receiver": {
+    "id": "663267c6e85cac3856c86db9",
+    "zh": "逐电 Prime 枪机",
+    "en": "Velox Prime Receiver"
+  },
+  "okina_prime_blueprint": {
+    "id": "663268d0e85cac3856c86dbd",
+    "zh": "翁 Prime 蓝图",
+    "en": "Okina Prime Blueprint"
+  },
+  "okina_prime_handle": {
+    "id": "663268d1e85cac3856c86dbf",
+    "zh": "翁 Prime 握柄",
+    "en": "Okina Prime Handle"
+  },
+  "okina_prime_blade": {
+    "id": "663268d2e85cac3856c86dc1",
+    "zh": "翁 Prime 刀刃",
+    "en": "Okina Prime Blade"
+  },
+  "akmagnus_prime_blueprint": {
+    "id": "66a51c8f66bbb2aedca694b1",
+    "zh": "麦格努斯双枪 Prime 蓝图",
+    "en": "Akmagnus Prime Blueprint"
+  },
+  "akmagnus_prime_link": {
+    "id": "66a51c9166bbb2aedca694b2",
+    "zh": "麦格努斯双枪 Prime 连接器",
+    "en": "Akmagnus Prime Link"
+  },
+  "sevagoth_prime_blueprint": {
+    "id": "66c6080266bbb2aedca6957c",
+    "zh": "Sevagoth Prime 蓝图",
+    "en": "Sevagoth Prime Blueprint"
+  },
+  "sevagoth_prime_neuroptics_blueprint": {
+    "id": "66c6080366bbb2aedca6957d",
+    "zh": "Sevagoth Prime 头部神经光元 蓝图",
+    "en": "Sevagoth Prime Neuroptics Blueprint"
+  },
+  "sevagoth_prime_chassis_blueprint": {
+    "id": "66c6080366bbb2aedca6957e",
+    "zh": "Sevagoth Prime 机体 蓝图",
+    "en": "Sevagoth Prime Chassis Blueprint"
+  },
+  "sevagoth_prime_systems_blueprint": {
+    "id": "66c6080366bbb2aedca6957f",
+    "zh": "Sevagoth Prime 系统 蓝图",
+    "en": "Sevagoth Prime Systems Blueprint"
+  },
+  "epitaph_prime_blueprint": {
+    "id": "66c60c2766bbb2aedca695a4",
+    "zh": "葬铭 Prime 蓝图",
+    "en": "Epitaph Prime Blueprint"
+  },
+  "epitaph_prime_barrel": {
+    "id": "66c60c2766bbb2aedca695a5",
+    "zh": "葬铭 Prime 枪管",
+    "en": "Epitaph Prime Barrel"
+  },
+  "epitaph_prime_receiver": {
+    "id": "66c60c2766bbb2aedca695a6",
+    "zh": "葬铭 Prime 枪机",
+    "en": "Epitaph Prime Receiver"
+  },
+  "nautilus_prime_blueprint": {
+    "id": "66c60c9066bbb2aedca695a9",
+    "zh": "鹦鹉螺 Prime 蓝图",
+    "en": "Nautilus Prime Blueprint"
+  },
+  "nautilus_prime_cerebrum": {
+    "id": "66c60c9066bbb2aedca695aa",
+    "zh": "鹦鹉螺 Prime 头部",
+    "en": "Nautilus Prime Cerebrum"
+  },
+  "nautilus_prime_carapace": {
+    "id": "66c60c9066bbb2aedca695ab",
+    "zh": "鹦鹉螺 Prime 外壳",
+    "en": "Nautilus Prime Carapace"
+  },
+  "nautilus_prime_systems": {
+    "id": "66c60c9166bbb2aedca695ac",
+    "zh": "鹦鹉螺 Prime 系统",
+    "en": "Nautilus Prime Systems"
+  },
+  "xaku_prime_blueprint": {
+    "id": "673516aadb3ac2cfade14a71",
+    "zh": "Xaku Prime 蓝图",
+    "en": "Xaku Prime Blueprint"
+  },
+  "xaku_prime_neuroptics_blueprint": {
+    "id": "673516abdb3ac2cfade14a72",
+    "zh": "Xaku Prime 头部神经光元 蓝图",
+    "en": "Xaku Prime Neuroptics Blueprint"
+  },
+  "xaku_prime_chassis_blueprint": {
+    "id": "673516acdb3ac2cfade14a73",
+    "zh": "Xaku Prime 机体 蓝图",
+    "en": "Xaku Prime Chassis Blueprint"
+  },
+  "xaku_prime_systems_blueprint": {
+    "id": "673516addb3ac2cfade14a74",
+    "zh": "Xaku Prime 系统 蓝图",
+    "en": "Xaku Prime Systems Blueprint"
+  },
+  "trumna_prime_blueprint": {
+    "id": "673516c6db3ac2cfade14a77",
+    "zh": "灭杀者 Prime 蓝图",
+    "en": "Trumna Prime Blueprint"
+  },
+  "trumna_prime_barrel": {
+    "id": "673516c7db3ac2cfade14a78",
+    "zh": "灭杀者 Prime 枪管",
+    "en": "Trumna Prime Barrel"
+  },
+  "trumna_prime_receiver": {
+    "id": "673516c8db3ac2cfade14a79",
+    "zh": "灭杀者 Prime 枪机",
+    "en": "Trumna Prime Receiver"
+  },
+  "trumna_prime_stock": {
+    "id": "673516c9db3ac2cfade14a7a",
+    "zh": "灭杀者 Prime 枪托",
+    "en": "Trumna Prime Stock"
+  },
+  "quassus_prime_blueprint": {
+    "id": "673516dedb3ac2cfade14a7d",
+    "zh": "威震武扇 Prime 蓝图",
+    "en": "Quassus Prime Blueprint"
+  },
+  "quassus_prime_handle": {
+    "id": "673516dfdb3ac2cfade14a7e",
+    "zh": "威震武扇 Prime 握柄",
+    "en": "Quassus Prime Handle"
+  },
+  "quassus_prime_blade": {
+    "id": "673516e0db3ac2cfade14a7f",
+    "zh": "威震武扇 Prime 刀刃",
+    "en": "Quassus Prime Blade"
+  },
+  "cedo_prime_blueprint": {
+    "id": "67acd8fb125398d92c8bb4e0",
+    "zh": "塞多 Prime 蓝图",
+    "en": "Cedo Prime Blueprint"
+  },
+  "cedo_prime_receiver": {
+    "id": "67acd8fc125398d92c8bb4e1",
+    "zh": "塞多 Prime 枪机",
+    "en": "Cedo Prime Receiver"
+  },
+  "cedo_prime_barrel": {
+    "id": "67acd8fd125398d92c8bb4e2",
+    "zh": "塞多 Prime 枪管",
+    "en": "Cedo Prime Barrel"
+  },
+  "cedo_prime_stock": {
+    "id": "67acd8fd125398d92c8bb4e3",
+    "zh": "塞多 Prime 枪托",
+    "en": "Cedo Prime Stock"
+  },
+  "dual_zoren_prime_blueprint": {
+    "id": "67acd913125398d92c8bb4e6",
+    "zh": "佐伦双斧 Prime 蓝图",
+    "en": "Dual Zoren Prime Blueprint"
+  },
+  "dual_zoren_prime_handle": {
+    "id": "67acd914125398d92c8bb4e7",
+    "zh": "佐伦双斧 Prime 握柄",
+    "en": "Dual Zoren Prime Handle"
+  },
+  "dual_zoren_prime_blade": {
+    "id": "67acd915125398d92c8bb4e8",
+    "zh": "佐伦双斧 Prime 刀刃",
+    "en": "Dual Zoren Prime Blade"
+  },
+  "lavos_prime_blueprint": {
+    "id": "67acd941125398d92c8bb4eb",
+    "zh": "Lavos Prime 蓝图",
+    "en": "Lavos Prime Blueprint"
+  },
+  "lavos_prime_neuroptics_blueprint": {
+    "id": "67acd943125398d92c8bb4ec",
+    "zh": "Lavos Prime 头部神经光元 蓝图",
+    "en": "Lavos Prime Neuroptics Blueprint"
+  },
+  "lavos_prime_chassis_blueprint": {
+    "id": "67acd944125398d92c8bb4ed",
+    "zh": "Lavos Prime 机体 蓝图",
+    "en": "Lavos Prime Chassis Blueprint"
+  },
+  "lavos_prime_systems_blueprint": {
+    "id": "67acd945125398d92c8bb4ee",
+    "zh": "Lavos Prime 系统 蓝图",
+    "en": "Lavos Prime Systems Blueprint"
+  },
+  "yareli_prime_blueprint": {
+    "id": "682dfa9835715d4f3e9c64e7",
+    "zh": "Yareli Prime 蓝图",
+    "en": "Yareli Prime Blueprint"
+  },
+  "yareli_prime_neuroptics_blueprint": {
+    "id": "682dfa9835715d4f3e9c64e8",
+    "zh": "Yareli Prime 头部神经光元 蓝图",
+    "en": "Yareli Prime Neuroptics Blueprint"
+  },
+  "yareli_prime_chassis_blueprint": {
+    "id": "682dfa9835715d4f3e9c64e9",
+    "zh": "Yareli Prime 机体 蓝图",
+    "en": "Yareli Prime Chassis Blueprint"
+  },
+  "yareli_prime_systems_blueprint": {
+    "id": "682dfa9835715d4f3e9c64ea",
+    "zh": "Yareli Prime 系统 蓝图",
+    "en": "Yareli Prime Systems Blueprint"
+  },
+  "daikyu_prime_blueprint": {
+    "id": "682dfb5635715d4f3e9c64ed",
+    "zh": "大久和弓 Prime 蓝图",
+    "en": "Daikyu Prime Blueprint"
+  },
+  "daikyu_prime_lower_limb": {
+    "id": "682dfb5635715d4f3e9c64ee",
+    "zh": "大久和弓 Prime 下弓臂",
+    "en": "Daikyu Prime Lower Limb"
+  },
+  "daikyu_prime_upper_limb": {
+    "id": "682dfb5635715d4f3e9c64ef",
+    "zh": "大久和弓 Prime 上弓臂",
+    "en": "Daikyu Prime Upper Limb"
+  },
+  "daikyu_prime_grip": {
+    "id": "682dfb5735715d4f3e9c64f0",
+    "zh": "大久和弓 Prime 弓身",
+    "en": "Daikyu Prime Grip"
+  },
+  "daikyu_prime_string": {
+    "id": "682dfb5735715d4f3e9c64f1",
+    "zh": "大久和弓 Prime 弓弦",
+    "en": "Daikyu Prime String"
+  },
+  "kompressa_prime_blueprint": {
+    "id": "682dfb8835715d4f3e9c64f4",
+    "zh": "卡帕压力枪 Prime 蓝图",
+    "en": "Kompressa Prime Blueprint"
+  },
+  "kompressa_prime_barrel": {
+    "id": "682dfb8835715d4f3e9c64f5",
+    "zh": "卡帕压力枪 Prime 枪管",
+    "en": "Kompressa Prime Barrel"
+  },
+  "kompressa_prime_receiver": {
+    "id": "682dfb8835715d4f3e9c64f6",
+    "zh": "卡帕压力枪 Prime 枪机",
+    "en": "Kompressa Prime Receiver"
+  },
+  "caliban_prime_blueprint": {
+    "id": "68adcffe731e63abe79a5d10",
+    "zh": "Caliban Prime 蓝图",
+    "en": "Caliban Prime Blueprint"
+  },
+  "caliban_prime_neuroptics_blueprint": {
+    "id": "68adcffe731e63abe79a5d11",
+    "zh": "Caliban Prime 头部神经光元 蓝图",
+    "en": "Caliban Prime Neuroptics Blueprint"
+  },
+  "caliban_prime_chassis_blueprint": {
+    "id": "68adcffe731e63abe79a5d12",
+    "zh": "Caliban Prime 机体 蓝图",
+    "en": "Caliban Prime Chassis Blueprint"
+  },
+  "caliban_prime_systems_blueprint": {
+    "id": "68adcffe731e63abe79a5d13",
+    "zh": "Caliban Prime 系统 蓝图",
+    "en": "Caliban Prime Systems Blueprint"
+  },
+  "vadarya_prime_blueprint": {
+    "id": "68add07d731e63abe79a5d16",
+    "zh": "瓦德雅 Prime 蓝图",
+    "en": "Vadarya Prime Blueprint"
+  },
+  "vadarya_prime_barrel": {
+    "id": "68add07d731e63abe79a5d17",
+    "zh": "瓦德雅 Prime 枪管",
+    "en": "Vadarya Prime Barrel"
+  },
+  "vadarya_prime_receiver": {
+    "id": "68add07d731e63abe79a5d18",
+    "zh": "瓦德雅 Prime 枪机",
+    "en": "Vadarya Prime Receiver"
+  },
+  "vadarya_prime_stock": {
+    "id": "68add07d731e63abe79a5d19",
+    "zh": "瓦德雅 Prime 枪托",
+    "en": "Vadarya Prime Stock"
+  },
+  "venato_prime_blueprint": {
+    "id": "68add0fa731e63abe79a5d1c",
+    "zh": "脉纹 Prime 蓝图",
+    "en": "Venato Prime Blueprint"
+  },
+  "venato_prime_blade": {
+    "id": "68add0fa731e63abe79a5d1d",
+    "zh": "脉纹 Prime 刀刃",
+    "en": "Venato Prime Blade"
+  },
+  "venato_prime_handle": {
+    "id": "68add0fa731e63abe79a5d1e",
+    "zh": "脉纹 Prime 握柄",
+    "en": "Venato Prime Handle"
+  },
+  "gyre_prime_blueprint": {
+    "id": "6939aa415d9ebda239125d26",
+    "zh": "Gyre Prime 蓝图",
+    "en": "Gyre Prime Blueprint"
+  },
+  "gyre_prime_neuroptics_blueprint": {
+    "id": "6939aa435d9ebda239125d27",
+    "zh": "Gyre Prime 头部神经光元 蓝图",
+    "en": "Gyre Prime Neuroptics Blueprint"
+  },
+  "gyre_prime_chassis_blueprint": {
+    "id": "6939aa445d9ebda239125d28",
+    "zh": "Gyre Prime 机体 蓝图",
+    "en": "Gyre Prime Chassis Blueprint"
+  },
+  "gyre_prime_systems_blueprint": {
+    "id": "6939aa455d9ebda239125d29",
+    "zh": "Gyre Prime 系统 蓝图",
+    "en": "Gyre Prime Systems Blueprint"
+  },
+  "alternox_prime_blueprint": {
+    "id": "6939aa8a5d9ebda239125d2c",
+    "zh": "电幻步枪 Prime 蓝图",
+    "en": "Alternox Prime Blueprint"
+  },
+  "alternox_prime_barrel": {
+    "id": "6939aa8b5d9ebda239125d2d",
+    "zh": "电幻步枪 Prime 枪管",
+    "en": "Alternox Prime Barrel"
+  },
+  "alternox_prime_receiver": {
+    "id": "6939aa8c5d9ebda239125d2e",
+    "zh": "电幻步枪 Prime 枪机",
+    "en": "Alternox Prime Receiver"
+  },
+  "alternox_prime_stock": {
+    "id": "6939aa8d5d9ebda239125d2f",
+    "zh": "电幻步枪 Prime 枪托",
+    "en": "Alternox Prime Stock"
+  },
+  "kestrel_prime_blueprint": {
+    "id": "6939aac85d9ebda239125d32",
+    "zh": "红隼 Prime 蓝图",
+    "en": "Kestrel Prime Blueprint"
+  },
+  "kestrel_prime_grip": {
+    "id": "6939aac95d9ebda239125d33",
+    "zh": "红隼 Prime 握把",
+    "en": "Kestrel Prime Grip"
+  },
+  "kestrel_prime_blade": {
+    "id": "6939aaca5d9ebda239125d34",
+    "zh": "红隼 Prime 刀刃",
+    "en": "Kestrel Prime Blade"
+  },
+  "voruna_prime_blueprint": {
+    "id": "69d6766fb3984cc97e24174d",
+    "zh": "Voruna Prime 蓝图",
+    "en": "Voruna Prime Blueprint"
+  },
+  "voruna_prime_neuroptics_blueprint": {
+    "id": "69d67671b3984cc97e24174e",
+    "zh": "Voruna Prime 头部神经光元 蓝图",
+    "en": "Voruna Prime Neuroptics Blueprint"
+  },
+  "voruna_prime_chassis_blueprint": {
+    "id": "69d67673b3984cc97e24174f",
+    "zh": "Voruna Prime 机体 蓝图",
+    "en": "Voruna Prime Chassis Blueprint"
+  },
+  "voruna_prime_systems_blueprint": {
+    "id": "69d67675b3984cc97e241750",
+    "zh": "Voruna Prime 系统 蓝图",
+    "en": "Voruna Prime Systems Blueprint"
+  },
+  "perigale_prime_blueprint": {
+    "id": "69d6770ab3984cc97e241753",
+    "zh": "月面狂风 Prime 蓝图",
+    "en": "Perigale Prime Blueprint"
+  },
+  "perigale_prime_barrel": {
+    "id": "69d6770bb3984cc97e241754",
+    "zh": "月面狂风 Prime 枪管",
+    "en": "Perigale Prime Barrel"
+  },
+  "perigale_prime_receiver": {
+    "id": "69d6770cb3984cc97e241755",
+    "zh": "月面狂风 Prime 枪机",
+    "en": "Perigale Prime Receiver"
+  },
+  "perigale_prime_stock": {
+    "id": "69d6770db3984cc97e241756",
+    "zh": "月面狂风 Prime 枪托",
+    "en": "Perigale Prime Stock"
+  },
+  "sarofang_prime_blueprint": {
+    "id": "69d67750b3984cc97e241759",
+    "zh": "沙罗之牙 Prime 蓝图",
+    "en": "Sarofang Prime Blueprint"
+  },
+  "sarofang_prime_blade": {
+    "id": "69d67751b3984cc97e24175a",
+    "zh": "沙罗之牙 Prime 刀刃",
+    "en": "Sarofang Prime Blade"
+  },
+  "sarofang_prime_handle": {
+    "id": "69d67752b3984cc97e24175b",
+    "zh": "沙罗之牙 Prime 握柄",
+    "en": "Sarofang Prime Handle"
+  },
+  "styanax_prime_blueprint": {
+    "id": "6a330f3e58b60af8cd1a0d08",
+    "zh": "Styanax Prime 蓝图",
+    "en": "Styanax Prime Blueprint"
+  },
+  "styanax_prime_neuroptics_blueprint": {
+    "id": "6a330f3f58b60af8cd1a0d09",
+    "zh": "Styanax Prime 头部神经光元 蓝图",
+    "en": "Styanax Prime Neuroptics Blueprint"
+  },
+  "styanax_prime_chassis_blueprint": {
+    "id": "6a330f4158b60af8cd1a0d0a",
+    "zh": "Styanax Prime 机体 蓝图",
+    "en": "Styanax Prime Chassis Blueprint"
+  },
+  "styanax_prime_systems_blueprint": {
+    "id": "6a330f4258b60af8cd1a0d0b",
+    "zh": "Styanax Prime 系统 蓝图",
+    "en": "Styanax Prime Systems Blueprint"
+  },
+  "afentis_prime_blueprint": {
+    "id": "6a330f5958b60af8cd1a0d0e",
+    "zh": "圣英 Prime 蓝图",
+    "en": "Afentis Prime Blueprint"
+  },
+  "afentis_prime_barrel": {
+    "id": "6a330f5a58b60af8cd1a0d0f",
+    "zh": "圣英 Prime 枪管",
+    "en": "Afentis Prime Barrel"
+  },
+  "afentis_prime_blade": {
+    "id": "6a330f5b58b60af8cd1a0d10",
+    "zh": "圣英 Prime 刀刃",
+    "en": "Afentis Prime Blade"
+  },
+  "afentis_prime_handle": {
+    "id": "6a330f5c58b60af8cd1a0d11",
+    "zh": "圣英 Prime 握柄",
+    "en": "Afentis Prime Handle"
+  },
+  "athodai_prime_blueprint": {
+    "id": "6a330f9f58b60af8cd1a0d14",
+    "zh": "阿索代 Prime 蓝图",
+    "en": "Athodai Prime Blueprint"
+  },
+  "athodai_prime_barrel": {
+    "id": "6a330fa158b60af8cd1a0d15",
+    "zh": "阿索代 Prime 枪管",
+    "en": "Athodai Prime Barrel"
+  },
+  "athodai_prime_receiver": {
+    "id": "6a330fa358b60af8cd1a0d16",
+    "zh": "阿索代 Prime 枪机",
+    "en": "Athodai Prime Receiver"
+  },
+  "citrine_prime_blueprint": {
+    "id": "6ab3f1b9626e0c6df7f6c9ae",
+    "zh": "Citrine Prime 蓝图",
+    "en": "Citrine Prime Blueprint"
+  },
+  "citrine_prime_neuroptics_blueprint": {
+    "id": "6ab3f1bb626e0c6df7f6c9af",
+    "zh": "Citrine Prime 头部神经光元 蓝图",
+    "en": "Citrine Prime Neuroptics Blueprint"
+  },
+  "citrine_prime_chassis_blueprint": {
+    "id": "6ab3f1bd626e0c6df7f6c9b0",
+    "zh": "Citrine Prime 机体 蓝图",
+    "en": "Citrine Prime Chassis Blueprint"
+  },
+  "citrine_prime_systems_blueprint": {
+    "id": "6ab3f1c0626e0c6df7f6c9b1",
+    "zh": "Citrine Prime 系统 蓝图",
+    "en": "Citrine Prime Systems Blueprint"
+  },
+  "steflos_prime_blueprint": {
+    "id": "6ab3f230626e0c6df7f6c9b4",
+    "zh": "石晶之花 Prime 蓝图",
+    "en": "Steflos Prime Blueprint"
+  },
+  "steflos_prime_receiver": {
+    "id": "6ab3f232626e0c6df7f6c9b5",
+    "zh": "石晶之花 Prime 枪机",
+    "en": "Steflos Prime Receiver"
+  },
+  "steflos_prime_barrel": {
+    "id": "6ab3f233626e0c6df7f6c9b6",
+    "zh": "石晶之花 Prime 枪管",
+    "en": "Steflos Prime Barrel"
+  },
+  "steflos_prime_stock": {
+    "id": "6ab3f235626e0c6df7f6c9b7",
+    "zh": "石晶之花 Prime 枪托",
+    "en": "Steflos Prime Stock"
+  },
+  "corufell_prime_blueprint": {
+    "id": "6ab3f278626e0c6df7f6c9ba",
+    "zh": "闪劫 Prime 蓝图",
+    "en": "Corufell Prime Blueprint"
+  },
+  "corufell_prime_stock": {
+    "id": "6ab3f279626e0c6df7f6c9bb",
+    "zh": "闪劫 Prime 枪托",
+    "en": "Corufell Prime Stock"
+  },
+  "corufell_prime_handle": {
+    "id": "6ab3f27b626e0c6df7f6c9bc",
+    "zh": "闪劫 Prime 握柄",
+    "en": "Corufell Prime Handle"
+  },
+  "corufell_prime_receiver": {
+    "id": "6ab3f27d626e0c6df7f6c9bd",
+    "zh": "闪劫 Prime 枪机",
+    "en": "Corufell Prime Receiver"
+  },
+  "kullervo_prime_blueprint": {
+    "id": "6b1981f5093df71c914b3e90",
+    "zh": "Kullervo Prime 蓝图",
+    "en": "Kullervo Prime Blueprint"
+  },
+  "kullervo_prime_neuroptics_blueprint": {
+    "id": "6b1981f6093df71c914b3e91",
+    "zh": "Kullervo Prime 头部神经光元 蓝图",
+    "en": "Kullervo Prime Neuroptics Blueprint"
   },
   "kullervo_prime_chassis_blueprint": {
     "id": "6b1981f8093df71c914b3e92",
     "zh": "Kullervo Prime 机体 蓝图",
     "en": "Kullervo Prime Chassis Blueprint"
   },
+  "kullervo_prime_systems_blueprint": {
+    "id": "6b1981fa093df71c914b3e93",
+    "zh": "Kullervo Prime 系统 蓝图",
+    "en": "Kullervo Prime Systems Blueprint"
+  },
+  "vitrica_prime_blueprint": {
+    "id": "6b1984a1093df71c914b3e96",
+    "zh": "金璃剑 Prime 蓝图",
+    "en": "Vitrica Prime Blueprint"
+  },
   "vitrica_prime_blade": {
     "id": "6b1984a2093df71c914b3e97",
     "zh": "金璃剑 Prime 刀刃",
     "en": "Vitrica Prime Blade"
   },
-  "rauta_prime_barrel": {
-    "id": "6b1984d7093df71c914b3e9d",
-    "zh": "锐铁 Prime 枪管",
-    "en": "Rauta Prime Barrel"
-  },
-  "kullervo_prime_neuroptics_blueprint": {
-    "id": "6b1981f6093df71c914b3e91",
-    "zh": "Kullervo Prime 头部神经光元 蓝图",
-    "en": "Kullervo Prime Neuroptics Blueprint"
+  "vitrica_prime_handle": {
+    "id": "6b1984a3093df71c914b3e98",
+    "zh": "金璃剑 Prime 握柄",
+    "en": "Vitrica Prime Handle"
   },
   "rauta_prime_blueprint": {
     "id": "6b1984d4093df71c914b3e9b",
@@ -3044,29 +3059,14 @@
     "zh": "锐铁 Prime 枪机",
     "en": "Rauta Prime Receiver"
   },
-  "vitrica_prime_blueprint": {
-    "id": "6b1984a1093df71c914b3e96",
-    "zh": "金璃剑 Prime 蓝图",
-    "en": "Vitrica Prime Blueprint"
-  },
-  "vitrica_prime_handle": {
-    "id": "6b1984a3093df71c914b3e98",
-    "zh": "金璃剑 Prime 握柄",
-    "en": "Vitrica Prime Handle"
-  },
-  "kullervo_prime_blueprint": {
-    "id": "6b1981f5093df71c914b3e90",
-    "zh": "Kullervo Prime 蓝图",
-    "en": "Kullervo Prime Blueprint"
+  "rauta_prime_barrel": {
+    "id": "6b1984d7093df71c914b3e9d",
+    "zh": "锐铁 Prime 枪管",
+    "en": "Rauta Prime Barrel"
   },
   "rauta_prime_stock": {
     "id": "6b1984d8093df71c914b3e9e",
     "zh": "锐铁 Prime 枪托",
     "en": "Rauta Prime Stock"
-  },
-  "kullervo_prime_systems_blueprint": {
-    "id": "6b1981fa093df71c914b3e93",
-    "zh": "Kullervo Prime 系统 蓝图",
-    "en": "Kullervo Prime Systems Blueprint"
   }
 }
