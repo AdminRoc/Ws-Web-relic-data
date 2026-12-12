@@ -65,6 +65,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Verify the starting release before rebuilding history
+        run: python3 scripts/build_release_manifest.py --verify
+
       - name: Run relic identity and release safety tests
         run: python -m unittest discover -s tests -v
 
@@ -100,6 +103,7 @@ jobs:
           else
             git commit -m "data: monitor relic deep-date state changes [skip ci]"
             git pull --rebase origin main
+            python3 scripts/build_release_manifest.py --verify
             git push origin main
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi

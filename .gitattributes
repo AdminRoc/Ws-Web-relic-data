@@ -1,0 +1,2 @@
+# Keep the LF bytes covered by the release manifest on Windows checkouts.
+data/**/*.json text eol=lf

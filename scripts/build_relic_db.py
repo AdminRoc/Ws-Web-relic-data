@@ -567,14 +567,14 @@ def build():
                   + ", ".join(f"{old} -> {new}" for old, new in approved_renames.items()))
 
     # Write relics.json
-    with open(relics_path, "w", encoding="utf-8") as f:
+    with open(relics_path, "w", encoding="utf-8", newline="\n") as f:
         json.dump(relics, f, ensure_ascii=False, indent=2)
     print(f"  Wrote {relics_path}")
 
     # Write reward-items.json
     reward_items = sorted(reward_set.values(), key=lambda x: x["name"])
     reward_items_path = os.path.join(DATA_DIR, "reward-items.json")
-    with open(reward_items_path, "w", encoding="utf-8") as f:
+    with open(reward_items_path, "w", encoding="utf-8", newline="\n") as f:
         json.dump(reward_items, f, ensure_ascii=False, indent=2)
     print(f"  Wrote {reward_items_path}")
 
@@ -603,7 +603,7 @@ def build_names_zh(reward_set, market_items):
     print(f"  Matched {len(names)}/{len(reward_set)} names")
 
     out = os.path.join(DATA_DIR, "item-names-zh.json")
-    with open(out, "w", encoding="utf-8") as f:
+    with open(out, "w", encoding="utf-8", newline="\n") as f:
         json.dump(names, f, ensure_ascii=False, indent=2)
     print(f"  Wrote {out}")
 

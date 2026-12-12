@@ -78,6 +78,10 @@ jobs:
       - name: Record the actual Relic producer checkout
         run: git show -s --format='Relic checkout %H' HEAD
 
+      - name: Verify the starting release before collection
+        if: ${{ github.event.inputs.publish_only != 'true' }}
+        run: python3 scripts/build_release_manifest.py --verify
+
       - name: Run relic identity and release safety tests
         run: python -m unittest discover -s tests -v
 
