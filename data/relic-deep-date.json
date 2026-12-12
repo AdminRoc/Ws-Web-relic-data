@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T16:40:54Z",
+ "generated": "2026-12-12T20:56:54Z",
  "note": "gameDate = 显示日期：gameDateTZ=UTC+8 时为精确北京时间（来自 patchlogs UTC 时间戳），gameDateTZ=US-ET 时为美国游戏日期（Wiki 或 DE 官方 PC 公告，无法精确转换北京时间）。安魂遗物已排除",
  "relics": {
   "axi_a1_relic": {
@@ -2307,15 +2307,15 @@
      "zh": null
     },
     {
-     "name": "Vectis Prime Barrel",
-     "rarity": "Common",
-     "urlName": "vectis_prime_barrel",
-     "zh": null
-    },
-    {
      "name": "Carrier Prime Blueprint",
      "rarity": "Common",
      "urlName": "carrier_prime_blueprint",
+     "zh": null
+    },
+    {
+     "name": "Vectis Prime Barrel",
+     "rarity": "Common",
+     "urlName": "vectis_prime_barrel",
      "zh": null
     }
    ],
@@ -25657,6 +25657,12 @@
      "zh": null
     },
     {
+     "name": "Carrier Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "carrier_prime_blueprint",
+     "zh": null
+    },
+    {
      "name": "Vectis Prime Barrel",
      "rarity": "Common",
      "urlName": "vectis_prime_barrel",
@@ -25678,12 +25684,6 @@
      "name": "Vauban Prime Neuroptics Blueprint",
      "rarity": "Rare",
      "urlName": "vauban_prime_neuroptics_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Carrier Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "carrier_prime_blueprint",
      "zh": null
     }
    ],
@@ -35196,6 +35196,12 @@
      "zh": null
     },
     {
+     "name": "Carrier Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "carrier_prime_blueprint",
+     "zh": null
+    },
+    {
      "name": "Vectis Prime Barrel",
      "rarity": "Common",
      "urlName": "vectis_prime_barrel",
@@ -35211,12 +35217,6 @@
      "name": "Panthera Prime Barrel",
      "rarity": "Rare",
      "urlName": "panthera_prime_barrel",
-     "zh": null
-    },
-    {
-     "name": "Carrier Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "carrier_prime_blueprint",
      "zh": null
     }
    ],
@@ -37612,6 +37612,12 @@
      "zh": null
     },
     {
+     "name": "Carrier Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "carrier_prime_blueprint",
+     "zh": null
+    },
+    {
      "name": "Spira Prime Blueprint",
      "rarity": "Common",
      "urlName": "spira_prime_blueprint",
@@ -37621,12 +37627,6 @@
      "name": "Vectis Prime Receiver",
      "rarity": "Rare",
      "urlName": "vectis_prime_receiver",
-     "zh": null
-    },
-    {
-     "name": "Carrier Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "carrier_prime_blueprint",
      "zh": null
     }
    ],
@@ -37728,6 +37728,12 @@
      "zh": "Forma 蓝图"
     },
     {
+     "name": "Carrier Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "carrier_prime_blueprint",
+     "zh": null
+    },
+    {
      "name": "Volt Prime Chassis Blueprint",
      "rarity": "Uncommon",
      "urlName": "volt_prime_chassis_blueprint",
@@ -37749,12 +37755,6 @@
      "name": "Spira Prime Blueprint",
      "rarity": "Common",
      "urlName": "spira_prime_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Carrier Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "carrier_prime_blueprint",
      "zh": null
     }
    ],
@@ -37798,6 +37798,12 @@
      "zh": null
     },
     {
+     "name": "Carrier Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "carrier_prime_blueprint",
+     "zh": null
+    },
+    {
      "name": "Ash Prime Neuroptics Blueprint",
      "rarity": "Uncommon",
      "urlName": "ash_prime_neuroptics_blueprint",
@@ -37813,12 +37819,6 @@
      "name": "Valkyr Prime Neuroptics Blueprint",
      "rarity": "Uncommon",
      "urlName": "valkyr_prime_neuroptics_blueprint",
-     "zh": null
-    },
-    {
-     "name": "Carrier Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "carrier_prime_blueprint",
      "zh": null
     }
    ],
@@ -38842,9 +38842,9 @@
    ],
    "rewards": [
     {
-     "name": "Vitrica Prime Handle",
-     "rarity": "Rare",
-     "urlName": "vitrica_prime_handle",
+     "name": "Lex Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "lex_prime_blueprint",
      "zh": null
     },
     {
@@ -38860,21 +38860,21 @@
      "zh": null
     },
     {
-     "name": "Kestrel Prime Blade",
-     "rarity": "Common",
-     "urlName": "kestrel_prime_blade",
-     "zh": null
-    },
-    {
      "name": "Paris Prime Upper Limb",
      "rarity": "Common",
      "urlName": "paris_prime_upper_limb",
      "zh": null
     },
     {
-     "name": "Lex Prime Blueprint",
+     "name": "Kestrel Prime Blade",
      "rarity": "Common",
-     "urlName": "lex_prime_blueprint",
+     "urlName": "kestrel_prime_blade",
+     "zh": null
+    },
+    {
+     "name": "Vitrica Prime Handle",
+     "rarity": "Rare",
+     "urlName": "vitrica_prime_handle",
      "zh": null
     }
    ],
@@ -49128,6 +49128,12 @@
      "zh": null
     },
     {
+     "name": "Carrier Prime Blueprint",
+     "rarity": "Common",
+     "urlName": "carrier_prime_blueprint",
+     "zh": null
+    },
+    {
      "name": "Spira Prime Blade",
      "rarity": "Rare",
      "urlName": "spira_prime_blade",
@@ -49137,12 +49143,6 @@
      "name": "Soma Prime Barrel",
      "rarity": "Common",
      "urlName": "soma_prime_barrel",
-     "zh": null
-    },
-    {
-     "name": "Carrier Prime Blueprint",
-     "rarity": "Common",
-     "urlName": "carrier_prime_blueprint",
      "zh": null
     }
    ],
@@ -52987,6 +52987,6 @@
  ],
  "varziaObservation": {
   "state": "observed",
-  "observedAt": "2026-12-12T16:40:54Z"
+  "observedAt": "2026-12-12T20:56:54Z"
  }
 }
