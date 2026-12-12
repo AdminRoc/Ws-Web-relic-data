@@ -15,7 +15,10 @@ import os
 import re
 import sys
 import subprocess
+import tempfile
 import urllib.request
+from http.client import HTTPException
+from urllib.error import HTTPError
 from copy import deepcopy
 from datetime import datetime, timezone
 from hashlib import sha256
@@ -143,14 +146,34 @@ def fetch_asset(urls, descriptor, item_type, minimum):
             if len(raw) != descriptor["bytes"] or sha256(raw).hexdigest() != descriptor["sha256"]:
                 raise ValueError("length or SHA-256 differs from the fixed manifest")
             data = json.loads(raw)
-            if not isinstance(data, dict) or not isinstance(data.get("items"), item_type) or len(data["items"]) < minimum:
+            if (not isinstance(data, dict) or not isinstance(data.get("items"), item_type)
+                    or type(data.get("count")) is not int or data["count"] != len(data["items"])
+                    or data["count"] < minimum):
                 raise ValueError("artifact envelope or coverage invalid")
             print(f"  Assets verified file={descriptor['path']} replica={replica} bytes={len(raw)} sha256={descriptor['sha256']}")
             return data["items"]
-        except (OSError, ValueError) as exc:
+        except (OSError, HTTPException, ValueError) as exc:
             code = getattr(exc, "code", None)
             print(f"  Assets input rejected file={descriptor['path']} replica={replica} http={code} reason={type(exc).__name__}")
     raise RuntimeError(f"Could not verify fixed Assets artifact {descriptor['path']}")
+
+
+def read_manifest_from_git(commit):
+    """Use the exact commit object if Raw is unavailable. Never check out code."""
+    if not re.fullmatch(r"[a-f0-9]{40}", commit):
+        raise ValueError("Invalid fixed Assets revision")
+    with tempfile.TemporaryDirectory(prefix="relic-input-") as folder:
+        def git(*args):
+            return subprocess.check_output(
+                ["git", "-C", folder, *args], stderr=subprocess.DEVNULL, timeout=35,
+                env={**os.environ, "GIT_TERMINAL_PROMPT": "0", "GIT_NO_REPLACE_OBJECTS": "1"},
+            )
+        git("init", "--quiet", "--bare")
+        git("remote", "add", "origin", f"https://github.com/{ASSETS_REPOSITORY}.git")
+        git("fetch", "--quiet", "--no-tags", "--depth=1", "--filter=blob:none", "origin", commit)
+        if git("rev-parse", "--verify", "FETCH_HEAD^{commit}").strip() != commit.encode("ascii"):
+            raise RuntimeError("Fetched Assets object did not match the resolved commit")
+        return git("show", f"{commit}:{ASSETS_MANIFEST}")
 
 
 def fetch_shared_assets():
@@ -166,7 +189,13 @@ def fetch_shared_assets():
 
     raw_base = f"https://raw.githubusercontent.com/{ASSETS_REPOSITORY}/{commit}"
     cdn_base = f"https://cdn.jsdelivr.net/gh/{ASSETS_REPOSITORY}@{commit}"
-    manifest_raw = fetch_bytes(f"{raw_base}/{ASSETS_MANIFEST}")
+    try:
+        manifest_raw = fetch_bytes(f"{raw_base}/{ASSETS_MANIFEST}")
+    except (OSError, HTTPException) as error:
+        if isinstance(error, HTTPError) and error.code not in (404, 408, 500, 502, 503, 504):
+            raise
+        print(f"  Assets manifest transport unavailable ({type(error).__name__}); reading fixed Git {commit}")
+        manifest_raw = read_manifest_from_git(commit)
     manifest = json.loads(manifest_raw)
     if not isinstance(manifest, dict) or type(manifest.get("schema_version")) is not int or (
         manifest["schema_version"] != 1 or manifest.get("source_repository") != "Ws-Web" or
@@ -174,6 +203,12 @@ def fetch_shared_assets():
         not isinstance(manifest.get("release_id"), str) or not re.fullmatch(r"[a-f0-9]{40}", manifest["release_id"])
     ):
         raise RuntimeError("Invalid fixed Assets manifest")
+
+    # Same canonical release identity as Assets tools/sync_item_artifacts.py.
+    identity = {k: manifest[k] for k in ("schema_version", "source_repository", "assets_release_path", "artifacts")}
+    canonical = json.dumps(identity, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
+    if sha256(canonical).hexdigest()[:40] != manifest["release_id"]:
+        raise RuntimeError("Fixed Assets release identity mismatch")
 
     for name, path, _, _ in ASSETS_INPUTS:
         entry = manifest["artifacts"].get(name)
