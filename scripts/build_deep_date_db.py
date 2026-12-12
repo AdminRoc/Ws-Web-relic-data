@@ -39,7 +39,10 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from relic_release import lifecycle_summary, resolve_local_relic_key, verified_tau_rotation_status, write_lifecycle_outputs
+from relic_release import (
+    TAU_HOTFIX_REPLACEMENT_RELIC, lifecycle_summary, resolve_local_relic_key,
+    verified_tau_rotation_status, write_lifecycle_outputs,
+)
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT = os.path.dirname(SCRIPT_DIR)
@@ -596,6 +599,16 @@ def main():
         if key is None:
             unmatched.append(name)
             continue
+
+        # DE introduced V21 as the replacement in 45.0.2. The 2026-12-12
+        # Wiki module assigns the launch version of V20 to both relics.
+        # Reject only that input claim before building events. The shared
+        # hotfix rule supplies the official event and history checks still run.
+        if ((key, name) == TAU_HOTFIX_REPLACEMENT_RELIC and info["tier"] == "Meso"
+                and not info["isBaro"] and not info["vaulted"] and info["introduced"] == "45.0"
+                and verified_tau_rotation_status(key, local_relics[key]) == "active"):
+            print("  Ignoring Wiki Meso V21 introduced=45.0; using reviewed DE PC Hotfix 45.0.2")
+            info = {**info, "introduced": None}
 
         def _resolve(vstr):
             if not vstr:
