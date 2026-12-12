@@ -391,11 +391,9 @@ def apply_reviewed_tau_hotfix_retirement(relics, previous_relics, official_keys)
     relics[key] = {**deepcopy(retained), "vaulted": True, "dropRotationEvidence": TAU_HOTFIX_RETIREMENT_EVIDENCE}
 
 
-def apply_reviewed_tau_hotfix_replacement(relics, previous_relics, official_keys):
+def apply_reviewed_tau_hotfix_replacement(relics, previous_relics, official_keys, drops=None):
     key, name = TAU_HOTFIX_REPLACEMENT_RELIC
-    if key in official_keys:
-        return
-    if key in previous_relics:
+    if key not in official_keys and key in previous_relics:
         relics[key] = deepcopy(previous_relics[key])
         return
     retired_key = TAU_HOTFIX_RETIRED_RELIC[0]
@@ -413,6 +411,22 @@ def apply_reviewed_tau_hotfix_replacement(relics, previous_relics, official_keys
         ("Paris Prime Upper Limb", "paris_prime_upper_limb", "Common"),
         ("Lex Prime Blueprint", "lex_prime_blueprint", "Common"),
     )
+    if key in official_keys:
+        # Opening rewards certify identity, not availability. Verify the separate
+        # mission evidence before carrying the DE introduction into the Wiki pass.
+        current = relics[key]
+        suffixes = (" Relic", " Relic (Radiant)")
+        def acquisition(label):
+            return [row for suffix in suffixes for row in drops.get(label + suffix, {}).get("sources", [])]
+
+        if (current.get("name") != name or current.get("tier") != "Meso"
+                or sorted((r["name"], r["urlName"], r["rarity"]) for r in current["rewards"]) != sorted(slots)
+                or not drops or acquisition(TAU_HOTFIX_RETIRED_RELIC[1])
+                or not any(map(is_regular_official_acquisition, acquisition(name)))):
+            raise RuntimeError("Cannot verify Meso V21 replacement and acquisition evidence")
+        current["vaulted"] = False
+        current["dropRotationEvidence"] = TAU_HOTFIX_RETIREMENT_EVIDENCE
+        return
     chances_by_rarity = {
         rarity: {
             refinement: next(chance for chance, label in weights.items() if label == rarity)
@@ -531,7 +545,7 @@ def build():
     official_keys = merge_official_relics(relics, drops, market_items)
     apply_reviewed_tau_rotation_status(relics, previous_relics, drops, official_keys)
     apply_reviewed_tau_hotfix_retirement(relics, previous_relics, official_keys)
-    apply_reviewed_tau_hotfix_replacement(relics, previous_relics, official_keys)
+    apply_reviewed_tau_hotfix_replacement(relics, previous_relics, official_keys, drops)
     apply_reviewed_relic_acquisition(relics, drops, market_items, official_keys)
     reward_set = {}
     rarity_rank = {"Common": 0, "Uncommon": 1, "Rare": 2}

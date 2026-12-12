@@ -309,6 +309,29 @@ class TauHotfixRetirementTests(unittest.TestCase):
         self.assertEqual(verified_tau_rotation_status(new_key, working[new_key]), "active")
         self.assertEqual(working[self.key]["rewards"], old["rewards"])
 
+    def test_official_v21_openings_keep_reviewed_introduction_only_with_active_sources(self):
+        key = "meso_v21_relic"
+        prior = {}
+        apply_reviewed_tau_hotfix_retirement(prior, {self.key: self.fixture()}, set())
+        apply_reviewed_tau_hotfix_replacement(prior, {}, set())
+        official = {field: prior[key][field] for field in ("name", "tier", "vaulted", "rewards")}
+        mission = {"section": "Missions", "source": "Perita/Coral  (Defense)", "chance": 10}
+        drops = {"Meso V21 Relic": {"sources": [mission]}}
+        working = {self.key: prior[self.key], key: dict(official)}
+        apply_reviewed_tau_hotfix_replacement(working, prior, {key}, drops)
+        self.assertEqual(verified_tau_rotation_status(key, working[key]), "active")
+        self.assertIs(working[key]["rewards"], official["rewards"])
+        self.assertNotIn("openingRewardEvidence", working[key])
+        for bad in ({}, {"Meso V21 Relic": {"sources": [dict(mission, chance=0)]}},
+                    {**drops, "Meso V20 Relic (Radiant)": {"sources": [mission]}}):
+            with self.assertRaisesRegex(RuntimeError, "V21"):
+                apply_reviewed_tau_hotfix_replacement({**working, key: dict(official)}, prior, {key}, bad)
+        wrong = [dict(r, name="Vadarya Prime Blueprint", urlName="vadarya_prime_blueprint")
+                 if r["name"] == "Lex Prime Blueprint" else r for r in official["rewards"]]
+        with self.assertRaisesRegex(RuntimeError, "V21"):
+            apply_reviewed_tau_hotfix_replacement(
+                {**working, key: dict(official, rewards=wrong)}, prior, {key}, drops)
+
     def test_v21_fallback_preserves_the_last_release_and_defers_to_official_rows(self):
         key = "meso_v21_relic"
         previous = {key: {"name": "Meso V21", "tier": "Meso", "vaulted": True, "rewards": []}}
