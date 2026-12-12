@@ -137,7 +137,7 @@ def preserve_marketless_requiem_records(relics, previous_relics, source_names):
 
 def fetch_asset(urls, descriptor, item_type, minimum):
     """Read the exact bytes declared for one artifact of a fixed Assets commit."""
-    for url in urls:
+    for replica, url in zip(('raw', 'cdn'), urls):
         try:
             raw = fetch_bytes(url)
             if len(raw) != descriptor["bytes"] or sha256(raw).hexdigest() != descriptor["sha256"]:
@@ -145,9 +145,11 @@ def fetch_asset(urls, descriptor, item_type, minimum):
             data = json.loads(raw)
             if not isinstance(data, dict) or not isinstance(data.get("items"), item_type) or len(data["items"]) < minimum:
                 raise ValueError("artifact envelope or coverage invalid")
+            print(f"  Assets verified file={descriptor['path']} replica={replica} bytes={len(raw)} sha256={descriptor['sha256']}")
             return data["items"]
         except (OSError, ValueError) as exc:
-            print(f"  Failed: {url}: {exc}")
+            code = getattr(exc, "code", None)
+            print(f"  Assets input rejected file={descriptor['path']} replica={replica} http={code} reason={type(exc).__name__}")
     raise RuntimeError(f"Could not verify fixed Assets artifact {descriptor['path']}")
 
 
@@ -164,7 +166,8 @@ def fetch_shared_assets():
 
     raw_base = f"https://raw.githubusercontent.com/{ASSETS_REPOSITORY}/{commit}"
     cdn_base = f"https://cdn.jsdelivr.net/gh/{ASSETS_REPOSITORY}@{commit}"
-    manifest = fetch_json(f"{raw_base}/{ASSETS_MANIFEST}")
+    manifest_raw = fetch_bytes(f"{raw_base}/{ASSETS_MANIFEST}")
+    manifest = json.loads(manifest_raw)
     if not isinstance(manifest, dict) or type(manifest.get("schema_version")) is not int or (
         manifest["schema_version"] != 1 or manifest.get("source_repository") != "Ws-Web" or
         manifest.get("assets_release_path") != ASSETS_MANIFEST or not isinstance(manifest.get("artifacts"), dict) or
@@ -179,8 +182,10 @@ def fetch_shared_assets():
         ):
             raise RuntimeError(f"Invalid fixed Assets descriptor for {name}")
     print(f"  Assets git={commit} release_id={manifest['release_id']}")
-    return tuple(fetch_asset((f"{raw_base}/{path}", f"{cdn_base}/{path}"), manifest["artifacts"][name], kind, minimum)
-                 for name, path, kind, minimum in ASSETS_INPUTS)
+    inputs = tuple(fetch_asset((f"{raw_base}/{path}", f"{cdn_base}/{path}"), manifest["artifacts"][name], kind, minimum)
+                   for name, path, kind, minimum in ASSETS_INPUTS)
+    print(f"  Fixed Assets inputs complete git={commit} manifest_sha256={sha256(manifest_raw).hexdigest()}")
+    return inputs
 
 
 def merge_official_relics(relics, drops, market_items):

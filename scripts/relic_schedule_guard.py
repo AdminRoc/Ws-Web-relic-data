@@ -3,12 +3,16 @@
 
 from __future__ import annotations
 
-import json
 import os
 import sys
 from datetime import datetime, timezone
 from urllib.parse import quote, urlencode
-from urllib.request import Request, urlopen
+from urllib.request import Request
+
+if __package__:
+    from .github_read import bounded_read, json_once, monotonic_deadline
+else:
+    from github_read import bounded_read, json_once, monotonic_deadline
 
 
 def _parse_utc(value: str) -> datetime:
@@ -107,7 +111,7 @@ def _workflow_runs_url(repository: str) -> str:
     )
 
 
-def _list_workflow_runs(repository: str, token: str) -> list[dict]:
+def _list_workflow_runs(repository: str, token: str, deadline: float) -> list[dict]:
     url = _workflow_runs_url(repository)
     request = Request(
         url,
@@ -118,15 +122,14 @@ def _list_workflow_runs(repository: str, token: str) -> list[dict]:
             "User-Agent": "Ws-Web-relic-data-schedule-guard",
         },
     )
-    with urlopen(request, timeout=20) as response:
-        payload = json.load(response)
+    payload = bounded_read(lambda seconds: json_once(request, seconds), "Relic history", deadline)
     runs = payload.get("workflow_runs") if isinstance(payload, dict) else None
-    if not isinstance(runs, list):
+    if not isinstance(runs, list) or any(not isinstance(run, dict) for run in runs):
         raise ValueError("GitHub Actions API returned an invalid workflow-run list")
     return runs
 
 
-def _get_run_started_at(repository: str, token: str, run_id: str) -> datetime:
+def _get_run_started_at(repository: str, token: str, run_id: str, deadline: float) -> datetime:
     url = (
         "https://api.github.com/repos/"
         f"{quote(repository, safe='/')}/actions/runs/{quote(run_id, safe='')}"
@@ -140,8 +143,7 @@ def _get_run_started_at(repository: str, token: str, run_id: str) -> datetime:
             "User-Agent": "Ws-Web-relic-data-schedule-guard",
         },
     )
-    with urlopen(request, timeout=20) as response:
-        payload = json.load(response)
+    payload = bounded_read(lambda seconds: json_once(request, seconds), "Relic current run", deadline)
     return _parse_run_started_at(payload)
 
 
@@ -182,8 +184,15 @@ def main() -> int:
         repository = os.environ["GITHUB_REPOSITORY"]
         token = os.environ["GH_TOKEN"]
         run_id = os.environ["GITHUB_RUN_ID"]
-        runs = _list_workflow_runs(repository, token)
-        run_started_at = _get_run_started_at(repository, token, run_id)
+        deadline = monotonic_deadline(100)
+        runs = _list_workflow_runs(repository, token, deadline)
+        current = [run for run in runs if str(run.get("id")) == run_id]
+        if len(current) > 1:
+            raise ValueError("GitHub Actions returned ambiguous current-run evidence")
+        if current and current[0].get("run_started_at"):
+            run_started_at = _parse_run_started_at(current[0])
+        else:
+            run_started_at = _get_run_started_at(repository, token, run_id, deadline)
         runner_clock = datetime.now(timezone.utc)
         hour_start = run_started_at.replace(minute=0, second=0, microsecond=0)
         peer_runs = [
@@ -250,6 +259,10 @@ def main() -> int:
         else:
             print("No duplicate run found; data update will run.")
         return 0
+    except RuntimeError as error:
+        _write_output(False)
+        print(f"Could not verify peer runs; data update skipped ({error}).", file=sys.stderr)
+        return 1
     except Exception:
         # Do not log request details or headers. Missing/invalid API data must not
         # trigger a second price sample when dispatch status cannot be verified.

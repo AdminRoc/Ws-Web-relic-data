@@ -62,7 +62,7 @@ class RelicMonitorGuardTests(unittest.TestCase):
         env = {"GITHUB_EVENT_NAME": event, "GITHUB_REPOSITORY": "AdminRoc/Ws-Web-relic-data",
                "GH_TOKEN": "fixture-secret", "PARENT_RUN_ID": "123", "PARENT_RUN_ATTEMPT": attempt}
         with (patch.dict("os.environ", env, clear=True),
-              patch(prefix + ".urlopen", side_effect=responses) as request,
+              patch("scripts.github_read.urlopen", side_effect=responses) as request,
               patch("time.sleep") as delay,
               patch(prefix + "._write_output") as output,
               patch("sys.stdout", new_callable=io.StringIO) as stdout,
@@ -84,7 +84,7 @@ class RelicMonitorGuardTests(unittest.TestCase):
         output.assert_called_once_with(True)
         self.assertEqual(request.call_count, 3)
         self.assertEqual(delay.call_args_list, [call(2), call(5)])
-        self.assertIn("HTTP 502", logs)
+        self.assertIn("server-error http=502", logs)
         self.assertIn("build step missing", logs)
 
     def test_publish_only_after_transient_failure_still_skips(self):
@@ -105,7 +105,7 @@ class RelicMonitorGuardTests(unittest.TestCase):
 
     def test_terminal_cases_do_not_retry(self):
         duplicate = {"name": RELIC_BUILD_STEP, "conclusion": "success"}
-        for response, reason in [(http_error(403), "HTTP 403"), (jobs_response(duplicate, duplicate), "ambiguous")]:
+        for response, reason in [(http_error(403), "permission http=403"), (jobs_response(duplicate, duplicate), "ambiguous")]:
             with self.subTest(reason=reason):
                 result, output, request, delay, logs = self.run_guard([response])
                 self.assertEqual(result, 1)
@@ -126,7 +126,7 @@ class RelicMonitorGuardTests(unittest.TestCase):
         output.assert_not_called()
         request.assert_called_once()
         delay.assert_not_called()
-        self.assertIn("Retry-After exceeds", logs)
+        self.assertIn("time-budget no retry", logs)
 
     def test_incomplete_api_metadata_and_http_date_retry_after(self):
         build = {"name": RELIC_BUILD_STEP, "conclusion": "success"}
@@ -140,8 +140,41 @@ class RelicMonitorGuardTests(unittest.TestCase):
         output.assert_called_once_with(True)
         self.assertEqual(request.call_count, 4)
         self.assertEqual(delay.call_args_list, [call(6), call(5), call(10)])
-        self.assertIn("unreadable JSON", logs)
+        self.assertIn("invalid-json", logs)
         self.assertIn("build step conclusion missing", logs)
+
+    def test_primary_limit_uses_reset_and_retry_after_for_the_same_attempt(self):
+        build = {"name": RELIC_BUILD_STEP, "conclusion": "success"}
+        with patch("time.time", return_value=100):
+            result, output, request, delay, logs = self.run_guard([
+                http_error(403, {"X-RateLimit-Remaining": "0", "X-RateLimit-Reset": "112", "Retry-After": "7"}),
+                jobs_response(build),
+            ])
+        self.assertEqual(result, 0)
+        self.assertEqual(request.call_count, 2)
+        delay.assert_called_once_with(12)
+        output.assert_called_once_with(True)
+        self.assertIn("primary-rate-limit", logs)
+
+    def test_secondary_403_without_headers_waits_at_least_one_minute(self):
+        build = {"name": RELIC_BUILD_STEP, "conclusion": "success"}
+        error = HTTPError("https://api.github.com", 403, "forbidden", None,
+                          io.BytesIO(b'{"message":"You have exceeded a secondary rate limit."}'))
+        result, output, request, delay, logs = self.run_guard([error, jobs_response(build)])
+        self.assertEqual(result, 0)
+        self.assertEqual(request.call_count, 2)
+        delay.assert_called_once_with(60)
+        output.assert_called_once_with(True)
+        self.assertIn("secondary-rate-limit", logs)
+
+    def test_transport_timeout_retries_without_changing_the_attempt(self):
+        build = {"name": RELIC_BUILD_STEP, "conclusion": "success"}
+        result, output, request, delay, logs = self.run_guard([TimeoutError("private request details"), jobs_response(build)])
+        self.assertEqual(result, 0)
+        self.assertEqual(request.call_count, 2)
+        delay.assert_called_once_with(2)
+        output.assert_called_once_with(True)
+        self.assertIn("timeout", logs)
 
     def test_manual_trigger_and_invalid_attempt_make_no_api_requests(self):
         result, output, request, delay, _ = self.run_guard([], event="workflow_dispatch")

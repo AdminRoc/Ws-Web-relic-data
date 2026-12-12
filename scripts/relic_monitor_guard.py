@@ -3,17 +3,16 @@
 
 from __future__ import annotations
 
-import json
 import os
 import re
 import sys
-import time
-from datetime import timezone
-from email.utils import parsedate_to_datetime
-from http.client import HTTPException
-from urllib.error import HTTPError
 from urllib.parse import quote
-from urllib.request import Request, urlopen
+from urllib.request import Request
+
+if __package__:
+    from .github_read import ReadFailure, bounded_read, json_once, monotonic_deadline
+else:
+    from github_read import ReadFailure, bounded_read, json_once, monotonic_deadline
 
 
 RELIC_BUILD_STEP = "Build Relic Database (A)"
@@ -63,7 +62,7 @@ def should_run(event_name: str, jobs: object = None) -> bool:
     return builds[0].get("conclusion") == "success"
 
 
-def _get_parent_jobs(repository: str, token: str, run_id: str, attempt: str) -> list[dict]:
+def _get_parent_jobs(repository: str, token: str, run_id: str, attempt: str, timeout: float) -> list[dict]:
     if not re.fullmatch(r"[1-9][0-9]*", run_id) or not re.fullmatch(r"[1-9][0-9]*", attempt):
         raise InvalidEvidence("parent workflow run ID or attempt is invalid")
     url = (
@@ -79,8 +78,7 @@ def _get_parent_jobs(repository: str, token: str, run_id: str, attempt: str) -> 
             "User-Agent": "Ws-Web-relic-data-monitor-guard",
         },
     )
-    with urlopen(request, timeout=REQUEST_TIMEOUT) as response:
-        payload = json.load(response)
+    payload = json_once(request, timeout)
 
     jobs = payload.get("jobs") if isinstance(payload, dict) else None
     if not isinstance(jobs, list):
@@ -88,43 +86,16 @@ def _get_parent_jobs(repository: str, token: str, run_id: str, attempt: str) -> 
     return jobs
 
 
-def _retry_after_seconds(header: str) -> float:
-    if header.isascii() and header.isdecimal():
-        return float(header)
-    try:
-        retry_at = parsedate_to_datetime(header)
-        return max(0, retry_at.replace(tzinfo=retry_at.tzinfo or timezone.utc).timestamp() - time.time())
-    except (ValueError, TypeError, OverflowError, OSError):
-        return 0
-
-
 def _verify_parent_build(repository: str, token: str, run_id: str, attempt: str) -> bool:
-    # Every GET stays pinned to the triggering run attempt. Never fall back to latest jobs.
-    for index, backoff in enumerate((*RETRY_DELAYS, None), start=1):
-        server_delay = 0
+    def check(timeout):
         try:
-            return should_run("workflow_run", _get_parent_jobs(repository, token, run_id, attempt))
-        except HTTPError as error:
-            reason = f"Jobs API HTTP {error.code}"
-            if error.code not in (408, 425, 429) and not 500 <= error.code <= 599:
-                raise InvalidEvidence(reason) from None
-            if error.headers:
-                server_delay = _retry_after_seconds(error.headers.get("Retry-After", ""))
+            return should_run("workflow_run", _get_parent_jobs(repository, token, run_id, attempt, timeout))
         except PendingEvidence as error:
-            reason = str(error)
-        except (json.JSONDecodeError, UnicodeError):
-            reason = "Jobs API returned unreadable JSON"
-        except (OSError, HTTPException):
-            reason = "Jobs API transport failure or timeout"
+            raise ReadFailure("pending-evidence", detail=error) from None
 
-        if backoff is None:
-            raise InvalidEvidence(f"{reason}; exhausted {index} attempts")
-        if server_delay > RETRY_DELAYS[-1]:
-            raise InvalidEvidence(f"{reason}; Retry-After exceeds the guard wait limit")
-        delay = max(backoff, server_delay)
-        print(f"Jobs check {index} failed ({reason}); retrying in {delay:g}s.", flush=True)
-        time.sleep(delay)
-    raise AssertionError("parent build verification exhausted without a result")
+    # All reads stay on the exact triggering attempt and share the 100 s budget.
+    return bounded_read(check, "Relic parent attempt jobs", monotonic_deadline(100),
+                        timeout=REQUEST_TIMEOUT, delays=RETRY_DELAYS)
 
 
 def _write_output(value: bool) -> None:
@@ -152,7 +123,7 @@ def main() -> int:
         else:
             print("Lifecycle monitor skipped: parent did not build the relic catalog successfully.")
         return 0
-    except InvalidEvidence as error:
+    except (InvalidEvidence, RuntimeError) as error:
         print(f"::error::Could not verify the parent producer job ({error}); refusing lifecycle rebuild.", file=sys.stderr)
         return 1
     except Exception:
