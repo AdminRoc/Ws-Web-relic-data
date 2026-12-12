@@ -28277,6 +28277,17 @@
         }
       },
       {
+        "name": "Carrier Prime Blueprint",
+        "urlName": "carrier_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
         "name": "Vectis Prime Barrel",
         "urlName": "vectis_prime_barrel",
         "rarity": "Common",
@@ -28318,17 +28329,6 @@
           "Flawless": 6.0,
           "Exceptional": 4.0,
           "Intact": 2.0
-        }
-      },
-      {
-        "name": "Carrier Prime Blueprint",
-        "urlName": "carrier_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
         }
       }
     ]
@@ -38073,6 +38073,17 @@
         }
       },
       {
+        "name": "Carrier Prime Blueprint",
+        "urlName": "carrier_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
         "name": "Vectis Prime Barrel",
         "urlName": "vectis_prime_barrel",
         "rarity": "Common",
@@ -38103,17 +38114,6 @@
           "Flawless": 6.0,
           "Exceptional": 4.0,
           "Intact": 2.0
-        }
-      },
-      {
-        "name": "Carrier Prime Blueprint",
-        "urlName": "carrier_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
         }
       }
     ]
@@ -41223,6 +41223,17 @@
         }
       },
       {
+        "name": "Carrier Prime Blueprint",
+        "urlName": "carrier_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
         "name": "Spira Prime Blueprint",
         "urlName": "spira_prime_blueprint",
         "rarity": "Common",
@@ -41242,17 +41253,6 @@
           "Flawless": 6.0,
           "Exceptional": 4.0,
           "Intact": 2.0
-        }
-      },
-      {
-        "name": "Carrier Prime Blueprint",
-        "urlName": "carrier_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
         }
       }
     ]
@@ -41932,6 +41932,17 @@
         }
       },
       {
+        "name": "Carrier Prime Blueprint",
+        "urlName": "carrier_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
         "name": "Volt Prime Chassis Blueprint",
         "urlName": "volt_prime_chassis_blueprint",
         "rarity": "Uncommon",
@@ -41974,17 +41985,6 @@
           "Flawless": 20.0,
           "Radiant": 16.67
         }
-      },
-      {
-        "name": "Carrier Prime Blueprint",
-        "urlName": "carrier_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
       }
     ]
   },
@@ -42007,6 +42007,17 @@
       {
         "name": "Lex Prime Barrel",
         "urlName": "lex_prime_barrel",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Carrier Prime Blueprint",
+        "urlName": "carrier_prime_blueprint",
         "rarity": "Common",
         "chances": {
           "Intact": 25.33,
@@ -42046,17 +42057,6 @@
           "Flawless": 17.0,
           "Exceptional": 13.0,
           "Intact": 11.0
-        }
-      },
-      {
-        "name": "Carrier Prime Blueprint",
-        "urlName": "carrier_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
         }
       }
     ]
@@ -54439,6 +54439,17 @@
         }
       },
       {
+        "name": "Carrier Prime Blueprint",
+        "urlName": "carrier_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
         "name": "Spira Prime Blade",
         "urlName": "spira_prime_blade",
         "rarity": "Rare",
@@ -54452,17 +54463,6 @@
       {
         "name": "Soma Prime Barrel",
         "urlName": "soma_prime_barrel",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Carrier Prime Blueprint",
-        "urlName": "carrier_prime_blueprint",
         "rarity": "Common",
         "chances": {
           "Intact": 25.33,
@@ -60337,6 +60337,80 @@
       "marketId": "6b198c67093df71c914b3eb4"
     }
   },
+  "meso_v21_relic": {
+    "name": "Meso V21",
+    "tier": "Meso",
+    "vaulted": false,
+    "rewards": [
+      {
+        "name": "Lex Prime Blueprint",
+        "urlName": "lex_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Kompressa Prime Receiver",
+        "urlName": "kompressa_prime_receiver",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "2X Forma Blueprint",
+        "urlName": "",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Paris Prime Upper Limb",
+        "urlName": "paris_prime_upper_limb",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Kestrel Prime Blade",
+        "urlName": "kestrel_prime_blade",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Vitrica Prime Handle",
+        "urlName": "vitrica_prime_handle",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      }
+    ],
+    "dropRotationEvidence": "de-pc-tau-hotfix-45-0-2"
+  },
   "axi_a24_relic": {
     "name": "Axi A24",
     "tier": "Axi",
@@ -60753,8 +60827,8 @@
         }
       },
       {
-        "name": "Vectis Prime Barrel",
-        "urlName": "vectis_prime_barrel",
+        "name": "Carrier Prime Blueprint",
+        "urlName": "carrier_prime_blueprint",
         "rarity": "Common",
         "chances": {
           "Intact": 25.33,
@@ -60764,8 +60838,8 @@
         }
       },
       {
-        "name": "Carrier Prime Blueprint",
-        "urlName": "carrier_prime_blueprint",
+        "name": "Vectis Prime Barrel",
+        "urlName": "vectis_prime_barrel",
         "rarity": "Common",
         "chances": {
           "Intact": 25.33,
@@ -61408,80 +61482,5 @@
         }
       }
     ]
-  },
-  "meso_v21_relic": {
-    "name": "Meso V21",
-    "tier": "Meso",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Vitrica Prime Handle",
-        "urlName": "vitrica_prime_handle",
-        "rarity": "Rare",
-        "chances": {
-          "Intact": 2.0,
-          "Exceptional": 4.0,
-          "Flawless": 6.0,
-          "Radiant": 10.0
-        }
-      },
-      {
-        "name": "Kompressa Prime Receiver",
-        "urlName": "kompressa_prime_receiver",
-        "rarity": "Uncommon",
-        "chances": {
-          "Intact": 11.0,
-          "Exceptional": 13.0,
-          "Flawless": 17.0,
-          "Radiant": 20.0
-        }
-      },
-      {
-        "name": "2X Forma Blueprint",
-        "urlName": "",
-        "rarity": "Uncommon",
-        "chances": {
-          "Intact": 11.0,
-          "Exceptional": 13.0,
-          "Flawless": 17.0,
-          "Radiant": 20.0
-        }
-      },
-      {
-        "name": "Kestrel Prime Blade",
-        "urlName": "kestrel_prime_blade",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Paris Prime Upper Limb",
-        "urlName": "paris_prime_upper_limb",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Lex Prime Blueprint",
-        "urlName": "lex_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      }
-    ],
-    "dropRotationEvidence": "de-pc-tau-hotfix-45-0-2",
-    "openingRewardEvidence": "de-public-export-standard-refinement"
   }
 }
