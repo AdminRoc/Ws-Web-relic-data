@@ -481,7 +481,7 @@ def apply_reviewed_tau_hotfix_replacement(relics, previous_relics, official_keys
 
 
 def apply_reviewed_relic_acquisition(relics, drops, market_items, official_keys):
-    """Carry the shared exchange note only for the same active official relic."""
+    """Resolve ordinary availability before applying the independent exchange check."""
     market_by_slug = {}
     duplicate_slugs = set()
     market_ids = {}
@@ -492,11 +492,23 @@ def apply_reviewed_relic_acquisition(relics, drops, market_items, official_keys)
         market_by_slug[slug] = item
         market_ids[market_id] = market_ids.get(market_id, 0) + 1
 
+    reviewed = REVIEWED_TAU_ROTATION_RELICS.keys() | {TAU_HOTFIX_RETIRED_RELIC[0], TAU_HOTFIX_REPLACEMENT_RELIC[0]}
+    confirmed = 0
     for key in official_keys:
         relic = relics[key]
+        name = f'{relic["name"]} Relic'
+        # WFCD can mark a whole group vaulted while DE still lists current
+        # mission drops. Only positive, same-release acquisition evidence counts.
+        # Missing sources never establish retirement or create lifecycle events.
+        if (relic.get("vaulted") is True and key not in reviewed
+                and relic.get("tier") in {"Lith", "Meso", "Neo", "Axi"}
+                and any(is_regular_official_acquisition(row)
+                        for label in (name, name + " (Radiant)")
+                        for row in drops.get(label, {}).get("sources", []))):
+            relic["vaulted"] = False
+            confirmed += 1
         if relic.get("vaulted") is not False or key in duplicate_slugs:
             continue
-        name = f'{relic["name"]} Relic'
         note = drops.get(name, {}).get("acquisition")
         if not isinstance(note, dict) or note.get("kind") != "standing-exchange":
             continue
@@ -505,6 +517,8 @@ def apply_reviewed_relic_acquisition(relics, drops, market_items, official_keys)
         if (market_id and market_ids[market_id] == 1 and market_entry.get("en") == name
                 and note.get("marketId") == market_id):
             relic["acquisition"] = note.copy()
+    if confirmed:
+        print(f"  Confirmed ordinary acquisition despite WFCD vaulted flags: {confirmed}")
 
 
 def build():

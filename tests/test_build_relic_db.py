@@ -347,6 +347,45 @@ class TauHotfixRetirementTests(unittest.TestCase):
 
 
 class RelicAcquisitionTests(unittest.TestCase):
+    def test_regular_drop_overrides_wfcd_flag_before_exchange_identity_check(self):
+        from build_relic_db import apply_reviewed_relic_acquisition
+
+        key = "axi_b13_relic"
+        name = "Axi B13 Relic"
+        market = {"id": "6b198a22093df71c914b3eac", "slug": key, "en": name}
+        note = {"kind": "standing-exchange", "marketId": market["id"]}
+        row = {"section": "Missions", "source": "Perita/Garnet (Assassination)", "chance": 12.5}
+        for suffix in ("", " (Radiant)"):
+            for owner in (market, dict(market, id="other")):
+                with self.subTest(suffix=suffix, owner=owner["id"]):
+                    drops = {name: {"acquisition": note}}
+                    drops.setdefault(name + suffix, {})["sources"] = [row]
+                    relic = {"name": "Axi B13", "tier": "Axi", "vaulted": True}
+                    apply_reviewed_relic_acquisition({key: relic}, drops, [owner], {key})
+                    self.assertIs(relic["vaulted"], False)
+                    self.assertEqual(relic.get("acquisition"), note if owner == market else None)
+
+    def test_no_rotation_inference_from_unconfirmed_or_scoped_sources(self):
+        from build_relic_db import apply_reviewed_relic_acquisition
+
+        row = {"section": "Missions", "source": "Void/Hepit (Capture)", "chance": 12.5}
+        for name, entry, official in [
+            ("Axi A27", {"sources": [row]}, False),
+            ("Axi A27", {"historicalSources": [{"row": row}]}, True),
+            ("Axi A27", {"sources": [dict(row, source="Event: Void/Hepit (Capture)")]}, True),
+            ("Axi A27", {"sources": [dict(row, chance=0)]}, True),
+            ("Axi A27", {"sources": [dict(row, section="Relics")]}, True),
+            ("Meso V20", {"sources": [row]}, True),
+            ("Requiem I", {"sources": [row]}, True),
+            (next(iter(REVIEWED_TAU_ROTATION_RELICS.values())), {"sources": [row]}, True),
+        ]:
+            with self.subTest(name=name, entry=entry):
+                key = name.lower().replace(" ", "_") + "_relic"
+                relic = {"name": name, "tier": name.split()[0], "vaulted": True}
+                drops = {name + " Relic": entry}
+                apply_reviewed_relic_acquisition({key: relic}, drops, [], {key} if official else set())
+                self.assertIs(relic["vaulted"], True)
+
     def test_copies_standing_exchange_to_the_verified_active_relic_only(self):
         from build_relic_db import apply_reviewed_relic_acquisition
 

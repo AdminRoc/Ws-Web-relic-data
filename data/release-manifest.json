@@ -25,8 +25,8 @@
       "sha256": "36d66e3245e888e556dd3b25d56a160b51f4cf6a52d45ba87d6cae7b4cb5c1b4"
     },
     "relics.json": {
-      "bytes": 1470761,
-      "sha256": "d8248464f1206b9f3051555695e7c46de1e30fac5753633e14b604329b759817"
+      "bytes": 1477309,
+      "sha256": "f06d26f16821416cb9fe959ce06192c8da7c87043cb2a1d1eb42c7f22928b798"
     },
     "reward-items.json": {
       "bytes": 73916,
@@ -41,7 +41,7 @@
       "sha256": "3099bd35461a08078044d9218e910503d35d1e20e2bff3cd6c6515acadcd64ca"
     }
   },
-  "release_id": "54bff3a3dbc92ce3d689a6bcc5d0c28bd135c5c0e1cc7e5257b8f36825bc3018",
+  "release_id": "5c04031dfedf251a7a8d46fa447f4129c8fa2af76febc0c1bb23b66b960c1ad7",
   "repository": "AdminRoc/Ws-Web-relic-data",
   "schema_version": 1
 }

@@ -1172,7 +1172,7 @@
   "axi_a24_relic": {
     "name": "Axi A24",
     "tier": "Axi",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Alternox Prime Blueprint",
@@ -1245,7 +1245,7 @@
   "axi_a25_relic": {
     "name": "Axi A25",
     "tier": "Axi",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Fang Prime Blueprint",
@@ -1318,7 +1318,7 @@
   "axi_a27_relic": {
     "name": "Axi A27",
     "tier": "Axi",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Forma Blueprint",
@@ -1386,7 +1386,14 @@
           "Radiant": 16.67
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b1989d1093df71c914b3eaa"
+    }
   },
   "axi_a3_relic": {
     "name": "Axi A3",
@@ -2048,7 +2055,7 @@
   "axi_b13_relic": {
     "name": "Axi B13",
     "tier": "Axi",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "2X Forma Blueprint",
@@ -2116,7 +2123,14 @@
           "Radiant": 16.67
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198a22093df71c914b3eac"
+    }
   },
   "axi_b2_relic": {
     "name": "Axi B2",
@@ -3070,7 +3084,7 @@
   "axi_c14_relic": {
     "name": "Axi C14",
     "tier": "Axi",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Vadarya Prime Stock",
@@ -4531,7 +4545,7 @@
   "axi_f6_relic": {
     "name": "Axi F6",
     "tier": "Axi",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Forma Blueprint",
@@ -4599,7 +4613,14 @@
           "Intact": 11.0
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198a3e093df71c914b3eae"
+    }
   },
   "axi_g1_relic": {
     "name": "Axi G1",
@@ -6794,7 +6815,7 @@
   "axi_k13_relic": {
     "name": "Axi K13",
     "tier": "Axi",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Styanax Prime Blueprint",
@@ -6867,7 +6888,7 @@
   "axi_k14_relic": {
     "name": "Axi K14",
     "tier": "Axi",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Paris Prime Blueprint",
@@ -8911,7 +8932,7 @@
   "axi_n26_relic": {
     "name": "Axi N26",
     "tier": "Axi",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Forma Blueprint",
@@ -8979,7 +9000,14 @@
           "Radiant": 16.67
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198a8e093df71c914b3eb0"
+    }
   },
   "axi_n3_relic": {
     "name": "Axi N3",
@@ -11979,7 +12007,7 @@
   "axi_s22_relic": {
     "name": "Axi S22",
     "tier": "Axi",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Forma Blueprint",
@@ -12047,7 +12075,14 @@
           "Intact": 11.0
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198bda093df71c914b3eb2"
+    }
   },
   "axi_s3_relic": {
     "name": "Axi S3",
@@ -15557,7 +15592,7 @@
   "lith_a14_relic": {
     "name": "Lith A14",
     "tier": "Lith",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Forma Blueprint",
@@ -19501,7 +19536,7 @@
   "lith_g15_relic": {
     "name": "Lith G15",
     "tier": "Lith",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Paris Prime Grip",
@@ -19574,7 +19609,7 @@
   "lith_g16_relic": {
     "name": "Lith G16",
     "tier": "Lith",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Bronco Prime Receiver",
@@ -19642,7 +19677,14 @@
           "Intact": 2.0
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198c67093df71c914b3eb4"
+    }
   },
   "lith_g2_relic": {
     "name": "Lith G2",
@@ -22641,7 +22683,7 @@
   "lith_m11_relic": {
     "name": "Lith M11",
     "tier": "Lith",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Forma Blueprint",
@@ -22709,12 +22751,19 @@
           "Intact": 2.0
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198c7a093df71c914b3eb6"
+    }
   },
   "lith_m12_relic": {
     "name": "Lith M12",
     "tier": "Lith",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Forma Blueprint",
@@ -22782,7 +22831,14 @@
           "Intact": 11.0
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198c8e093df71c914b3eb8"
+    }
   },
   "lith_m2_relic": {
     "name": "Lith M2",
@@ -24247,7 +24303,7 @@
   "lith_n27_relic": {
     "name": "Lith N27",
     "tier": "Lith",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Forma Blueprint",
@@ -24315,7 +24371,14 @@
           "Intact": 2.0
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198ca1093df71c914b3eba"
+    }
   },
   "lith_n3_relic": {
     "name": "Lith N3",
@@ -25123,7 +25186,7 @@
   "lith_o8_relic": {
     "name": "Lith O8",
     "tier": "Lith",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "2X Forma Blueprint",
@@ -25191,7 +25254,14 @@
           "Radiant": 16.67
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198cb8093df71c914b3ebc"
+    }
   },
   "lith_p1_relic": {
     "name": "Lith P1",
@@ -25269,7 +25339,7 @@
   "lith_p10_relic": {
     "name": "Lith P10",
     "tier": "Lith",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Forma Blueprint",
@@ -26510,7 +26580,7 @@
   "lith_r6_relic": {
     "name": "Lith R6",
     "tier": "Lith",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Fang Prime Handle",
@@ -29285,7 +29355,7 @@
   "lith_v12_relic": {
     "name": "Lith V12",
     "tier": "Lith",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Braton Prime Blueprint",
@@ -29431,7 +29501,7 @@
   "lith_v20_relic": {
     "name": "Lith V20",
     "tier": "Lith",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "2X Forma Blueprint",
@@ -31767,7 +31837,7 @@
   "meso_b14_relic": {
     "name": "Meso B14",
     "tier": "Meso",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Forma Blueprint",
@@ -31835,7 +31905,14 @@
           "Intact": 11.0
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198cf3093df71c914b3ec2"
+    }
   },
   "meso_b2_relic": {
     "name": "Meso B2",
@@ -32644,7 +32721,7 @@
   "meso_c16_relic": {
     "name": "Meso C16",
     "tier": "Meso",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "2X Forma Blueprint",
@@ -32712,7 +32789,14 @@
           "Radiant": 16.67
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198d2f093df71c914b3ec4"
+    }
   },
   "meso_c2_relic": {
     "name": "Meso C2",
@@ -33374,7 +33458,7 @@
   "meso_d10_relic": {
     "name": "Meso D10",
     "tier": "Meso",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Forma Blueprint",
@@ -34617,7 +34701,7 @@
   "meso_e9_relic": {
     "name": "Meso E9",
     "tier": "Meso",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Forma Blueprint",
@@ -34685,7 +34769,14 @@
           "Intact": 11.0
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198d4e093df71c914b3ec6"
+    }
   },
   "meso_f1_relic": {
     "name": "Meso F1",
@@ -41844,7 +41935,7 @@
   "meso_s16_relic": {
     "name": "Meso S16",
     "tier": "Meso",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Alternox Prime Receiver",
@@ -41990,7 +42081,7 @@
   "meso_s23_relic": {
     "name": "Meso S23",
     "tier": "Meso",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "2X Forma Blueprint",
@@ -42058,12 +42149,19 @@
           "Radiant": 16.67
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198d68093df71c914b3ec8"
+    }
   },
   "meso_s24_relic": {
     "name": "Meso S24",
     "tier": "Meso",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Forma Blueprint",
@@ -42131,7 +42229,14 @@
           "Radiant": 16.67
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198cdc093df71c914b3ec0"
+    }
   },
   "meso_s3_relic": {
     "name": "Meso S3",
@@ -43889,7 +43994,7 @@
   "meso_v18_relic": {
     "name": "Meso V18",
     "tier": "Meso",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Burston Prime Receiver",
@@ -43962,7 +44067,7 @@
   "meso_v19_relic": {
     "name": "Meso V19",
     "tier": "Meso",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "2X Forma Blueprint",
@@ -44030,7 +44135,14 @@
           "Radiant": 16.67
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198d7a093df71c914b3eca"
+    }
   },
   "meso_v2_relic": {
     "name": "Meso V2",
@@ -46300,7 +46412,7 @@
   "neo_a17_relic": {
     "name": "Neo A17",
     "tier": "Neo",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Daikyu Prime String",
@@ -46446,7 +46558,7 @@
   "neo_a26_relic": {
     "name": "Neo A26",
     "tier": "Neo",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "2X Forma Blueprint",
@@ -46514,7 +46626,14 @@
           "Intact": 11.0
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198d91093df71c914b3ecc"
+    }
   },
   "neo_a3_relic": {
     "name": "Neo A3",
@@ -47907,7 +48026,7 @@
   "neo_c12_relic": {
     "name": "Neo C12",
     "tier": "Neo",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Forma Blueprint",
@@ -48710,7 +48829,7 @@
   "neo_d11_relic": {
     "name": "Neo D11",
     "tier": "Neo",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Forma Blueprint",
@@ -48778,7 +48897,14 @@
           "Intact": 11.0
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198daa093df71c914b3ece"
+    }
   },
   "neo_d2_relic": {
     "name": "Neo D2",
@@ -52214,7 +52340,7 @@
   "neo_l9_relic": {
     "name": "Neo L9",
     "tier": "Neo",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Forma Blueprint",
@@ -52282,7 +52408,14 @@
           "Radiant": 16.67
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198dbb093df71c914b3ed0"
+    }
   },
   "neo_m1_relic": {
     "name": "Neo M1",
@@ -56083,7 +56216,7 @@
   "neo_r6_relic": {
     "name": "Neo R6",
     "tier": "Neo",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Braton Prime Barrel",
@@ -56156,7 +56289,7 @@
   "neo_r7_relic": {
     "name": "Neo R7",
     "tier": "Neo",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "Forma Blueprint",
@@ -56224,12 +56357,19 @@
           "Radiant": 16.67
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198dcb093df71c914b3ed2"
+    }
   },
   "neo_r8_relic": {
     "name": "Neo R8",
     "tier": "Neo",
-    "vaulted": true,
+    "vaulted": false,
     "rewards": [
       {
         "name": "2X Forma Blueprint",
@@ -56297,7 +56437,14 @@
           "Radiant": 16.67
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198de9093df71c914b3ed4"
+    }
   },
   "neo_s1_relic": {
     "name": "Neo S1",
