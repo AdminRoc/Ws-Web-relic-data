@@ -1169,6 +1169,225 @@
       }
     ]
   },
+  "axi_a24_relic": {
+    "name": "Axi A24",
+    "tier": "Axi",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Alternox Prime Blueprint",
+        "urlName": "alternox_prime_blueprint",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Daikyu Prime Upper Limb",
+        "urlName": "daikyu_prime_upper_limb",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Afentis Prime Barrel",
+        "urlName": "afentis_prime_barrel",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Yareli Prime Chassis Blueprint",
+        "urlName": "yareli_prime_chassis_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Vitrica Prime Blueprint",
+        "urlName": "vitrica_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Bronco Prime Blueprint",
+        "urlName": "bronco_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      }
+    ]
+  },
+  "axi_a25_relic": {
+    "name": "Axi A25",
+    "tier": "Axi",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Fang Prime Blueprint",
+        "urlName": "fang_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Venato Prime Handle",
+        "urlName": "venato_prime_handle",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Athodai Prime Barrel",
+        "urlName": "athodai_prime_barrel",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Vadarya Prime Receiver",
+        "urlName": "vadarya_prime_receiver",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Styanax Prime Systems Blueprint",
+        "urlName": "styanax_prime_systems_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Corufell Prime Stock",
+        "urlName": "corufell_prime_stock",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      }
+    ]
+  },
+  "axi_a27_relic": {
+    "name": "Axi A27",
+    "tier": "Axi",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Forma Blueprint",
+        "urlName": "",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Akjagara Prime Barrel",
+        "urlName": "akjagara_prime_barrel",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Scindo Prime Handle",
+        "urlName": "scindo_prime_handle",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Mag Prime Chassis Blueprint",
+        "urlName": "mag_prime_chassis_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Ember Prime Neuroptics Blueprint",
+        "urlName": "ember_prime_neuroptics_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Hikou Prime Blueprint",
+        "urlName": "hikou_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      }
+    ]
+  },
   "axi_a3_relic": {
     "name": "Axi A3",
     "tier": "Axi",
@@ -1816,6 +2035,79 @@
       {
         "name": "Nautilus Prime Carapace",
         "urlName": "nautilus_prime_carapace",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      }
+    ]
+  },
+  "axi_b13_relic": {
+    "name": "Axi B13",
+    "tier": "Axi",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "2X Forma Blueprint",
+        "urlName": "",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Boar Prime Stock",
+        "urlName": "boar_prime_stock",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Frost Prime Systems Blueprint",
+        "urlName": "frost_prime_systems_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Mesa Prime Chassis Blueprint",
+        "urlName": "mesa_prime_chassis_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Carrier Prime Blueprint",
+        "urlName": "carrier_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Vectis Prime Barrel",
+        "urlName": "vectis_prime_barrel",
         "rarity": "Common",
         "chances": {
           "Intact": 25.33,
@@ -2771,6 +3063,79 @@
           "Exceptional": 23.33,
           "Flawless": 20.0,
           "Radiant": 16.67
+        }
+      }
+    ]
+  },
+  "axi_c14_relic": {
+    "name": "Axi C14",
+    "tier": "Axi",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Vadarya Prime Stock",
+        "urlName": "vadarya_prime_stock",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "2X Forma Blueprint",
+        "urlName": "",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Burston Prime Stock",
+        "urlName": "burston_prime_stock",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Daikyu Prime Blueprint",
+        "urlName": "daikyu_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Citrine Prime Blueprint",
+        "urlName": "citrine_prime_blueprint",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Perigale Prime Receiver",
+        "urlName": "perigale_prime_receiver",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
         }
       }
     ]
@@ -4153,6 +4518,79 @@
       {
         "name": "Lavos Prime Blueprint",
         "urlName": "lavos_prime_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      }
+    ]
+  },
+  "axi_f6_relic": {
+    "name": "Axi F6",
+    "tier": "Axi",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Forma Blueprint",
+        "urlName": "",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Bronco Prime Barrel",
+        "urlName": "bronco_prime_barrel",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Latron Prime Barrel",
+        "urlName": "latron_prime_barrel",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Frost Prime Blueprint",
+        "urlName": "frost_prime_blueprint",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Redeemer Prime Blueprint",
+        "urlName": "redeemer_prime_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Reaper Prime Blade",
+        "urlName": "reaper_prime_blade",
         "rarity": "Uncommon",
         "chances": {
           "Radiant": 20.0,
@@ -6353,6 +6791,152 @@
       }
     ]
   },
+  "axi_k13_relic": {
+    "name": "Axi K13",
+    "tier": "Axi",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Styanax Prime Blueprint",
+        "urlName": "styanax_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Kestrel Prime Blueprint",
+        "urlName": "kestrel_prime_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Kompressa Prime Barrel",
+        "urlName": "kompressa_prime_barrel",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Rauta Prime Stock",
+        "urlName": "rauta_prime_stock",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Steflos Prime Receiver",
+        "urlName": "steflos_prime_receiver",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Caliban Prime Chassis Blueprint",
+        "urlName": "caliban_prime_chassis_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      }
+    ]
+  },
+  "axi_k14_relic": {
+    "name": "Axi K14",
+    "tier": "Axi",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Paris Prime Blueprint",
+        "urlName": "paris_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Lex Prime Barrel",
+        "urlName": "lex_prime_barrel",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Kompressa Prime Receiver",
+        "urlName": "kompressa_prime_receiver",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Kullervo Prime Neuroptics Blueprint",
+        "urlName": "kullervo_prime_neuroptics_blueprint",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Gyre Prime Chassis Blueprint",
+        "urlName": "gyre_prime_chassis_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Afentis Prime Handle",
+        "urlName": "afentis_prime_handle",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      }
+    ]
+  },
   "axi_k2_relic": {
     "name": "Axi K2",
     "tier": "Axi",
@@ -8320,6 +8904,79 @@
           "Flawless": 17.0,
           "Exceptional": 13.0,
           "Intact": 11.0
+        }
+      }
+    ]
+  },
+  "axi_n26_relic": {
+    "name": "Axi N26",
+    "tier": "Axi",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Forma Blueprint",
+        "urlName": "",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Vasto Prime Receiver",
+        "urlName": "vasto_prime_receiver",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Nyx Prime Neuroptics Blueprint",
+        "urlName": "nyx_prime_neuroptics_blueprint",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Volt Prime Chassis Blueprint",
+        "urlName": "volt_prime_chassis_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Scindo Prime Blueprint",
+        "urlName": "scindo_prime_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Reaper Prime Handle",
+        "urlName": "reaper_prime_handle",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
         }
       }
     ]
@@ -11318,6 +11975,79 @@
       }
     ],
     "dropRotationEvidence": "de-pc-tau-drop-tables"
+  },
+  "axi_s22_relic": {
+    "name": "Axi S22",
+    "tier": "Axi",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Forma Blueprint",
+        "urlName": "",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Vasto Prime Blueprint",
+        "urlName": "vasto_prime_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Ash Prime Chassis Blueprint",
+        "urlName": "ash_prime_chassis_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Frost Prime Neuroptics Blueprint",
+        "urlName": "frost_prime_neuroptics_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Scindo Prime Blade",
+        "urlName": "scindo_prime_blade",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Nova Prime Blueprint",
+        "urlName": "nova_prime_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      }
+    ]
   },
   "axi_s3_relic": {
     "name": "Axi S3",
@@ -14823,6 +15553,79 @@
       }
     ],
     "dropRotationEvidence": "de-pc-tau-drop-tables"
+  },
+  "lith_a14_relic": {
+    "name": "Lith A14",
+    "tier": "Lith",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Forma Blueprint",
+        "urlName": "",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Braton Prime Stock",
+        "urlName": "braton_prime_stock",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Alternox Prime Stock",
+        "urlName": "alternox_prime_stock",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Orthos Prime Handle",
+        "urlName": "orthos_prime_handle",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Athodai Prime Receiver",
+        "urlName": "athodai_prime_receiver",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Kullervo Prime Chassis Blueprint",
+        "urlName": "kullervo_prime_chassis_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      }
+    ]
   },
   "lith_a2_relic": {
     "name": "Lith A2",
@@ -18695,6 +19498,152 @@
     ],
     "dropRotationEvidence": "de-pc-tau-drop-tables"
   },
+  "lith_g15_relic": {
+    "name": "Lith G15",
+    "tier": "Lith",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Paris Prime Grip",
+        "urlName": "paris_prime_grip",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Akbronco Prime Blueprint",
+        "urlName": "akbronco_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Lex Prime Receiver",
+        "urlName": "lex_prime_receiver",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "2X Forma Blueprint",
+        "urlName": "",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Fang Prime Blade",
+        "urlName": "fang_prime_blade",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Gyre Prime Neuroptics Blueprint",
+        "urlName": "gyre_prime_neuroptics_blueprint",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      }
+    ]
+  },
+  "lith_g16_relic": {
+    "name": "Lith G16",
+    "tier": "Lith",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Bronco Prime Receiver",
+        "urlName": "bronco_prime_receiver",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "2X Forma Blueprint",
+        "urlName": "",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Sicarus Prime Blueprint",
+        "urlName": "sicarus_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Rhino Prime Systems Blueprint",
+        "urlName": "rhino_prime_systems_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Boltor Prime Receiver",
+        "urlName": "boltor_prime_receiver",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Glaive Prime Blueprint",
+        "urlName": "glaive_prime_blueprint",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      }
+    ]
+  },
   "lith_g2_relic": {
     "name": "Lith G2",
     "tier": "Lith",
@@ -21689,6 +22638,152 @@
       }
     ]
   },
+  "lith_m11_relic": {
+    "name": "Lith M11",
+    "tier": "Lith",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Forma Blueprint",
+        "urlName": "",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Volt Prime Systems Blueprint",
+        "urlName": "volt_prime_systems_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Akjagara Prime Link",
+        "urlName": "akjagara_prime_link",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Bo Prime Blueprint",
+        "urlName": "bo_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Wyrm Prime Cerebrum",
+        "urlName": "wyrm_prime_cerebrum",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Mag Prime Blueprint",
+        "urlName": "mag_prime_blueprint",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      }
+    ]
+  },
+  "lith_m12_relic": {
+    "name": "Lith M12",
+    "tier": "Lith",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Forma Blueprint",
+        "urlName": "",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Bo Prime Ornament",
+        "urlName": "bo_prime_ornament",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Mesa Prime Neuroptics Blueprint",
+        "urlName": "mesa_prime_neuroptics_blueprint",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Mag Prime Systems Blueprint",
+        "urlName": "mag_prime_systems_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Nyx Prime Chassis Blueprint",
+        "urlName": "nyx_prime_chassis_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Vectis Prime Blueprint",
+        "urlName": "vectis_prime_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      }
+    ]
+  },
   "lith_m2_relic": {
     "name": "Lith M2",
     "tier": "Lith",
@@ -23149,6 +24244,79 @@
       }
     ]
   },
+  "lith_n27_relic": {
+    "name": "Lith N27",
+    "tier": "Lith",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Forma Blueprint",
+        "urlName": "",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Ash Prime Blueprint",
+        "urlName": "ash_prime_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Reaper Prime Blueprint",
+        "urlName": "reaper_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Dakra Prime Blueprint",
+        "urlName": "dakra_prime_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Hikou Prime Stars",
+        "urlName": "hikou_prime_stars",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Nova Prime Chassis Blueprint",
+        "urlName": "nova_prime_chassis_blueprint",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      }
+    ]
+  },
   "lith_n3_relic": {
     "name": "Lith N3",
     "tier": "Lith",
@@ -23952,6 +25120,79 @@
       }
     ]
   },
+  "lith_o8_relic": {
+    "name": "Lith O8",
+    "tier": "Lith",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "2X Forma Blueprint",
+        "urlName": "",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Odonata Prime Wings Blueprint",
+        "urlName": "odonata_prime_wings_blueprint",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Latron Prime Receiver",
+        "urlName": "latron_prime_receiver",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Mesa Prime Systems Blueprint",
+        "urlName": "mesa_prime_systems_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Redeemer Prime Blade",
+        "urlName": "redeemer_prime_blade",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Loki Prime Neuroptics Blueprint",
+        "urlName": "loki_prime_neuroptics_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      }
+    ]
+  },
   "lith_p1_relic": {
     "name": "Lith P1",
     "tier": "Lith",
@@ -24021,6 +25262,79 @@
           "Flawless": 6.0,
           "Exceptional": 4.0,
           "Intact": 2.0
+        }
+      }
+    ]
+  },
+  "lith_p10_relic": {
+    "name": "Lith P10",
+    "tier": "Lith",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Forma Blueprint",
+        "urlName": "",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Burston Prime Blueprint",
+        "urlName": "burston_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Daikyu Prime Lower Limb",
+        "urlName": "daikyu_prime_lower_limb",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Caliban Prime Chassis Blueprint",
+        "urlName": "caliban_prime_chassis_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Perigale Prime Barrel",
+        "urlName": "perigale_prime_barrel",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Yareli Prime Blueprint",
+        "urlName": "yareli_prime_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
         }
       }
     ]
@@ -25183,6 +26497,79 @@
       {
         "name": "Revenant Prime Blueprint",
         "urlName": "revenant_prime_blueprint",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      }
+    ]
+  },
+  "lith_r6_relic": {
+    "name": "Lith R6",
+    "tier": "Lith",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Fang Prime Handle",
+        "urlName": "fang_prime_handle",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Styanax Prime Blueprint",
+        "urlName": "styanax_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "2X Forma Blueprint",
+        "urlName": "",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Perigale Prime Stock",
+        "urlName": "perigale_prime_stock",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Kompressa Prime Blueprint",
+        "urlName": "kompressa_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Rauta Prime Blueprint",
+        "urlName": "rauta_prime_blueprint",
         "rarity": "Rare",
         "chances": {
           "Radiant": 10.0,
@@ -27895,6 +29282,79 @@
     ],
     "dropRotationEvidence": "de-pc-tau-drop-tables"
   },
+  "lith_v12_relic": {
+    "name": "Lith V12",
+    "tier": "Lith",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Braton Prime Blueprint",
+        "urlName": "braton_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Bronco Prime Receiver",
+        "urlName": "bronco_prime_receiver",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Paris Prime String",
+        "urlName": "paris_prime_string",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Vadarya Prime Barrel",
+        "urlName": "vadarya_prime_barrel",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Voruna Prime Systems Blueprint",
+        "urlName": "voruna_prime_systems_blueprint",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Steflos Prime Stock",
+        "urlName": "steflos_prime_stock",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      }
+    ]
+  },
   "lith_v2_relic": {
     "name": "Lith V2",
     "tier": "Lith",
@@ -27964,6 +29424,79 @@
           "Flawless": 6.0,
           "Exceptional": 4.0,
           "Intact": 2.0
+        }
+      }
+    ]
+  },
+  "lith_v20_relic": {
+    "name": "Lith V20",
+    "tier": "Lith",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "2X Forma Blueprint",
+        "urlName": "",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Mag Prime Neuroptics Blueprint",
+        "urlName": "mag_prime_neuroptics_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Volt Prime Blueprint",
+        "urlName": "volt_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Latron Prime Stock",
+        "urlName": "latron_prime_stock",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Vectis Prime Receiver",
+        "urlName": "vectis_prime_receiver",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Wyrm Prime Systems",
+        "urlName": "wyrm_prime_systems",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
         }
       }
     ]
@@ -30231,6 +31764,79 @@
       }
     ]
   },
+  "meso_b14_relic": {
+    "name": "Meso B14",
+    "tier": "Meso",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Forma Blueprint",
+        "urlName": "",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Akbronco Prime Blueprint",
+        "urlName": "akbronco_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Glaive Prime Disc",
+        "urlName": "glaive_prime_disc",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Ankyros Prime Blueprint",
+        "urlName": "ankyros_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Boltor Prime Blueprint",
+        "urlName": "boltor_prime_blueprint",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Rhino Prime Chassis Blueprint",
+        "urlName": "rhino_prime_chassis_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      }
+    ]
+  },
   "meso_b2_relic": {
     "name": "Meso B2",
     "tier": "Meso",
@@ -31035,6 +32641,79 @@
     ],
     "dropRotationEvidence": "de-pc-tau-drop-tables"
   },
+  "meso_c16_relic": {
+    "name": "Meso C16",
+    "tier": "Meso",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "2X Forma Blueprint",
+        "urlName": "",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Ash Prime Neuroptics Blueprint",
+        "urlName": "ash_prime_neuroptics_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Odonata Prime Systems Blueprint",
+        "urlName": "odonata_prime_systems_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Carrier Prime Cerebrum",
+        "urlName": "carrier_prime_cerebrum",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Ember Prime Chassis Blueprint",
+        "urlName": "ember_prime_chassis_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Boar Prime Blueprint",
+        "urlName": "boar_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      }
+    ]
+  },
   "meso_c2_relic": {
     "name": "Meso C2",
     "tier": "Meso",
@@ -31688,6 +33367,79 @@
           "Flawless": 17.0,
           "Exceptional": 13.0,
           "Intact": 11.0
+        }
+      }
+    ]
+  },
+  "meso_d10_relic": {
+    "name": "Meso D10",
+    "tier": "Meso",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Forma Blueprint",
+        "urlName": "",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Voruna Prime Chassis Blueprint",
+        "urlName": "voruna_prime_chassis_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Daikyu Prime Grip",
+        "urlName": "daikyu_prime_grip",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Perigale Prime Blueprint",
+        "urlName": "perigale_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Sarofang Prime Blueprint",
+        "urlName": "sarofang_prime_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Gyre Prime Systems Blueprint",
+        "urlName": "gyre_prime_systems_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
         }
       }
     ]
@@ -32858,6 +34610,79 @@
           "Flawless": 6.0,
           "Exceptional": 4.0,
           "Intact": 2.0
+        }
+      }
+    ]
+  },
+  "meso_e9_relic": {
+    "name": "Meso E9",
+    "tier": "Meso",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Forma Blueprint",
+        "urlName": "",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Akjagara Prime Blueprint",
+        "urlName": "akjagara_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Ember Prime Blueprint",
+        "urlName": "ember_prime_blueprint",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Carrier Prime Carapace",
+        "urlName": "carrier_prime_carapace",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Nyx Prime Systems Blueprint",
+        "urlName": "nyx_prime_systems_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Bo Prime Handle",
+        "urlName": "bo_prime_handle",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
         }
       }
     ]
@@ -40016,6 +41841,79 @@
       }
     ]
   },
+  "meso_s16_relic": {
+    "name": "Meso S16",
+    "tier": "Meso",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Alternox Prime Receiver",
+        "urlName": "alternox_prime_receiver",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Bronco Prime Barrel",
+        "urlName": "bronco_prime_barrel",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Steflos Prime Barrel",
+        "urlName": "steflos_prime_barrel",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Venato Prime Blueprint",
+        "urlName": "venato_prime_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Kullervo Prime Systems Blueprint",
+        "urlName": "kullervo_prime_systems_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Corufell Prime Blueprint",
+        "urlName": "corufell_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      }
+    ]
+  },
   "meso_s2_relic": {
     "name": "Meso S2",
     "tier": "Meso",
@@ -40085,6 +41983,152 @@
           "Flawless": 6.0,
           "Exceptional": 4.0,
           "Intact": 2.0
+        }
+      }
+    ]
+  },
+  "meso_s23_relic": {
+    "name": "Meso S23",
+    "tier": "Meso",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "2X Forma Blueprint",
+        "urlName": "",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Carrier Prime Systems",
+        "urlName": "carrier_prime_systems",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Boar Prime Barrel",
+        "urlName": "boar_prime_barrel",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Hikou Prime Pouch",
+        "urlName": "hikou_prime_pouch",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Soma Prime Stock",
+        "urlName": "soma_prime_stock",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Nova Prime Systems Blueprint",
+        "urlName": "nova_prime_systems_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      }
+    ]
+  },
+  "meso_s24_relic": {
+    "name": "Meso S24",
+    "tier": "Meso",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Forma Blueprint",
+        "urlName": "",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Bronco Prime Blueprint",
+        "urlName": "bronco_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Ankyros Prime Blade",
+        "urlName": "ankyros_prime_blade",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Sicarus Prime Receiver",
+        "urlName": "sicarus_prime_receiver",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Rhino Prime Neuroptics Blueprint",
+        "urlName": "rhino_prime_neuroptics_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Boltor Prime Barrel",
+        "urlName": "boltor_prime_barrel",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
         }
       }
     ]
@@ -41842,6 +43886,152 @@
     ],
     "dropRotationEvidence": "de-pc-tau-drop-tables"
   },
+  "meso_v18_relic": {
+    "name": "Meso V18",
+    "tier": "Meso",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Burston Prime Receiver",
+        "urlName": "burston_prime_receiver",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Orthos Prime Blade",
+        "urlName": "orthos_prime_blade",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Caliban Prime Blueprint",
+        "urlName": "caliban_prime_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Athodai Prime Blueprint",
+        "urlName": "athodai_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Vadarya Prime Blueprint",
+        "urlName": "vadarya_prime_blueprint",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Rauta Prime Barrel",
+        "urlName": "rauta_prime_barrel",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      }
+    ]
+  },
+  "meso_v19_relic": {
+    "name": "Meso V19",
+    "tier": "Meso",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "2X Forma Blueprint",
+        "urlName": "",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Vectis Prime Stock",
+        "urlName": "vectis_prime_stock",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Wyrm Prime Blueprint",
+        "urlName": "wyrm_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Volt Prime Neuroptics Blueprint",
+        "urlName": "volt_prime_neuroptics_blueprint",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Soma Prime Blueprint",
+        "urlName": "soma_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Dakra Prime Handle",
+        "urlName": "dakra_prime_handle",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      }
+    ]
+  },
   "meso_v2_relic": {
     "name": "Meso V2",
     "tier": "Meso",
@@ -41914,6 +44104,80 @@
         }
       }
     ]
+  },
+  "meso_v20_relic": {
+    "name": "Meso V20",
+    "tier": "Meso",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Kompressa Prime Receiver",
+        "urlName": "kompressa_prime_receiver",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "2X Forma Blueprint",
+        "urlName": "",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Paris Prime Upper Limb",
+        "urlName": "paris_prime_upper_limb",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Kestrel Prime Blade",
+        "urlName": "kestrel_prime_blade",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Vadarya Prime Blueprint",
+        "urlName": "vadarya_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Vitrica Prime Handle",
+        "urlName": "vitrica_prime_handle",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      }
+    ],
+    "dropRotationEvidence": "de-pc-tau-hotfix-45-0-2"
   },
   "meso_v3_relic": {
     "name": "Meso V3",
@@ -44033,6 +46297,79 @@
     ],
     "dropRotationEvidence": "de-pc-tau-drop-tables"
   },
+  "neo_a17_relic": {
+    "name": "Neo A17",
+    "tier": "Neo",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Daikyu Prime String",
+        "urlName": "daikyu_prime_string",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Afentis Prime Blueprint",
+        "urlName": "afentis_prime_blueprint",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "2X Forma Blueprint",
+        "urlName": "",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Sarofang Prime Handle",
+        "urlName": "sarofang_prime_handle",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Alternox Prime Barrel",
+        "urlName": "alternox_prime_barrel",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Kullervo Prime Blueprint",
+        "urlName": "kullervo_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      }
+    ]
+  },
   "neo_a2_relic": {
     "name": "Neo A2",
     "tier": "Neo",
@@ -44096,6 +46433,79 @@
       {
         "name": "Zephyr Prime Chassis Blueprint",
         "urlName": "zephyr_prime_chassis_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      }
+    ]
+  },
+  "neo_a26_relic": {
+    "name": "Neo A26",
+    "tier": "Neo",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "2X Forma Blueprint",
+        "urlName": "",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Ash Prime Systems Blueprint",
+        "urlName": "ash_prime_systems_blueprint",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Boar Prime Receiver",
+        "urlName": "boar_prime_receiver",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Loki Prime Blueprint",
+        "urlName": "loki_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Frost Prime Chassis Blueprint",
+        "urlName": "frost_prime_chassis_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Soma Prime Receiver",
+        "urlName": "soma_prime_receiver",
         "rarity": "Uncommon",
         "chances": {
           "Radiant": 20.0,
@@ -45494,6 +47904,79 @@
     ],
     "dropRotationEvidence": "de-pc-tau-drop-tables"
   },
+  "neo_c12_relic": {
+    "name": "Neo C12",
+    "tier": "Neo",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Forma Blueprint",
+        "urlName": "",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Lex Prime Receiver",
+        "urlName": "lex_prime_receiver",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Burston Prime Blueprint",
+        "urlName": "burston_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Caliban Prime Systems Blueprint",
+        "urlName": "caliban_prime_systems_blueprint",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Gyre Prime Blueprint",
+        "urlName": "gyre_prime_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Vitrica Prime Blade",
+        "urlName": "vitrica_prime_blade",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      }
+    ]
+  },
   "neo_c2_relic": {
     "name": "Neo C2",
     "tier": "Neo",
@@ -46220,6 +48703,79 @@
           "Flawless": 6.0,
           "Exceptional": 4.0,
           "Intact": 2.0
+        }
+      }
+    ]
+  },
+  "neo_d11_relic": {
+    "name": "Neo D11",
+    "tier": "Neo",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Forma Blueprint",
+        "urlName": "",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Vasto Prime Barrel",
+        "urlName": "vasto_prime_barrel",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Dakra Prime Blade",
+        "urlName": "dakra_prime_blade",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Akjagara Prime Receiver",
+        "urlName": "akjagara_prime_receiver",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Nova Prime Neuroptics Blueprint",
+        "urlName": "nova_prime_neuroptics_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Loki Prime Chassis Blueprint",
+        "urlName": "loki_prime_chassis_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
         }
       }
     ]
@@ -49651,6 +52207,79 @@
           "Flawless": 17.0,
           "Exceptional": 13.0,
           "Intact": 11.0
+        }
+      }
+    ]
+  },
+  "neo_l9_relic": {
+    "name": "Neo L9",
+    "tier": "Neo",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Forma Blueprint",
+        "urlName": "",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Loki Prime Systems Blueprint",
+        "urlName": "loki_prime_systems_blueprint",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Wyrm Prime Carapace",
+        "urlName": "wyrm_prime_carapace",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Odonata Prime Blueprint",
+        "urlName": "odonata_prime_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Mesa Prime Blueprint",
+        "urlName": "mesa_prime_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Soma Prime Barrel",
+        "urlName": "soma_prime_barrel",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
         }
       }
     ]
@@ -53447,6 +56076,225 @@
           "Flawless": 17.0,
           "Exceptional": 13.0,
           "Intact": 11.0
+        }
+      }
+    ]
+  },
+  "neo_r6_relic": {
+    "name": "Neo R6",
+    "tier": "Neo",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Braton Prime Barrel",
+        "urlName": "braton_prime_barrel",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Akbronco Prime Link",
+        "urlName": "akbronco_prime_link",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Paris Prime Lower Limb",
+        "urlName": "paris_prime_lower_limb",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Voruna Prime Neuroptics Blueprint",
+        "urlName": "voruna_prime_neuroptics_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Citrine Prime Chassis Blueprint",
+        "urlName": "citrine_prime_chassis_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Rauta Prime Receiver",
+        "urlName": "rauta_prime_receiver",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      }
+    ]
+  },
+  "neo_r7_relic": {
+    "name": "Neo R7",
+    "tier": "Neo",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "Forma Blueprint",
+        "urlName": "",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Odonata Prime Harness Blueprint",
+        "urlName": "odonata_prime_harness_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Latron Prime Blueprint",
+        "urlName": "latron_prime_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Redeemer Prime Handle",
+        "urlName": "redeemer_prime_handle",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Ember Prime Systems Blueprint",
+        "urlName": "ember_prime_systems_blueprint",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Nyx Prime Blueprint",
+        "urlName": "nyx_prime_blueprint",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      }
+    ]
+  },
+  "neo_r8_relic": {
+    "name": "Neo R8",
+    "tier": "Neo",
+    "vaulted": true,
+    "rewards": [
+      {
+        "name": "2X Forma Blueprint",
+        "urlName": "",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Glaive Prime Blade",
+        "urlName": "glaive_prime_blade",
+        "rarity": "Uncommon",
+        "chances": {
+          "Radiant": 20.0,
+          "Flawless": 17.0,
+          "Exceptional": 13.0,
+          "Intact": 11.0
+        }
+      },
+      {
+        "name": "Rhino Prime Blueprint",
+        "urlName": "rhino_prime_blueprint",
+        "rarity": "Rare",
+        "chances": {
+          "Radiant": 10.0,
+          "Flawless": 6.0,
+          "Exceptional": 4.0,
+          "Intact": 2.0
+        }
+      },
+      {
+        "name": "Boltor Prime Stock",
+        "urlName": "boltor_prime_stock",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Sicarus Prime Barrel",
+        "urlName": "sicarus_prime_barrel",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
+        }
+      },
+      {
+        "name": "Ankyros Prime Gauntlet",
+        "urlName": "ankyros_prime_gauntlet",
+        "rarity": "Common",
+        "chances": {
+          "Intact": 25.33,
+          "Exceptional": 23.33,
+          "Flawless": 20.0,
+          "Radiant": 16.67
         }
       }
     ]
@@ -58414,1929 +61262,6 @@
       }
     ]
   },
-  "axi_a27_relic": {
-    "name": "Axi A27",
-    "tier": "Axi",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Forma Blueprint",
-        "urlName": "",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Akjagara Prime Barrel",
-        "urlName": "akjagara_prime_barrel",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Scindo Prime Handle",
-        "urlName": "scindo_prime_handle",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Mag Prime Chassis Blueprint",
-        "urlName": "mag_prime_chassis_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Ember Prime Neuroptics Blueprint",
-        "urlName": "ember_prime_neuroptics_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Hikou Prime Blueprint",
-        "urlName": "hikou_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      }
-    ],
-    "acquisition": {
-      "kind": "standing-exchange",
-      "label": "声望兑换",
-      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
-      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
-      "marketId": "6b1989d1093df71c914b3eaa"
-    }
-  },
-  "axi_f6_relic": {
-    "name": "Axi F6",
-    "tier": "Axi",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Forma Blueprint",
-        "urlName": "",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Bronco Prime Barrel",
-        "urlName": "bronco_prime_barrel",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Latron Prime Barrel",
-        "urlName": "latron_prime_barrel",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Frost Prime Blueprint",
-        "urlName": "frost_prime_blueprint",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Redeemer Prime Blueprint",
-        "urlName": "redeemer_prime_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Reaper Prime Blade",
-        "urlName": "reaper_prime_blade",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      }
-    ],
-    "acquisition": {
-      "kind": "standing-exchange",
-      "label": "声望兑换",
-      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
-      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
-      "marketId": "6b198a3e093df71c914b3eae"
-    }
-  },
-  "axi_n26_relic": {
-    "name": "Axi N26",
-    "tier": "Axi",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Forma Blueprint",
-        "urlName": "",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Vasto Prime Receiver",
-        "urlName": "vasto_prime_receiver",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Nyx Prime Neuroptics Blueprint",
-        "urlName": "nyx_prime_neuroptics_blueprint",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Volt Prime Chassis Blueprint",
-        "urlName": "volt_prime_chassis_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Scindo Prime Blueprint",
-        "urlName": "scindo_prime_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Reaper Prime Handle",
-        "urlName": "reaper_prime_handle",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      }
-    ],
-    "acquisition": {
-      "kind": "standing-exchange",
-      "label": "声望兑换",
-      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
-      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
-      "marketId": "6b198a8e093df71c914b3eb0"
-    }
-  },
-  "axi_s22_relic": {
-    "name": "Axi S22",
-    "tier": "Axi",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Forma Blueprint",
-        "urlName": "",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Vasto Prime Blueprint",
-        "urlName": "vasto_prime_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Ash Prime Chassis Blueprint",
-        "urlName": "ash_prime_chassis_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Frost Prime Neuroptics Blueprint",
-        "urlName": "frost_prime_neuroptics_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Scindo Prime Blade",
-        "urlName": "scindo_prime_blade",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Nova Prime Blueprint",
-        "urlName": "nova_prime_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      }
-    ],
-    "acquisition": {
-      "kind": "standing-exchange",
-      "label": "声望兑换",
-      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
-      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
-      "marketId": "6b198bda093df71c914b3eb2"
-    }
-  },
-  "lith_a14_relic": {
-    "name": "Lith A14",
-    "tier": "Lith",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Forma Blueprint",
-        "urlName": "",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Braton Prime Stock",
-        "urlName": "braton_prime_stock",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Alternox Prime Stock",
-        "urlName": "alternox_prime_stock",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Orthos Prime Handle",
-        "urlName": "orthos_prime_handle",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Athodai Prime Receiver",
-        "urlName": "athodai_prime_receiver",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Kullervo Prime Chassis Blueprint",
-        "urlName": "kullervo_prime_chassis_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      }
-    ]
-  },
-  "lith_m11_relic": {
-    "name": "Lith M11",
-    "tier": "Lith",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Forma Blueprint",
-        "urlName": "",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Volt Prime Systems Blueprint",
-        "urlName": "volt_prime_systems_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Akjagara Prime Link",
-        "urlName": "akjagara_prime_link",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Bo Prime Blueprint",
-        "urlName": "bo_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Wyrm Prime Cerebrum",
-        "urlName": "wyrm_prime_cerebrum",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Mag Prime Blueprint",
-        "urlName": "mag_prime_blueprint",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      }
-    ],
-    "acquisition": {
-      "kind": "standing-exchange",
-      "label": "声望兑换",
-      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
-      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
-      "marketId": "6b198c7a093df71c914b3eb6"
-    }
-  },
-  "lith_m12_relic": {
-    "name": "Lith M12",
-    "tier": "Lith",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Forma Blueprint",
-        "urlName": "",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Bo Prime Ornament",
-        "urlName": "bo_prime_ornament",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Mesa Prime Neuroptics Blueprint",
-        "urlName": "mesa_prime_neuroptics_blueprint",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Mag Prime Systems Blueprint",
-        "urlName": "mag_prime_systems_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Nyx Prime Chassis Blueprint",
-        "urlName": "nyx_prime_chassis_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Vectis Prime Blueprint",
-        "urlName": "vectis_prime_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      }
-    ],
-    "acquisition": {
-      "kind": "standing-exchange",
-      "label": "声望兑换",
-      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
-      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
-      "marketId": "6b198c8e093df71c914b3eb8"
-    }
-  },
-  "lith_n27_relic": {
-    "name": "Lith N27",
-    "tier": "Lith",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Forma Blueprint",
-        "urlName": "",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Ash Prime Blueprint",
-        "urlName": "ash_prime_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Reaper Prime Blueprint",
-        "urlName": "reaper_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Dakra Prime Blueprint",
-        "urlName": "dakra_prime_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Hikou Prime Stars",
-        "urlName": "hikou_prime_stars",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Nova Prime Chassis Blueprint",
-        "urlName": "nova_prime_chassis_blueprint",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      }
-    ],
-    "acquisition": {
-      "kind": "standing-exchange",
-      "label": "声望兑换",
-      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
-      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
-      "marketId": "6b198ca1093df71c914b3eba"
-    }
-  },
-  "lith_p10_relic": {
-    "name": "Lith P10",
-    "tier": "Lith",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Forma Blueprint",
-        "urlName": "",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Burston Prime Blueprint",
-        "urlName": "burston_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Daikyu Prime Lower Limb",
-        "urlName": "daikyu_prime_lower_limb",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Caliban Prime Chassis Blueprint",
-        "urlName": "caliban_prime_chassis_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Perigale Prime Barrel",
-        "urlName": "perigale_prime_barrel",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Yareli Prime Blueprint",
-        "urlName": "yareli_prime_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      }
-    ]
-  },
-  "meso_b14_relic": {
-    "name": "Meso B14",
-    "tier": "Meso",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Forma Blueprint",
-        "urlName": "",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Akbronco Prime Blueprint",
-        "urlName": "akbronco_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Glaive Prime Disc",
-        "urlName": "glaive_prime_disc",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Ankyros Prime Blueprint",
-        "urlName": "ankyros_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Boltor Prime Blueprint",
-        "urlName": "boltor_prime_blueprint",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Rhino Prime Chassis Blueprint",
-        "urlName": "rhino_prime_chassis_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      }
-    ],
-    "acquisition": {
-      "kind": "standing-exchange",
-      "label": "声望兑换",
-      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
-      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
-      "marketId": "6b198cf3093df71c914b3ec2"
-    }
-  },
-  "meso_d10_relic": {
-    "name": "Meso D10",
-    "tier": "Meso",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Forma Blueprint",
-        "urlName": "",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Voruna Prime Chassis Blueprint",
-        "urlName": "voruna_prime_chassis_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Daikyu Prime Grip",
-        "urlName": "daikyu_prime_grip",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Perigale Prime Blueprint",
-        "urlName": "perigale_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Sarofang Prime Blueprint",
-        "urlName": "sarofang_prime_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Gyre Prime Systems Blueprint",
-        "urlName": "gyre_prime_systems_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      }
-    ]
-  },
-  "meso_e9_relic": {
-    "name": "Meso E9",
-    "tier": "Meso",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Forma Blueprint",
-        "urlName": "",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Akjagara Prime Blueprint",
-        "urlName": "akjagara_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Ember Prime Blueprint",
-        "urlName": "ember_prime_blueprint",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Carrier Prime Carapace",
-        "urlName": "carrier_prime_carapace",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Nyx Prime Systems Blueprint",
-        "urlName": "nyx_prime_systems_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Bo Prime Handle",
-        "urlName": "bo_prime_handle",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      }
-    ],
-    "acquisition": {
-      "kind": "standing-exchange",
-      "label": "声望兑换",
-      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
-      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
-      "marketId": "6b198d4e093df71c914b3ec6"
-    }
-  },
-  "meso_s24_relic": {
-    "name": "Meso S24",
-    "tier": "Meso",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Forma Blueprint",
-        "urlName": "",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Bronco Prime Blueprint",
-        "urlName": "bronco_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Ankyros Prime Blade",
-        "urlName": "ankyros_prime_blade",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Sicarus Prime Receiver",
-        "urlName": "sicarus_prime_receiver",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Rhino Prime Neuroptics Blueprint",
-        "urlName": "rhino_prime_neuroptics_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Boltor Prime Barrel",
-        "urlName": "boltor_prime_barrel",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      }
-    ],
-    "acquisition": {
-      "kind": "standing-exchange",
-      "label": "声望兑换",
-      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
-      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
-      "marketId": "6b198cdc093df71c914b3ec0"
-    }
-  },
-  "neo_c12_relic": {
-    "name": "Neo C12",
-    "tier": "Neo",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Forma Blueprint",
-        "urlName": "",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Lex Prime Receiver",
-        "urlName": "lex_prime_receiver",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Burston Prime Blueprint",
-        "urlName": "burston_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Caliban Prime Systems Blueprint",
-        "urlName": "caliban_prime_systems_blueprint",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Gyre Prime Blueprint",
-        "urlName": "gyre_prime_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Vitrica Prime Blade",
-        "urlName": "vitrica_prime_blade",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      }
-    ]
-  },
-  "neo_d11_relic": {
-    "name": "Neo D11",
-    "tier": "Neo",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Forma Blueprint",
-        "urlName": "",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Vasto Prime Barrel",
-        "urlName": "vasto_prime_barrel",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Dakra Prime Blade",
-        "urlName": "dakra_prime_blade",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Akjagara Prime Receiver",
-        "urlName": "akjagara_prime_receiver",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Nova Prime Neuroptics Blueprint",
-        "urlName": "nova_prime_neuroptics_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Loki Prime Chassis Blueprint",
-        "urlName": "loki_prime_chassis_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      }
-    ],
-    "acquisition": {
-      "kind": "standing-exchange",
-      "label": "声望兑换",
-      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
-      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
-      "marketId": "6b198daa093df71c914b3ece"
-    }
-  },
-  "neo_l9_relic": {
-    "name": "Neo L9",
-    "tier": "Neo",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Forma Blueprint",
-        "urlName": "",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Loki Prime Systems Blueprint",
-        "urlName": "loki_prime_systems_blueprint",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Wyrm Prime Carapace",
-        "urlName": "wyrm_prime_carapace",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Odonata Prime Blueprint",
-        "urlName": "odonata_prime_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Mesa Prime Blueprint",
-        "urlName": "mesa_prime_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Soma Prime Barrel",
-        "urlName": "soma_prime_barrel",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      }
-    ],
-    "acquisition": {
-      "kind": "standing-exchange",
-      "label": "声望兑换",
-      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
-      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
-      "marketId": "6b198dbb093df71c914b3ed0"
-    }
-  },
-  "neo_r7_relic": {
-    "name": "Neo R7",
-    "tier": "Neo",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Forma Blueprint",
-        "urlName": "",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Odonata Prime Harness Blueprint",
-        "urlName": "odonata_prime_harness_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Latron Prime Blueprint",
-        "urlName": "latron_prime_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Redeemer Prime Handle",
-        "urlName": "redeemer_prime_handle",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Ember Prime Systems Blueprint",
-        "urlName": "ember_prime_systems_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Nyx Prime Blueprint",
-        "urlName": "nyx_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      }
-    ],
-    "acquisition": {
-      "kind": "standing-exchange",
-      "label": "声望兑换",
-      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
-      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
-      "marketId": "6b198dcb093df71c914b3ed2"
-    }
-  },
-  "lith_g15_relic": {
-    "name": "Lith G15",
-    "tier": "Lith",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Paris Prime Grip",
-        "urlName": "paris_prime_grip",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Akbronco Prime Blueprint",
-        "urlName": "akbronco_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Lex Prime Receiver",
-        "urlName": "lex_prime_receiver",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "2X Forma Blueprint",
-        "urlName": "",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Fang Prime Blade",
-        "urlName": "fang_prime_blade",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Gyre Prime Neuroptics Blueprint",
-        "urlName": "gyre_prime_neuroptics_blueprint",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      }
-    ]
-  },
-  "axi_a25_relic": {
-    "name": "Axi A25",
-    "tier": "Axi",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Fang Prime Blueprint",
-        "urlName": "fang_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Venato Prime Handle",
-        "urlName": "venato_prime_handle",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Athodai Prime Barrel",
-        "urlName": "athodai_prime_barrel",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Vadarya Prime Receiver",
-        "urlName": "vadarya_prime_receiver",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Styanax Prime Systems Blueprint",
-        "urlName": "styanax_prime_systems_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Corufell Prime Stock",
-        "urlName": "corufell_prime_stock",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      }
-    ]
-  },
-  "meso_v18_relic": {
-    "name": "Meso V18",
-    "tier": "Meso",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Burston Prime Receiver",
-        "urlName": "burston_prime_receiver",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Orthos Prime Blade",
-        "urlName": "orthos_prime_blade",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Caliban Prime Blueprint",
-        "urlName": "caliban_prime_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Athodai Prime Blueprint",
-        "urlName": "athodai_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Vadarya Prime Blueprint",
-        "urlName": "vadarya_prime_blueprint",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Rauta Prime Barrel",
-        "urlName": "rauta_prime_barrel",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      }
-    ]
-  },
-  "axi_k14_relic": {
-    "name": "Axi K14",
-    "tier": "Axi",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Paris Prime Blueprint",
-        "urlName": "paris_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Lex Prime Barrel",
-        "urlName": "lex_prime_barrel",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Kompressa Prime Receiver",
-        "urlName": "kompressa_prime_receiver",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Kullervo Prime Neuroptics Blueprint",
-        "urlName": "kullervo_prime_neuroptics_blueprint",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Gyre Prime Chassis Blueprint",
-        "urlName": "gyre_prime_chassis_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Afentis Prime Handle",
-        "urlName": "afentis_prime_handle",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      }
-    ]
-  },
-  "lith_v12_relic": {
-    "name": "Lith V12",
-    "tier": "Lith",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Braton Prime Blueprint",
-        "urlName": "braton_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Bronco Prime Receiver",
-        "urlName": "bronco_prime_receiver",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Paris Prime String",
-        "urlName": "paris_prime_string",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Vadarya Prime Barrel",
-        "urlName": "vadarya_prime_barrel",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Voruna Prime Systems Blueprint",
-        "urlName": "voruna_prime_systems_blueprint",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Steflos Prime Stock",
-        "urlName": "steflos_prime_stock",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      }
-    ]
-  },
-  "lith_r6_relic": {
-    "name": "Lith R6",
-    "tier": "Lith",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Fang Prime Handle",
-        "urlName": "fang_prime_handle",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Styanax Prime Blueprint",
-        "urlName": "styanax_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "2X Forma Blueprint",
-        "urlName": "",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Perigale Prime Stock",
-        "urlName": "perigale_prime_stock",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Kompressa Prime Blueprint",
-        "urlName": "kompressa_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Rauta Prime Blueprint",
-        "urlName": "rauta_prime_blueprint",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      }
-    ]
-  },
-  "neo_r6_relic": {
-    "name": "Neo R6",
-    "tier": "Neo",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Braton Prime Barrel",
-        "urlName": "braton_prime_barrel",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Akbronco Prime Link",
-        "urlName": "akbronco_prime_link",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Paris Prime Lower Limb",
-        "urlName": "paris_prime_lower_limb",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Voruna Prime Neuroptics Blueprint",
-        "urlName": "voruna_prime_neuroptics_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Citrine Prime Chassis Blueprint",
-        "urlName": "citrine_prime_chassis_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Rauta Prime Receiver",
-        "urlName": "rauta_prime_receiver",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      }
-    ]
-  },
-  "lith_g16_relic": {
-    "name": "Lith G16",
-    "tier": "Lith",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Bronco Prime Receiver",
-        "urlName": "bronco_prime_receiver",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "2X Forma Blueprint",
-        "urlName": "",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Sicarus Prime Blueprint",
-        "urlName": "sicarus_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Rhino Prime Systems Blueprint",
-        "urlName": "rhino_prime_systems_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Boltor Prime Receiver",
-        "urlName": "boltor_prime_receiver",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Glaive Prime Blueprint",
-        "urlName": "glaive_prime_blueprint",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      }
-    ],
-    "acquisition": {
-      "kind": "standing-exchange",
-      "label": "声望兑换",
-      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
-      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
-      "marketId": "6b198c67093df71c914b3eb4"
-    }
-  },
   "meso_v21_relic": {
     "name": "Meso V21",
     "tier": "Meso",
@@ -60410,1077 +61335,5 @@
       }
     ],
     "dropRotationEvidence": "de-pc-tau-hotfix-45-0-2"
-  },
-  "axi_a24_relic": {
-    "name": "Axi A24",
-    "tier": "Axi",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Alternox Prime Blueprint",
-        "urlName": "alternox_prime_blueprint",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Daikyu Prime Upper Limb",
-        "urlName": "daikyu_prime_upper_limb",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Afentis Prime Barrel",
-        "urlName": "afentis_prime_barrel",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Yareli Prime Chassis Blueprint",
-        "urlName": "yareli_prime_chassis_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Vitrica Prime Blueprint",
-        "urlName": "vitrica_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Bronco Prime Blueprint",
-        "urlName": "bronco_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      }
-    ]
-  },
-  "meso_v20_relic": {
-    "name": "Meso V20",
-    "tier": "Meso",
-    "vaulted": true,
-    "rewards": [
-      {
-        "name": "Kompressa Prime Receiver",
-        "urlName": "kompressa_prime_receiver",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "2X Forma Blueprint",
-        "urlName": "",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Paris Prime Upper Limb",
-        "urlName": "paris_prime_upper_limb",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Kestrel Prime Blade",
-        "urlName": "kestrel_prime_blade",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Vadarya Prime Blueprint",
-        "urlName": "vadarya_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Vitrica Prime Handle",
-        "urlName": "vitrica_prime_handle",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      }
-    ],
-    "dropRotationEvidence": "de-pc-tau-hotfix-45-0-2"
-  },
-  "neo_a17_relic": {
-    "name": "Neo A17",
-    "tier": "Neo",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Daikyu Prime String",
-        "urlName": "daikyu_prime_string",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Afentis Prime Blueprint",
-        "urlName": "afentis_prime_blueprint",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "2X Forma Blueprint",
-        "urlName": "",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Sarofang Prime Handle",
-        "urlName": "sarofang_prime_handle",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Alternox Prime Barrel",
-        "urlName": "alternox_prime_barrel",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Kullervo Prime Blueprint",
-        "urlName": "kullervo_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      }
-    ]
-  },
-  "axi_k13_relic": {
-    "name": "Axi K13",
-    "tier": "Axi",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Styanax Prime Blueprint",
-        "urlName": "styanax_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Kestrel Prime Blueprint",
-        "urlName": "kestrel_prime_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Kompressa Prime Barrel",
-        "urlName": "kompressa_prime_barrel",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Rauta Prime Stock",
-        "urlName": "rauta_prime_stock",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Steflos Prime Receiver",
-        "urlName": "steflos_prime_receiver",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Caliban Prime Chassis Blueprint",
-        "urlName": "caliban_prime_chassis_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      }
-    ]
-  },
-  "axi_c14_relic": {
-    "name": "Axi C14",
-    "tier": "Axi",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Vadarya Prime Stock",
-        "urlName": "vadarya_prime_stock",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "2X Forma Blueprint",
-        "urlName": "",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Burston Prime Stock",
-        "urlName": "burston_prime_stock",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Daikyu Prime Blueprint",
-        "urlName": "daikyu_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Citrine Prime Blueprint",
-        "urlName": "citrine_prime_blueprint",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Perigale Prime Receiver",
-        "urlName": "perigale_prime_receiver",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      }
-    ]
-  },
-  "axi_b13_relic": {
-    "name": "Axi B13",
-    "tier": "Axi",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "2X Forma Blueprint",
-        "urlName": "",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Boar Prime Stock",
-        "urlName": "boar_prime_stock",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Frost Prime Systems Blueprint",
-        "urlName": "frost_prime_systems_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Mesa Prime Chassis Blueprint",
-        "urlName": "mesa_prime_chassis_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Carrier Prime Blueprint",
-        "urlName": "carrier_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Vectis Prime Barrel",
-        "urlName": "vectis_prime_barrel",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      }
-    ],
-    "acquisition": {
-      "kind": "standing-exchange",
-      "label": "声望兑换",
-      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
-      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
-      "marketId": "6b198a22093df71c914b3eac"
-    }
-  },
-  "lith_o8_relic": {
-    "name": "Lith O8",
-    "tier": "Lith",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "2X Forma Blueprint",
-        "urlName": "",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Odonata Prime Wings Blueprint",
-        "urlName": "odonata_prime_wings_blueprint",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Latron Prime Receiver",
-        "urlName": "latron_prime_receiver",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Mesa Prime Systems Blueprint",
-        "urlName": "mesa_prime_systems_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Redeemer Prime Blade",
-        "urlName": "redeemer_prime_blade",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Loki Prime Neuroptics Blueprint",
-        "urlName": "loki_prime_neuroptics_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      }
-    ],
-    "acquisition": {
-      "kind": "standing-exchange",
-      "label": "声望兑换",
-      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
-      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
-      "marketId": "6b198cb8093df71c914b3ebc"
-    }
-  },
-  "lith_v20_relic": {
-    "name": "Lith V20",
-    "tier": "Lith",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "2X Forma Blueprint",
-        "urlName": "",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Mag Prime Neuroptics Blueprint",
-        "urlName": "mag_prime_neuroptics_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Volt Prime Blueprint",
-        "urlName": "volt_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Latron Prime Stock",
-        "urlName": "latron_prime_stock",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Vectis Prime Receiver",
-        "urlName": "vectis_prime_receiver",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Wyrm Prime Systems",
-        "urlName": "wyrm_prime_systems",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      }
-    ]
-  },
-  "meso_c16_relic": {
-    "name": "Meso C16",
-    "tier": "Meso",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "2X Forma Blueprint",
-        "urlName": "",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Ash Prime Neuroptics Blueprint",
-        "urlName": "ash_prime_neuroptics_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Odonata Prime Systems Blueprint",
-        "urlName": "odonata_prime_systems_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Carrier Prime Cerebrum",
-        "urlName": "carrier_prime_cerebrum",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Ember Prime Chassis Blueprint",
-        "urlName": "ember_prime_chassis_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Boar Prime Blueprint",
-        "urlName": "boar_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      }
-    ],
-    "acquisition": {
-      "kind": "standing-exchange",
-      "label": "声望兑换",
-      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
-      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
-      "marketId": "6b198d2f093df71c914b3ec4"
-    }
-  },
-  "meso_s23_relic": {
-    "name": "Meso S23",
-    "tier": "Meso",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "2X Forma Blueprint",
-        "urlName": "",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Carrier Prime Systems",
-        "urlName": "carrier_prime_systems",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Boar Prime Barrel",
-        "urlName": "boar_prime_barrel",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Hikou Prime Pouch",
-        "urlName": "hikou_prime_pouch",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Soma Prime Stock",
-        "urlName": "soma_prime_stock",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Nova Prime Systems Blueprint",
-        "urlName": "nova_prime_systems_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      }
-    ],
-    "acquisition": {
-      "kind": "standing-exchange",
-      "label": "声望兑换",
-      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
-      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
-      "marketId": "6b198d68093df71c914b3ec8"
-    }
-  },
-  "meso_v19_relic": {
-    "name": "Meso V19",
-    "tier": "Meso",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "2X Forma Blueprint",
-        "urlName": "",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Vectis Prime Stock",
-        "urlName": "vectis_prime_stock",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Wyrm Prime Blueprint",
-        "urlName": "wyrm_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Volt Prime Neuroptics Blueprint",
-        "urlName": "volt_prime_neuroptics_blueprint",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Soma Prime Blueprint",
-        "urlName": "soma_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Dakra Prime Handle",
-        "urlName": "dakra_prime_handle",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      }
-    ],
-    "acquisition": {
-      "kind": "standing-exchange",
-      "label": "声望兑换",
-      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
-      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
-      "marketId": "6b198d7a093df71c914b3eca"
-    }
-  },
-  "neo_a26_relic": {
-    "name": "Neo A26",
-    "tier": "Neo",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "2X Forma Blueprint",
-        "urlName": "",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Ash Prime Systems Blueprint",
-        "urlName": "ash_prime_systems_blueprint",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Boar Prime Receiver",
-        "urlName": "boar_prime_receiver",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Loki Prime Blueprint",
-        "urlName": "loki_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Frost Prime Chassis Blueprint",
-        "urlName": "frost_prime_chassis_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Soma Prime Receiver",
-        "urlName": "soma_prime_receiver",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      }
-    ],
-    "acquisition": {
-      "kind": "standing-exchange",
-      "label": "声望兑换",
-      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
-      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
-      "marketId": "6b198d91093df71c914b3ecc"
-    }
-  },
-  "neo_r8_relic": {
-    "name": "Neo R8",
-    "tier": "Neo",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "2X Forma Blueprint",
-        "urlName": "",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Glaive Prime Blade",
-        "urlName": "glaive_prime_blade",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Rhino Prime Blueprint",
-        "urlName": "rhino_prime_blueprint",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Boltor Prime Stock",
-        "urlName": "boltor_prime_stock",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Sicarus Prime Barrel",
-        "urlName": "sicarus_prime_barrel",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Ankyros Prime Gauntlet",
-        "urlName": "ankyros_prime_gauntlet",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      }
-    ],
-    "acquisition": {
-      "kind": "standing-exchange",
-      "label": "声望兑换",
-      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
-      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
-      "marketId": "6b198de9093df71c914b3ed4"
-    }
-  },
-  "meso_s16_relic": {
-    "name": "Meso S16",
-    "tier": "Meso",
-    "vaulted": false,
-    "rewards": [
-      {
-        "name": "Alternox Prime Receiver",
-        "urlName": "alternox_prime_receiver",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Bronco Prime Barrel",
-        "urlName": "bronco_prime_barrel",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      },
-      {
-        "name": "Steflos Prime Barrel",
-        "urlName": "steflos_prime_barrel",
-        "rarity": "Rare",
-        "chances": {
-          "Radiant": 10.0,
-          "Flawless": 6.0,
-          "Exceptional": 4.0,
-          "Intact": 2.0
-        }
-      },
-      {
-        "name": "Venato Prime Blueprint",
-        "urlName": "venato_prime_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Kullervo Prime Systems Blueprint",
-        "urlName": "kullervo_prime_systems_blueprint",
-        "rarity": "Uncommon",
-        "chances": {
-          "Radiant": 20.0,
-          "Flawless": 17.0,
-          "Exceptional": 13.0,
-          "Intact": 11.0
-        }
-      },
-      {
-        "name": "Corufell Prime Blueprint",
-        "urlName": "corufell_prime_blueprint",
-        "rarity": "Common",
-        "chances": {
-          "Intact": 25.33,
-          "Exceptional": 23.33,
-          "Flawless": 20.0,
-          "Radiant": 16.67
-        }
-      }
-    ]
   }
 }
