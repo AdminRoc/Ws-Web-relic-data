@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T00:39:28Z",
+ "generated": "2026-12-14T19:40:13Z",
  "majors": [
   43,
   44,
@@ -6431,12 +6431,12 @@
    "title": "October 15, 2026 Forum Post - Iceblade of Narin: The Icebind: Hotfix 44.1.2 + 2.1 &#xa; Iceblade of Narin: The Icebind: "
   },
   "2.1": {
-   "date": "2026-10-15",
-   "name": "Hotfix 44.1.2 + 2.1",
-   "title": "October 15, 2026 Forum Post - Iceblade of Narin: The Icebind: Hotfix 44.1.2 + 2.1 &#xa; Iceblade of Narin: The Icebind: "
+   "date": "2026-12-10",
+   "name": "Hotfix 45.0.2 + 2.1",
+   "title": "December 10, 2026 Forum Post - Tau: Hotfix 45.0.2 + 2.1 &#xa; Tau: Hotfix 45.0.2.1 Fixes: Fixed Spy Vault symbols not pr"
   },
   "2": {
-   "date": "2026-10-15",
+   "date": "2026-12-10",
    "name": "Update 2",
    "note": "major-version approx (earliest section date)"
   },
@@ -6479,6 +6479,22 @@
    "date": "2026-12-09",
    "name": "Tau",
    "source": "de-pc-patch-notes"
+  },
+  "45.0.2": {
+   "date": "2026-12-10",
+   "name": "Hotfix 45.0.2 + 2.1",
+   "title": "December 10, 2026 Forum Post - Tau: Hotfix 45.0.2 + 2.1 &#xa; Tau: Hotfix 45.0.2.1 Fixes: Fixed Spy Vault symbols not pr"
+  },
+  "45.0.1": {
+   "date": "2026-12-09",
+   "name": "Hotfix 45.0.1",
+   "title": "December 9, 2026 Forum Post - Tau: Hotfix 45.0.1 &#xa; Changes The Tau quest now explicitly requires completion of the R"
+  },
+  "45": {
+   "date": "2026-12-09",
+   "name": "Update 45",
+   "title": "December 9, 2026 Forum Post - Update 45: Tau &#xa; Image Description: Brysko, Larynde, and Albrecht Entrati are all supe",
+   "note": "major section"
   }
  }
 }
