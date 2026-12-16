@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T19:40:13Z",
+ "generated": "2026-12-16T01:41:56Z",
  "majors": [
   43,
   44,
@@ -6495,6 +6495,11 @@
    "name": "Update 45",
    "title": "December 9, 2026 Forum Post - Update 45: Tau &#xa; Image Description: Brysko, Larynde, and Albrecht Entrati are all supe",
    "note": "major section"
+  },
+  "45.0.3": {
+   "date": "2026-12-15",
+   "name": "Hotfix 45.0.3",
+   "title": "December 15, 2026 Forum Post - Tau: Hotfix 45.0.3 &#xa; Changes: Removed the ability for all Status Chance effects to tr"
   }
  }
 }
