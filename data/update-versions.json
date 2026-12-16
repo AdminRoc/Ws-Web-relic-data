@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T01:41:56Z",
+ "generated": "2026-12-16T22:55:55Z",
  "majors": [
   43,
   44,
@@ -6500,6 +6500,11 @@
    "date": "2026-12-15",
    "name": "Hotfix 45.0.3",
    "title": "December 15, 2026 Forum Post - Tau: Hotfix 45.0.3 &#xa; Changes: Removed the ability for all Status Chance effects to tr"
+  },
+  "45.0.4": {
+   "date": "2026-12-16",
+   "name": "Hotfix 45.0.4",
+   "title": "December 16, 2026 Forum Post - Tau: Hotfix 45.0.4 &#xa; General Changes: Reverted the Status Chance Recursion change fro"
   }
  }
 }
