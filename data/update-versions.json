@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T22:55:55Z",
+ "generated": "2026-12-18T00:39:52Z",
  "majors": [
   43,
   44,
@@ -6505,6 +6505,11 @@
    "date": "2026-12-16",
    "name": "Hotfix 45.0.4",
    "title": "December 16, 2026 Forum Post - Tau: Hotfix 45.0.4 &#xa; General Changes: Reverted the Status Chance Recursion change fro"
+  },
+  "45.0.5": {
+   "date": "2026-12-17",
+   "name": "Hotfix 45.0.5",
+   "title": "December 17, 2026 Forum Post - Tau: Hotfix 45.0.5 &#xa; Fornax Spawn Changes and Fixes: Improved the frequency of enemy "
   }
  }
 }
