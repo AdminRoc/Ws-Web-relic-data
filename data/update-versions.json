@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T00:39:52Z",
+ "generated": "2026-12-19T15:25:44Z",
  "majors": [
   43,
   44,
@@ -6508,8 +6508,18 @@
   },
   "45.0.5": {
    "date": "2026-12-17",
-   "name": "Hotfix 45.0.5",
-   "title": "December 17, 2026 Forum Post - Tau: Hotfix 45.0.5 &#xa; Fornax Spawn Changes and Fixes: Improved the frequency of enemy "
+   "name": "Hotfix 45.0.5 + 5.1",
+   "title": "December 17, 2026 Forum Post - Tau: Hotfix 45.0.5 + 5.1 &#xa; Tau: Hotfix 45.0.5.1 Changes: Removed the “Kill x Eximus” "
+  },
+  "5.1": {
+   "date": "2026-12-17",
+   "name": "Hotfix 45.0.5 + 5.1",
+   "title": "December 17, 2026 Forum Post - Tau: Hotfix 45.0.5 + 5.1 &#xa; Tau: Hotfix 45.0.5.1 Changes: Removed the “Kill x Eximus” "
+  },
+  "5": {
+   "date": "2026-12-17",
+   "name": "Update 5",
+   "note": "major-version approx (earliest section date)"
   }
  }
 }
