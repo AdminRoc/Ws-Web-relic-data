@@ -29569,7 +29569,14 @@
           "Intact": 11.0
         }
       }
-    ]
+    ],
+    "acquisition": {
+      "kind": "standing-exchange",
+      "label": "声望兑换",
+      "text": "在佩里塔的世界播种器绿洲，找卡图拉斯特用裂刃部落声望兑换。",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "marketId": "6b198cc9093df71c914b3ebe"
+    }
   },
   "lith_v3_relic": {
     "name": "Lith V3",
