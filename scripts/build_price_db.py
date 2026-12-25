@@ -474,7 +474,7 @@ def build():
             ):
                 raise ValueError("Market top orders response has an invalid sell array")
         except Exception as e:
-            print(f"  [{i+1}/{len(tradable_items)}] ERROR {url_name}: {e}")
+            print(f"  [{i+1}/{len(tradable_items)}] ERROR {url_name}: {type(e).__name__}")
             errors += 1
             observations[url_name] = {"state": "error", "observedAt": now_iso()}
             if url_name in items_data:
@@ -542,6 +542,15 @@ def build():
     prices_data["categoriesSha256"] = category_digest(categories)
     write_group(Path(DATA_DIR), (prices_data, summarize_quotes(prices_data), categories))
     print(f"  Installed the verified quote group ({len(items_data)} items)")
+    if os.getenv("GITHUB_STEP_SUMMARY"):
+        retained = sum(v.get("sampleState") in ("error-retained", "insufficient-orders")
+                       for v in items_data.values())
+        try:
+            with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf8") as summary:
+                print(f"### Relic · 本轮报价\n新增采样 {new_snapshots} · 订单不足 {skipped} · "
+                      f"请求错误 {errors} · 保留历史报价 {retained}", file=summary)
+        except OSError:
+            print("::warning::Relic quote summary unavailable")
     print("Done.")
 
 
