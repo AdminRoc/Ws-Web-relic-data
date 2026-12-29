@@ -96,3 +96,24 @@ class QuotePublicationTests(unittest.TestCase):
         quotes.validate_quotes(full, summary, categories)
         with self.assertRaisesRegex(RuntimeError, "classification differs"):
             quotes.validate_quotes(full, summary, {"sample": "old-category"})
+
+class IndependentQuoteTests(unittest.TestCase):
+    def test_matching_summary_cannot_mask_bad_history(self):
+        for fault in ('avg','count','duplicate','expired','future','valid'):
+            times = ['2026-12-11T01:00:00Z','2026-12-11T02:00:00Z']
+            if fault == 'expired':
+                times[0] = '2026-12-08T03:00:00Z'
+            if fault == 'future':
+                times[1] = '2026-12-11T04:00:00Z'
+            if fault == 'duplicate':
+                times[0] = times[1]
+            row = dict(history=[dict(time=t,price=v) for t,v in zip(times,[4,6])],
+                       three_day_avg=99 if fault=='avg' else 5, recent_avg=6,
+                       sample_count=0 if fault=='count' else 2)
+            full = dict(generated='2026-12-11T03:00:00Z',items={'sample':row})
+            args = full,quotes.summarize_quotes(full),{'sample':'part'}
+            if fault=='valid':
+                quotes.validate_quotes(*args)
+            else:
+                with self.assertRaises(RuntimeError):
+                    quotes.validate_quotes(*args)

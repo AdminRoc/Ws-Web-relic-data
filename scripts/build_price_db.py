@@ -245,7 +245,7 @@ def is_expired(ts_str):
     try:
         ts = datetime.strptime(ts_str, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
         age = datetime.now(timezone.utc) - ts
-        return age > timedelta(hours=MAX_HISTORY_HOURS)
+        return age >= timedelta(hours=MAX_HISTORY_HOURS)
     except Exception:
         return True
 
@@ -293,6 +293,18 @@ def validate_quotes(prices, summary, categories):
                 not math.isfinite(sample["price"]) or sample["price"] <= 0
             ):
                 raise RuntimeError(f"Invalid quote sample for {slug}")
+        try:
+            end = datetime.strptime(prices["generated"], "%Y-%m-%dT%H:%M:%SZ")
+            times = [datetime.strptime(h["time"], "%Y-%m-%dT%H:%M:%SZ") for h in history]
+        except ValueError as error:
+            raise RuntimeError(f"Invalid sample time for {slug}") from error
+        if ((("sample_count" in item or observations is not None) and
+                (type(item.get("sample_count")) is not int or item["sample_count"] != len(history)))
+                or times[-1] > end or end - times[0] >= timedelta(hours=MAX_HISTORY_HOURS)
+                or any(a >= b for a,b in zip(times, times[1:]))
+                or type(item.get("three_day_avg")) not in (int, float)
+                or item["three_day_avg"] != round(sum(h["price"] for h in history) / len(history), 2)):
+            raise RuntimeError(f"Quote statistics do not match history for {slug}")
         if item.get("recent_avg") != history[-1]["price"] or (
             "sampledAt" in item and item["sampledAt"] != history[-1]["time"]
         ):
@@ -510,11 +522,14 @@ def build():
     if (errors and not new_snapshots) or errors > max(20, len(tradable_items) // 4):
         raise RuntimeError(f"WM order API failed for {errors}/{len(tradable_items)} items; keeping previous price data")
 
+    # Use a single cutoff for both retention and publication.
+    generated = now_iso()
+    cutoff = (datetime.strptime(generated, "%Y-%m-%dT%H:%M:%SZ") -
+              timedelta(hours=MAX_HISTORY_HOURS)).strftime("%Y-%m-%dT%H:%M:%SZ")
     # Compute averages
     for url_name, item_data in items_data.items():
         history = item_data.get("history", [])
-        # Purge expired
-        valid_history = [h for h in history if not is_expired(h.get("time", ""))]
+        valid_history = [h for h in history if h.get("time", "") > cutoff]
         item_data["history"] = valid_history
 
         if valid_history:
@@ -532,7 +547,7 @@ def build():
     # Remove items with no valid history
     items_data = {k: v for k, v in items_data.items() if v.get("history")}
 
-    prices_data["generated"] = now_iso()
+    prices_data["generated"] = generated
     prices_data["items"] = items_data
 
     if previous:
