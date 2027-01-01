@@ -40,6 +40,7 @@ MAX_BACKOFF_SECONDS = 30
 MAX_ITEMS_PER_RUN = 0  # 0 = all items
 QUOTE_FILES = ("prices.json", "prices-summary.json", "item-categories.json")
 QUOTE_PENDING = ".quote-group-pending"
+MAX_ISOLATED_REWARDS = 3
 
 # Item name -> category classification patterns
 # Based on known Warframe item naming and WM tags
@@ -159,15 +160,20 @@ def build_wm_classifier():
          suffix from the name and look up the weapon blueprint/set tags
          (e.g. 'Redeemer Prime Blade' -> redeemer_prime_blueprint -> melee)
       3. Fallback: keyword heuristic on the item name
-    Returns a function classify(url_name) -> category string.
+    Return classifier and the same catalog for identity and rank checks.
     """
     data = fetch_json(WM_ITEMS_URL)
     items = data.get("data", [])
     if not items or not all(isinstance(it, dict) and it.get("slug") for it in items):
         raise RuntimeError("Invalid WM item manifest")
     by_slug = {}
+    ids = set()
     for it in items:
-        by_slug[it.get("slug")] = it
+        uid = it.get("id")
+        if not isinstance(uid, str) or not uid or uid in ids or it["slug"] in by_slug:
+            raise RuntimeError("Missing or ambiguous WM identity")
+        ids.add(uid)
+        by_slug[it["slug"]] = it
 
     def classify(url_name):
         it = by_slug.get(url_name)
@@ -190,7 +196,7 @@ def build_wm_classifier():
                         return c
         return classify_item(url_name) if url_name else "other"
 
-    return classify
+    return classify, by_slug
 
 
 def classify_item(item_name):
@@ -218,6 +224,48 @@ def classify_item(item_name):
             return "warframe"
 
     return "other"
+
+
+class OrderConflict(ValueError):
+    """Only fixed reason codes, never an order payload or a response body."""
+
+
+def clean_top_sells(orders, market, expected_id, fixed_limits):
+    """Keep /top selection intact. Only confirmed rank outliers can be removed."""
+    uid = market.get("id")
+    if not uid or expected_id != uid or not isinstance(orders, list):
+        raise OrderConflict("invalid_identity_or_sell_array")
+    limit = market.get("maxRank")
+    if limit is None:
+        limit = 0
+    if type(limit) is not int or limit < 0:
+        raise OrderConflict("invalid_catalog_limit")
+    fixed = fixed_limits.get(uid)
+    if uid in fixed_limits:
+        fixed = 0 if fixed is None else fixed
+        if type(fixed) is not int or fixed != limit:
+            raise OrderConflict("catalog_limit_mismatch")
+    clean = []
+    for order in orders:
+        if (not isinstance(order, dict) or order.get("type", "sell") != "sell"
+                or order.get("visible", True) is not True
+                or order.get("itemId", uid) != uid or type(order.get("platinum")) is not int
+                or order["platinum"] <= 0):
+            raise OrderConflict("invalid_sell_order")
+        rank = order.get("rank")
+        if ((rank is not None and (type(rank) is not int or rank < 0))
+                or (limit and rank is None)
+                or (order.get("mod_rank") is not None and
+                    (type(order["mod_rank"]) is not int or order["mod_rank"] != rank))):
+            raise OrderConflict("invalid_rank_fields")
+        if rank is None or rank <= limit:
+            clean.append(order)
+    excluded = len(orders) - len(clean)
+    if excluded and (not limit or fixed != limit):
+        raise OrderConflict("unconfirmed_rank_limit")
+    if excluded > len(clean):
+        raise OrderConflict("predominant_rank_conflict")
+    return clean, excluded
 
 
 def compute_price_snapshot(sell_orders):
@@ -283,6 +331,11 @@ def validate_quotes(prices, summary, categories):
                     or observation.get("state") not in ("sampled", "insufficient-orders", "error")
                     or not isinstance(observation.get("observedAt"), str)):
                 raise RuntimeError(f"Invalid quote observation for {slug}")
+        isolated = [obs for obs in observations.values() if "rankExcluded" in obs]
+        if len(isolated) > MAX_ISOLATED_REWARDS or any(
+                type(obs["rankExcluded"]) is not int or obs["rankExcluded"] <= 0
+                or obs["state"] == "error" for obs in isolated):
+            raise RuntimeError("Invalid relic rank isolation counts")
     for slug, item in prices["items"].items():
         history = item.get("history")
         if not isinstance(history, list) or not history:
@@ -448,7 +501,6 @@ def build():
         print(f"  Purged {purged} expired price entries")
 
     # Fetch prices for each item
-    new_snapshots = 0
     errors = 0
     skipped = 0
     categories = {}
@@ -456,7 +508,13 @@ def build():
     # Build WM-tags based classifier (fetch /v2/items once)
     print("Fetching WM items manifest for classification...")
     try:
-        classify = build_wm_classifier()
+        classify, market = build_wm_classifier()
+        names = json.loads(Path(DATA_DIR, "item-names-zh.json").read_bytes())
+        rank_path = os.getenv("RELIC_RANK_CATALOG")
+        fixed_limits = json.loads(Path(rank_path).read_bytes()) if rank_path else {}
+        if rank_path and (not isinstance(fixed_limits, dict)
+                          or set(fixed_limits) != {row["id"] for row in names.values()}):
+            raise RuntimeError("Fixed reward catalog does not match the names map")
         print("  Classifier ready (WM tags + set inheritance)")
     except Exception as e:
         raise RuntimeError("Market classification unavailable; retaining the published categories") from e
@@ -466,6 +524,8 @@ def build():
     time.sleep(REQUEST_DELAY)
 
     observations = {}
+    samples = {}
+    isolated = {}
     for i, item in enumerate(tradable_items):
         url_name = item["urlName"]
         item_name = item["name"]
@@ -480,13 +540,15 @@ def build():
             data = fetch_json(api_url)
             payload = data.get("data", data) if isinstance(data, dict) else None
             sell_orders = payload.get("sell") if isinstance(payload, dict) else None
-            if not isinstance(sell_orders, list) or any(
-                not isinstance(order, dict) or type(order.get("platinum")) is not int or order["platinum"] <= 0
-                for order in sell_orders
-            ):
-                raise ValueError("Market top orders response has an invalid sell array")
+            sell_orders, excluded = clean_top_sells(
+                sell_orders, market[url_name], names[url_name]["id"], fixed_limits)
+            if excluded:
+                isolated[url_name] = excluded
+                print(f"::warning::Relic rank isolation {url_name} max={market[url_name]['maxRank']} "
+                      f"excluded={excluded} kept={len(sell_orders)}")
         except Exception as e:
-            print(f"  [{i+1}/{len(tradable_items)}] ERROR {url_name}: {type(e).__name__}")
+            reason = str(e) if isinstance(e, OrderConflict) else type(e).__name__
+            print(f"  [{i+1}/{len(tradable_items)}] ERROR {url_name}: {reason}")
             errors += 1
             observations[url_name] = {"state": "error", "observedAt": now_iso()}
             if url_name in items_data:
@@ -503,22 +565,39 @@ def build():
             time.sleep(REQUEST_DELAY)
             continue
 
-        # Store in history
+        # Capture time belongs to the request, not to the end of the pass.
         snapshot = {"price": price, "time": now_iso()}
         observations[url_name] = {"state": "sampled", "observedAt": snapshot["time"]}
-        if url_name not in items_data:
-            items_data[url_name] = {"name": item_name, "history": []}
-        items_data[url_name]["name"] = item_name
-        items_data[url_name]["history"].append(snapshot)
-        items_data[url_name]["sampleState"] = "sampled"
-        new_snapshots += 1
+        samples[url_name] = (item_name, snapshot)
 
         if (i + 1) % 20 == 0:
-            print(f"  [{i+1}/{len(tradable_items)}] Fetched {new_snapshots} prices, {errors} errors, {skipped} skipped")
+            print(f"  [{i+1}/{len(tradable_items)}] Fetched {len(samples)} prices, {errors} errors, {skipped} skipped")
 
         time.sleep(REQUEST_DELAY)
 
+    # Preserve the original per-request timestamps. Delay history mutation
+    # until the whole pass can distinguish isolated rows from a schema change.
+    if len(isolated) > MAX_ISOLATED_REWARDS:
+        for slug in isolated:
+            if samples.pop(slug, None) is None:
+                skipped -= 1
+            observations[slug]["state"] = "error"
+            if slug in items_data:
+                items_data[slug]["sampleState"] = "error-retained"
+        errors += len(isolated)
+        print(f"::warning::Relic widespread rank conflict: withheld {len(isolated)} rewards")
+    else:
+        for slug, count in isolated.items():
+            observations[slug]["rankExcluded"] = count
+    for slug, (name, sample) in samples.items():
+        row = items_data.setdefault(slug, {"history": []})
+        row["name"] = name
+        row["history"].append(sample)
+        row["sampleState"] = "sampled"
+    new_snapshots = len(samples)
     print(f"  Done: {new_snapshots} new price snapshots, {errors} errors, {skipped} skipped")
+    if errors:
+        print(f"::warning::Relic incomplete quote capture: {errors} failed, never treated as new samples")
     if (errors and not new_snapshots) or errors > max(20, len(tradable_items) // 4):
         raise RuntimeError(f"WM order API failed for {errors}/{len(tradable_items)} items; keeping previous price data")
 
@@ -562,6 +641,7 @@ def build():
                        for v in items_data.values())
         try:
             with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf8") as summary:
+                print(f"等级越界涉及 {len(isolated)} 件奖励，剔除 {sum(isolated.values())} 条订单。", file=summary)
                 print(f"### Relic · 本轮报价\n新增采样 {new_snapshots} · 订单不足 {skipped} · "
                       f"请求错误 {errors} · 保留历史报价 {retained}", file=summary)
         except OSError:

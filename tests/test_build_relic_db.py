@@ -36,6 +36,18 @@ class BuildRelicDbIdentityTests(unittest.TestCase):
                     build_names_zh(reward, bad)
                 self.assertEqual(output.read_bytes(), published)
 
+    def test_limits_stay_in_runner_file_bound_to_verified_ids(self):
+        uid = "a"*24
+        reward = {"sample": {"urlName":"sample", "name":"Sample"}}
+        market = [dict(slug="sample", id=uid, en="Sample", maxRank=3)]
+        with tempfile.TemporaryDirectory() as directory, patch("build_relic_db.DATA_DIR", directory):
+            limits = Path(directory, "runner.json")
+            with patch.dict("os.environ", {"RELIC_RANK_CATALOG": str(limits)}):
+                build_names_zh(reward, market)
+            self.assertEqual(json.loads(limits.read_bytes()), {uid:3})
+            self.assertEqual(json.loads(Path(directory, "item-names-zh.json").read_bytes()),
+                             {"sample":{"id":uid, "en":"Sample", "zh":""}})
+
     def test_requiem_relics_without_market_info_keep_canonical_keys(self):
         expected = {
             "Requiem Eterna Relic": "requiem_eterna_relic",

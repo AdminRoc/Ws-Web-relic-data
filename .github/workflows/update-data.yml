@@ -83,7 +83,7 @@ jobs:
         run: python3 scripts/build_release_manifest.py --verify
 
       - name: Run relic identity and release safety tests
-        run: python -m unittest discover -s tests -v
+        run: python -m unittest discover -s tests -v -b
 
       - name: Capture previous canonical relic database for lifecycle continuity
         if: ${{ github.event.inputs.publish_only != 'true' }}
@@ -91,6 +91,8 @@ jobs:
 
       - name: Build Relic Database (A)
         if: ${{ github.event.inputs.publish_only != 'true' }}
+        env:
+          RELIC_RANK_CATALOG: ${{ runner.temp }}/relic-ranks.json
         run: python scripts/build_relic_db.py
 
       - name: Apply only the approved lifecycle key correction and validate release
@@ -107,6 +109,7 @@ jobs:
         if: ${{ github.event.inputs.publish_only != 'true' }}
         run: python scripts/build_price_db.py
         env:
+          RELIC_RANK_CATALOG: ${{ runner.temp }}/relic-ranks.json
           # Legacy read-only compatibility until the one-time plaintext migration finishes.
           PRICE_DATA_SECRET: ${{ secrets.PRICE_DATA_SECRET }}
 

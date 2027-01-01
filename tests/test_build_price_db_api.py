@@ -21,16 +21,17 @@ class BuildPriceDbApiTests(unittest.TestCase):
         def fake_fetch_json(url):
             starts.append(time.monotonic())
             if url == build_price_db.WM_ITEMS_URL:
-                return {"data": [{"slug": "sample_item", "tags": ["primary"]}]}
+                return {"data": [{"slug": "sample_item", "id": "stable", "tags": ["primary"]}]}
             return {"data": {"sell": []}}
 
         with tempfile.TemporaryDirectory() as temp_dir:
-            build_price_db.DATA_DIR = temp_dir
+            Path(temp_dir, "item-names-zh.json").write_text('{"sample_item":{"id":"stable"}}', encoding="utf8")
             Path(temp_dir, "reward-items.json").write_text(
                 json.dumps([{"urlName": "sample_item", "name": "Sample Item"}]),
                 encoding="utf-8",
             )
-            with patch.object(build_price_db, "fetch_json", side_effect=fake_fetch_json):
+            with patch.object(build_price_db, "fetch_json", side_effect=fake_fetch_json), patch.object(
+                    build_price_db, "DATA_DIR", temp_dir):
                 build_price_db.build()
 
         self.assertEqual(len(starts), 2)

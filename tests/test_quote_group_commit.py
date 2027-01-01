@@ -21,6 +21,7 @@ class QuotePublicationTests(unittest.TestCase):
         previous_time = "2026-12-11T04:40:00Z"
         docs = {
             "reward-items.json": [{"name": "Sample", "urlName": key}],
+            "item-names-zh.json": {key: {"id": "stable"}},
             FILES[0]: {"generated": previous_time, "items": {key: {"name": "Sample",
                        "history": [{"time": previous_time, "price": 7}], "recent_avg": 7, "three_day_avg": 7}}},
             FILES[1]: {"generated": previous_time, "items": {key: {"name": "Sample", "recent_avg": 7, "three_day_avg": 7}}},
@@ -39,7 +40,7 @@ class QuotePublicationTests(unittest.TestCase):
 
             with (
                 patch.multiple(quotes, DATA_DIR=folder, now_iso=lambda: "2026-12-11T09:00:00Z",
-                               is_expired=lambda *_: False, build_wm_classifier=lambda: lambda *_: "other",
+                               is_expired=lambda *_: False, build_wm_classifier=lambda: (lambda *_: "other", {key: {"id": "stable"}}),
                                fetch_json=lambda *_: {"data": {"sell": [{"platinum": p} for p in [20, 24, 28]]}}),
                 patch.object(quotes, "open", inject, create=True),
                 patch.object(quotes.time, "sleep"),

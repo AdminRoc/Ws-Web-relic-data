@@ -649,6 +649,13 @@ def build_names_zh(reward_set, market_items):
         for item in market_items if item.get("slug") in reward_slugs
     }
     validate_reward_names(reward_set.values(), names, market_items)
+    # Pass the already verified, fixed Assets catalog to stage B without changing
+    # the public names digest or issuing another market request.
+    rank_path = os.getenv("RELIC_RANK_CATALOG")
+    if rank_path:
+        limits = {item["id"]: item.get("maxRank") for item in market_items if item.get("slug") in names}
+        with open(rank_path, "w", encoding="utf-8") as f:
+            json.dump(limits, f)
     print(f"  Matched {len(names)}/{len(reward_set)} names")
 
     out = os.path.join(DATA_DIR, "item-names-zh.json")
