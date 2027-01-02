@@ -18,11 +18,11 @@
     },
     "relic-deep-date-summary.json": {
       "bytes": 196891,
-      "sha256": "e4cbe0fc4bd056d7389ed8b273be6c187c2b0afee6b4d7e856f6fc30c17760c5"
+      "sha256": "bc18759df8f95b842661c3aba6dd5970d34e7cbeff75031724498240d19bea8e"
     },
     "relic-deep-date.json": {
       "bytes": 1123694,
-      "sha256": "805b962b14a9333d516254f0b54a3797670717f2215824303d86ea1bca370f8f"
+      "sha256": "78e4838d79fadfbe326a8b05e45faa22ec180316e0d23f7250b094789c0f3f73"
     },
     "relics.json": {
       "bytes": 1477619,
@@ -41,7 +41,7 @@
       "sha256": "3099bd35461a08078044d9218e910503d35d1e20e2bff3cd6c6515acadcd64ca"
     }
   },
-  "release_id": "6546a739206baac3e28b05610069aa1e7a5da82a0227f9b6e0acf52ab223f4dc",
+  "release_id": "7295f4c4fa7cc30eb46f4e72314aa3ab2b3a257658c3b797d3d17ffa1bda26e7",
   "repository": "AdminRoc/Ws-Web-relic-data",
   "schema_version": 1
 }
